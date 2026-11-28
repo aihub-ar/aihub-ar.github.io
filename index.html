@@ -19429,8 +19429,9 @@ function renderTop(){
     top.map(function(x){return cardHTML(x,{rank:x.top})}).join("");
 }
 function renderPanels(){
-  document.getElementById("panels").innerHTML = CATS.map(function(c){
-    var tools = TOOLS.filter(function(x){return x.cat===c.id});
+  var html = CATS.map(function(c){
+    var tools = TOOLS.filter(function(x){return x.cat===c.id && matchesNoCat(x)});
+    if(!tools.length) return "";
     var items = tools.slice(0,8).map(function(tool,i){
       var initial = tool.name.replace(/[^A-Za-z0-9]/g,"").charAt(0).toUpperCase() || tool.name.charAt(0);
       return '<li data-name="'+esc(tool.name)+'"><span class="num">'+(i+1)+'.</span>'
@@ -19443,6 +19444,8 @@ function renderPanels(){
       +'<ol>'+items+'</ol>'
       +'<button class="panel-foot" type="button" data-cat-link="'+c.id+'">'+t("see_cat")+' ←</button></div>';
   }).join("");
+  document.getElementById("panels").innerHTML = html;
+  document.getElementById("categories").style.display = html ? "" : "none";
 }
 function matches(tool){
   if(state.cat!=="all" && tool.cat!==state.cat) return false;
@@ -19454,6 +19457,16 @@ function matches(tool){
   }
   return true;
 }
+function matchesNoCat(tool){
+  if(state.price!=="all" && tool.price!==state.price) return false;
+  if(state.q){
+    var q = state.q.toLowerCase();
+    var hay = (tool.name+" "+tool.ar+" "+tool.en+" "+catName(tool.cat)).toLowerCase();
+    if(hay.indexOf(q)===-1) return false;
+  }
+  return true;
+}
+function renderDynamic(){ renderPanels(); renderAll(); }
 function renderAll(){
   var list = TOOLS.filter(matches);
   var shown = list.slice(0, state.limit);
@@ -19531,7 +19544,7 @@ document.addEventListener("click", function(e){
   if(catLink){
     state.cat = catLink.getAttribute("data-cat-link");
     state.limit = PAGE_SIZE;
-    renderCatSelect(); renderAll();
+    renderCatSelect(); renderDynamic();
     document.getElementById("all").scrollIntoView({behavior:"smooth"});
     return;
   }
@@ -19547,10 +19560,11 @@ document.addEventListener("keydown", function(e){
   }
 });
 document.getElementById("searchInput").addEventListener("input", function(e){
-  state.q = e.target.value.trim(); state.limit = PAGE_SIZE; renderAll();
+  state.q = e.target.value.trim(); state.limit = PAGE_SIZE; renderDynamic();
 });
 document.getElementById("catSelect").addEventListener("change", function(e){
-  state.cat = e.target.value; state.limit = PAGE_SIZE; renderAll();
+  state.cat = e.target.value; state.limit = PAGE_SIZE; renderDynamic();
+  document.getElementById("all").scrollIntoView({behavior:"smooth"});
 });
 document.getElementById("loadMoreBtn").addEventListener("click", function(){
   state.limit += PAGE_SIZE; renderAll();
@@ -19560,7 +19574,8 @@ document.getElementById("priceFilters").addEventListener("click", function(e){
   var chips = this.querySelectorAll(".chip");
   for(var i=0;i<chips.length;i++) chips[i].classList.remove("active");
   btn.classList.add("active");
-  state.price = btn.getAttribute("data-price"); state.limit = PAGE_SIZE; renderAll();
+  state.price = btn.getAttribute("data-price"); state.limit = PAGE_SIZE; renderDynamic();
+  document.getElementById("all").scrollIntoView({behavior:"smooth"});
 });
 document.getElementById("langBtn").addEventListener("click", function(){
   lang = (lang==="ar") ? "en" : "ar";
