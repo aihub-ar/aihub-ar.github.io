@@ -1,0 +1,1823 @@
+# AIHub — Full AI Tools List | القائمة الكاملة لأدوات الذكاء الاصطناعي
+
+Source: https://aihub-ar.github.io/
+AIHub is a bilingual Arabic/English directory of 289 AI tools in 27 categories.
+Each entry: tool name — what it does (Arabic + English) — pricing — official website link.
+Pricing key: Free = مجاني | Freemium = مجاني جزئيًا | Paid = مدفوع.
+Pricing reflects each tool's common starting plan and may change; check the official site.
+
+
+## AI Chat & Assistants — محادثة ومساعدات ذكية (13 tools)
+
+### ChatGPT
+- What it does (EN): The world's most popular AI assistant by OpenAI: answers, writes, translates and analyzes images and files, with image generation and custom GPTs.
+- شرح (AR): المساعد الأشهر في العالم من OpenAI: يجيب ويكتب ويترجم ويحلّل الصور والملفات، مع توليد صور وبناء مساعدات مخصصة (GPTs).
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://chatgpt.com
+
+### Claude
+- What it does (EN): Anthropic's assistant, strong at long-form writing, analysis and coding; handles huge documents with natural, precise style.
+- شرح (AR): مساعد Anthropic المميز في الكتابة الطويلة والتحليل والبرمجة، يتعامل مع مستندات ضخمة ويكتب بأسلوب طبيعي دقيق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://claude.ai
+
+### Google Gemini
+- What it does (EN): Google's AI assistant connected to Search and Google apps; understands text, images and video and integrates with Gmail and Drive.
+- شرح (AR): مساعد Google الذكي المتصل بخدمات جوجل والبحث، يفهم النصوص والصور والفيديو ويتكامل مع Gmail وDrive.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://gemini.google.com
+
+### Microsoft Copilot
+- What it does (EN): Microsoft's assistant powered by OpenAI models, built into Windows, Office and Edge for search, writing and image generation.
+- شرح (AR): مساعد مايكروسوفت المبني على نماذج OpenAI، مدمج في ويندوز وأوفيس ومتصفح Edge للبحث والكتابة وتوليد الصور.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://copilot.microsoft.com
+
+### Perplexity
+- What it does (EN): An answer engine that searches the web in real time and cites sources with every answer — ideal for verified research and study.
+- شرح (AR): محرك إجابات يبحث في الإنترنت لحظيًا ويعرض المصادر مع كل إجابة — مثالي للبحث الموثّق والدراسة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.perplexity.ai
+
+### DeepSeek
+- What it does (EN): Open-source Chinese assistant known for strong reasoning, coding and math abilities, widely available for free.
+- شرح (AR): مساعد صيني مفتوح المصدر اشتهر بقدراته القوية في التفكير والبرمجة والرياضيات، ومتاح مجانًا على نطاق واسع.
+- Pricing: Free / مجاني
+- Official website: https://chat.deepseek.com
+
+### Meta AI
+- What it does (EN): Meta's assistant built into Facebook, WhatsApp and Instagram: answers, writes, generates images and searches — free inside your everyday apps.
+- شرح (AR): مساعد Meta المدمج في فيسبوك وواتساب وإنستجرام: يجيب ويكتب ويولّد صورًا ويبحث، ومتاح مجانًا داخل تطبيقاتك اليومية.
+- Pricing: Free / مجاني
+- Official website: https://www.meta.ai
+
+### Grok
+- What it does (EN): xAI's assistant: bold, real-time answers connected to X, with deep reasoning plus image and video generation.
+- شرح (AR): مساعد xAI التابع لإيلون ماسك: إجابات جريئة لحظية مرتبطة بمنصة X، مع تفكير عميق وتوليد صور وفيديو.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://grok.com
+
+### Mistral Le Chat
+- What it does (EN): Mistral's assistant from France: fast and strong at writing, coding and many languages, with a European privacy focus.
+- شرح (AR): مساعد شركة Mistral الفرنسية: سريع وقوي في الكتابة والبرمجة ومتعدد اللغات، بتركيز أوروبي على الخصوصية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://chat.mistral.ai
+
+### Pi
+- What it does (EN): A friendly personal assistant from Inflection AI for conversation, support and thinking aloud — calm, simple and free.
+- شرح (AR): مساعد شخصي ودود من Inflection AI للمحادثة والدعم والتفكير بصوت عالٍ، بتجربة هادئة وبسيطة ومجانية.
+- Pricing: Free / مجاني
+- Official website: https://pi.ai
+
+### Poe
+- What it does (EN): Quora's platform gathering top models in one place — GPT, Claude, Gemini and more — plus creating and sharing custom bots.
+- شرح (AR): منصة Quora التي تجمع أشهر النماذج في مكان واحد: GPT وClaude وGemini وغيرها، مع إنشاء بوتات مخصصة ومشاركتها.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://poe.com
+
+### HuggingChat
+- What it does (EN): Free chat with open-source models from the Hugging Face community — try the latest open models without a paid account.
+- شرح (AR): محادثة مجانية بنماذج مفتوحة المصدر من مجتمع Hugging Face، لتجربة أحدث النماذج المفتوحة دون حساب مدفوع.
+- Pricing: Free / مجاني
+- Official website: https://huggingface.co/chat
+
+### You.com
+- What it does (EN): A smart search assistant combining web results with generated answers and specialized research agents for study and work.
+- شرح (AR): مساعد بحث ذكي يجمع نتائج الإنترنت مع إجابات مولّدة ووكلاء بحث متخصصين للدراسة والعمل.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://you.com
+
+
+## Writing & Editing — كتابة وتحرير (12 tools)
+
+### Grammarly
+- What it does (EN): The most popular English writing assistant: fixes grammar, spelling and tone in real time across your browser, Word and apps.
+- شرح (AR): المدقق الأشهر للإنجليزية: يصحّح القواعد والإملاء والأسلوب لحظيًا في المتصفح وWord وكل تطبيقاتك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.grammarly.com
+
+### QuillBot
+- What it does (EN): Professional English paraphrasing with summarization, grammar checking and multiple rewriting modes.
+- شرح (AR): إعادة صياغة احترافية للنصوص الإنجليزية مع تلخيص وتدقيق قواعد وإعادة كتابة بعدة أساليب.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://quillbot.com
+
+### Jasper
+- What it does (EN): A marketing writing platform for teams and brands: articles, ads and social content in your brand voice.
+- شرح (AR): منصة كتابة تسويقية للفرق والشركات: مقالات وإعلانات ومحتوى سوشيال بصوت علامتك التجارية.
+- Pricing: Paid / مدفوع
+- Official website: https://www.jasper.ai
+
+### Copy.ai
+- What it does (EN): Fast marketing and sales copy: ads, emails and posts, with automated workflows for go-to-market teams.
+- شرح (AR): كتابة نصوص تسويقية ومبيعات بسرعة: إعلانات وبريد ومنشورات، مع سير عمل آلي لفرق التسويق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.copy.ai
+
+### Writesonic
+- What it does (EN): An all-in-one article and SEO content writer with a chatbot and real-time research, suited to blogs and stores.
+- شرح (AR): كاتب مقالات ومحتوى SEO متكامل مع روبوت محادثة وبحث فوري، مناسب للمدونات والمتاجر.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://writesonic.com
+
+### Rytr
+- What it does (EN): A fast, affordable writing assistant with 40+ templates for posts, emails and content ideas in 30+ languages.
+- شرح (AR): مساعد كتابة اقتصادي وسريع بأكثر من ٤٠ قالبًا: منشورات وبريد وأفكار محتوى بأكثر من ٣٠ لغة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://rytr.me
+
+### Wordtune
+- What it does (EN): Rewrite your English sentences in multiple styles — shorter, longer, formal or casual — with translation and summaries anywhere.
+- شرح (AR): أعد صياغة جملك الإنجليزية بأساليب متعددة: أقصر، أطول، رسمي أو ودي، مع ترجمة وتلخيص داخل أي موقع.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.wordtune.com
+
+### Sudowrite
+- What it does (EN): A companion for novelists and storytellers: helps with plot, characters, description and writer's block, built for fiction.
+- شرح (AR): رفيق كتّاب الروايات والقصص: يساعدك في الحبكة والشخصيات والوصف وتجاوز جمود الكاتب، بأدوات مصممة للخيال.
+- Pricing: Paid / مدفوع
+- Official website: https://www.sudowrite.com
+
+### TextCortex
+- What it does (EN): A writing assistant that works across sites and apps: writing, rewriting and email replies in your own voice, in 25+ languages.
+- شرح (AR): مساعد كتابة يعمل في كل المواقع والتطبيقات: كتابة وإعادة صياغة وردود بريد بصوتك الشخصي، وبأكثر من ٢٥ لغة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://textcortex.com
+
+### Anyword
+- What it does (EN): Performance-driven marketing copy: predicts how each ad text will perform before publishing and ties content to campaign results.
+- شرح (AR): كتابة تسويقية مدعومة ببيانات الأداء: يتنبأ بقوة كل نص إعلاني قبل نشره ويربط المحتوى بنتائج الحملات.
+- Pricing: Paid / مدفوع
+- Official website: https://anyword.com
+
+### Lex
+- What it does (EN): A clean, minimal writing editor whose AI suggests headlines and completes your thoughts without distraction — loved by writers.
+- شرح (AR): محرر كتابة نظيف وبسيط مع مساعد ذكاء اصطناعي يقترح عناوين ويكمل أفكارك دون تشتيت — محبوب لدى الكتّاب.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://lex.page
+
+### Jenni AI
+- What it does (EN): An academic writing assistant for students and researchers: smart autocomplete, automatic citations and organized papers.
+- شرح (AR): مساعد كتابة أكاديمية للطلاب والباحثين: إكمال ذكي واستشهادات تلقائية وتنظيم للأبحاث والمقالات الجامعية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://jenni.ai
+
+
+## Image Generation — توليد وتحرير الصور (12 tools)
+
+### Midjourney
+- What it does (EN): The king of artistic image generation: stunning quality from text prompts, the top choice of designers and artists worldwide.
+- شرح (AR): ملك توليد الصور الفنية: صور مذهلة الجودة من وصف نصي، الخيار الأول للمصممين والفنانين حول العالم.
+- Pricing: Paid / مدفوع
+- Official website: https://www.midjourney.com
+
+### Adobe Firefly
+- What it does (EN): Adobe's commercially safe image generation, built into Photoshop and Illustrator with professional generative fill.
+- شرح (AR): توليد صور وتصميمات من Adobe آمنة تجاريًا، مدمجة في Photoshop وIllustrator مع ملء توليدي احترافي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://firefly.adobe.com
+
+### Leonardo AI
+- What it does (EN): Image and asset generation for games and products with deep style control and a generous free plan.
+- شرح (AR): توليد صور ورسوم للألعاب والمنتجات مع تحكم كبير في الأسلوب والأبعاد، وخطة مجانية سخية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://leonardo.ai
+
+### Ideogram
+- What it does (EN): Best-in-class text inside images: logos, stickers and designs with clear, correctly spelled words.
+- شرح (AR): الأفضل في كتابة النصوص داخل الصور: شعارات وملصقات وتصميمات فيها كلمات واضحة وصحيحة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://ideogram.ai
+
+### DALL·E 3
+- What it does (EN): OpenAI's image generator inside ChatGPT: understands detailed prompts and edits images conversationally.
+- شرح (AR): مولّد صور OpenAI المتاح داخل ChatGPT: يفهم الوصف التفصيلي ويحوّله لصور دقيقة وسهلة التعديل بالحوار.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://chatgpt.com
+
+### Stable Diffusion
+- What it does (EN): The most famous open-source image model: runs locally or on many platforms with full flexibility and control.
+- شرح (AR): النموذج مفتوح المصدر الأشهر لتوليد الصور: يعمل على جهازك أو عبر منصات كثيرة، بمرونة وتحكم كاملين.
+- Pricing: Free / مجاني
+- Official website: https://stability.ai
+
+### Recraft
+- What it does (EN): Generate and edit images and vector graphics at professional design quality, with precise control over style, color and layout.
+- شرح (AR): توليد وتحرير صور ورسوم متجهية (Vector) بجودة تصميم احترافية، مع تحكم دقيق في الأسلوب والألوان والمواضع.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.recraft.ai
+
+### Krea
+- What it does (EN): Real-time image and video generation as you draw and type, with upscaling and training your own custom styles.
+- شرح (AR): توليد صور وفيديو لحظيًا أثناء الرسم والكتابة، مع تحسين جودة الصور وتدريب أساليب خاصة بك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.krea.ai
+
+### Playground AI
+- What it does (EN): Easily generate and edit images and graphic designs: image mixing, targeted edits and ready templates for social and products.
+- شرح (AR): حرّر وولّد صورًا وتصميمات جرافيك بسهولة: مزج صور وتعديل مناطق محددة وقوالب جاهزة للسوشيال والمنتجات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://playground.com
+
+### NightCafe
+- What it does (EN): An AI art community and generator with multiple models and daily challenges — great for hobbyists and digital art lovers.
+- شرح (AR): مجتمع ومنصة توليد فن بالذكاء الاصطناعي بنماذج متعددة وتحديات يومية، مناسب للهواة ومحبي الفن الرقمي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://creator.nightcafe.studio
+
+### Freepik AI Suite
+- What it does (EN): Freepik's AI suite: image, video and icon generation backed by a huge library of stock assets and design files.
+- شرح (AR): حزمة Freepik الذكية: توليد صور وفيديو وأيقونات مع مكتبة ضخمة من الصور والملفات الجاهزة للتصميم.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.freepik.com
+
+### Bing Image Creator
+- What it does (EN): Microsoft's free image generator powered by OpenAI models: type a prompt and get images instantly in your browser.
+- شرح (AR): مولّد صور مايكروسوفت المجاني المدعوم بنماذج OpenAI: اكتب وصفًا واحصل على صور فورًا من المتصفح.
+- Pricing: Free / مجاني
+- Official website: https://www.bing.com/images/create
+
+
+## Video & Editing — فيديو ومونتاج (12 tools)
+
+### Runway
+- What it does (EN): An AI video studio: text/image-to-video generation (Gen-4) plus professional editing tools and effects.
+- شرح (AR): استوديو فيديو بالذكاء الاصطناعي: توليد فيديو من نص أو صورة (Gen-4) وأدوات مونتاج ومؤثرات احترافية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://runwayml.com
+
+### Kling AI
+- What it does (EN): A powerful Chinese video generator with realistic motion and longer clips — a top global rival to Runway and Sora.
+- شرح (AR): مولّد فيديو صيني قوي بحركة واقعية ومقاطع طويلة، من أشهر منافسي Runway وSora عالميًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://klingai.com
+
+### Luma Dream Machine
+- What it does (EN): Fast, realistic video generation from text and images with cinematic, controllable camera moves.
+- شرح (AR): توليد فيديو سريع وواقعي من النصوص والصور مع حركات كاميرا سينمائية سهلة التحكم.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://lumalabs.ai/dream-machine
+
+### CapCut
+- What it does (EN): TikTok's hugely popular video editor for phone and desktop: auto captions, smart cutout, templates and AI effects.
+- شرح (AR): محرر الفيديو الأشهر للهاتف والكمبيوتر من TikTok: ترجمة تلقائية وقصّ ذكي وقوالب جاهزة ومؤثرات بالذكاء الاصطناعي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.capcut.com
+
+### Synthesia
+- What it does (EN): Avatar videos that speak 140+ languages from a script alone — ideal for training, explainers and marketing.
+- شرح (AR): فيديوهات بأفاتار يتكلم بأكثر من ١٤٠ لغة من نص مكتوب فقط — مثالي للتدريب والشرح والتسويق.
+- Pricing: Paid / مدفوع
+- Official website: https://www.synthesia.io
+
+### HeyGen
+- What it does (EN): Realistic avatars and automatic video dubbing in your own voice across many languages, for creators and businesses.
+- شرح (AR): أفاتار واقعي ودبلجة فيديو تلقائية بنفس صوتك ولغات كثيرة، لصنّاع المحتوى والشركات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.heygen.com
+
+### Pika
+- What it does (EN): A fun, fast video generator with famous effects like crush, explode and melt — turn photos into eye-catching social clips.
+- شرح (AR): مولّد فيديو ممتع وسريع بتأثيرات شهيرة مثل السحق والانفجار والذوبان، لتحويل صورك لمقاطع لافتة للسوشيال.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://pika.art
+
+### Hailuo AI
+- What it does (EN): MiniMax's video generator with realistic character motion and strong expressions — among the world's most used in 2025–2026.
+- شرح (AR): مولّد فيديو من MiniMax بحركة شخصيات واقعية وتعبيرات قوية، من أشهر مولّدات الفيديو عالميًا في ٢٠٢٥ و٢٠٢٦.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://hailuoai.video
+
+### PixVerse
+- What it does (EN): Text- and image-to-video with ready trending templates and effects, plus smooth scene transitions for Reels and TikTok.
+- شرح (AR): توليد فيديو من نص أو صورة مع قوالب وتأثيرات رائجة جاهزة، وانتقالات سلسة بين المشاهد للريلز والتيك توك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://pixverse.ai
+
+### InVideo AI
+- What it does (EN): Type a video idea and get a complete video — script, voiceover, footage and music — ideal for YouTube and marketing.
+- شرح (AR): اكتب فكرة فيديو واحصل على فيديو كامل: سيناريو وتعليق صوتي ومشاهد وموسيقى — مثالي لليوتيوب والتسويق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://invideo.io
+
+### Pictory
+- What it does (EN): Turn articles and long scripts into short videos automatically, with captions and visuals matched to your content.
+- شرح (AR): حوّل المقالات والنصوص الطويلة إلى فيديوهات قصيرة تلقائيًا مع ترجمة ومشاهد مناسبة للمحتوى.
+- Pricing: Paid / مدفوع
+- Official website: https://pictory.ai
+
+### Opus Clip
+- What it does (EN): Turn long videos and podcasts into viral-ready short clips, automatically picking the strongest moments with captions.
+- شرح (AR): حوّل فيديوهاتك الطويلة والبودكاست إلى مقاطع قصيرة جاهزة للانتشار، مع اختيار تلقائي لأقوى اللحظات وترجمة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.opus.pro
+
+
+## Audio & Music — صوت وموسيقى (12 tools)
+
+### ElevenLabs
+- What it does (EN): The global leader in lifelike text-to-speech and voice cloning, with automatic video dubbing.
+- شرح (AR): الأفضل عالميًا في تحويل النص لصوت بشري واقعي واستنساخ الأصوات، مع دبلجة تلقائية للفيديوهات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://elevenlabs.io
+
+### Suno
+- What it does (EN): Create a complete song — lyrics, melody and vocals — from a simple prompt in seconds, in any style.
+- شرح (AR): اصنع أغنية كاملة — كلمات ولحن وغناء — من وصف بسيط في ثوانٍ، بأي أسلوب موسيقي تريده.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://suno.com
+
+### Udio
+- What it does (EN): A strong Suno rival for high-quality song and music generation with section control and extensions.
+- شرح (AR): منافس قوي لـSuno في توليد الأغاني والموسيقى بجودة عالية وتحكم في المقاطع والتمديد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.udio.com
+
+### Murf AI
+- What it does (EN): Professional voiceovers for videos and presentations with many voices, languages and an easy sync editor.
+- شرح (AR): تعليق صوتي احترافي للفيديوهات والعروض بأصوات كثيرة ولغات متعددة ومحرر سهل للمزامنة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://murf.ai
+
+### Descript
+- What it does (EN): Edit audio and video by editing the transcript: cut words from text, remove noise and enhance voice.
+- شرح (AR): حرّر الصوت والفيديو بتحرير النص نفسه: قصّ الكلمات من التفريغ المكتوب، مع إزالة الضوضاء وتحسين الصوت.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.descript.com
+
+### Otter.ai
+- What it does (EN): Automatic meeting and lecture transcription with summaries and action items, integrated with Zoom and Meet.
+- شرح (AR): تفريغ الاجتماعات والمحاضرات تلقائيًا إلى نص مع ملخصات ونقاط عمل، بالتكامل مع Zoom وMeet.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://otter.ai
+
+### PlayHT
+- What it does (EN): Realistic text-to-speech in hundreds of voices and languages, with voice cloning for podcasts and video.
+- شرح (AR): تحويل نص إلى صوت واقعي بمئات الأصوات واللغات، مع استنساخ صوتك لاستخدامه في البودكاست والفيديو.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://play.ht
+
+### AIVA
+- What it does (EN): An AI music composer: create original tracks for films, games and ads in classical and modern styles.
+- شرح (AR): ملحّن موسيقى بالذكاء الاصطناعي: أنشئ مقطوعات أصلية للأفلام والألعاب والإعلانات بأساليب كلاسيكية وحديثة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.aiva.ai
+
+### Beatoven.ai
+- What it does (EN): Original royalty-free background music matched to the mood of your videos and podcasts, generated per project.
+- شرح (AR): موسيقى خلفية أصلية خالية من حقوق الملكية تناسب مزاج فيديوهاتك وبودكاستك، مولّدة خصيصًا لكل مشروع.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.beatoven.ai
+
+### Krisp
+- What it does (EN): Real-time noise cancellation for calls and meetings: clean voice with no background sounds, plus transcripts and summaries.
+- شرح (AR): إلغاء ضوضاء الاجتماعات والمكالمات لحظيًا: صوت نقي بلا أصوات خلفية، مع تفريغ وملخصات للاجتماعات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://krisp.ai
+
+### Adobe Podcast
+- What it does (EN): Enhance voice recordings in one click to sound studio-recorded, and edit audio by editing text.
+- شرح (AR): حسّن تسجيلاتك الصوتية بضغطة واحدة لتبدو كأنها من استوديو احترافي، مع تحرير صوت بتحرير النص.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://podcast.adobe.com
+
+### LALAL.AI
+- What it does (EN): Split vocals from music and isolate any instrument from songs or videos in high quality — a favorite of producers and remixers.
+- شرح (AR): افصل الغناء عن الموسيقى واعزل أي آلة من أي أغنية أو فيديو بجودة عالية — أداة المنتجين وصنّاع الريمكس.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.lalal.ai
+
+
+## Coding & Development — برمجة وتطوير (12 tools)
+
+### GitHub Copilot
+- What it does (EN): The most popular coding assistant from GitHub and OpenAI: completes code, writes functions and explains errors in your editor.
+- شرح (AR): مساعد البرمجة الأشهر من GitHub وOpenAI: يكمل الكود ويكتب الدوال ويشرح الأخطاء داخل محررك مباشرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://github.com/features/copilot
+
+### Cursor
+- What it does (EN): An AI-first code editor: edit whole projects with natural-language commands and deep codebase understanding.
+- شرح (AR): محرر كود مبني حول الذكاء الاصطناعي: عدّل مشاريع كاملة بأوامر نصية وفهم عميق لقاعدة الكود.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.cursor.com
+
+### Windsurf
+- What it does (EN): A smart editor whose Cascade agent writes, edits and runs code across multiple files step by step.
+- شرح (AR): محرر ذكي بوكيل (Cascade) يكتب ويعدّل وينفّذ الكود عبر ملفات متعددة خطوة بخطوة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://windsurf.com
+
+### Replit
+- What it does (EN): Code and deploy from the browser: an AI agent builds complete apps from your description and runs them instantly.
+- شرح (AR): برمج وانشر من المتصفح: وكيل ذكاء اصطناعي يبني التطبيقات كاملة من وصفك ويشغّلها فورًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://replit.com
+
+### v0 by Vercel
+- What it does (EN): Turn text prompts into ready React web interfaces with professional components — copy the code straight into your project.
+- شرح (AR): حوّل وصفك النصي لواجهات ويب جاهزة بـReact ومكوّنات احترافية، وانسخ الكود لمشروعك مباشرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://v0.dev
+
+### Tabnine
+- What it does (EN): Privacy-focused AI code completion that works with all major editors and learns your team's style.
+- شرح (AR): إكمال كود ذكي يركّز على الخصوصية، يعمل مع كل المحررات الشهيرة ويتعلّم من أسلوب فريقك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.tabnine.com
+
+### Bolt.new
+- What it does (EN): Build full web apps from a text prompt in the browser — code, UI and instant preview — then refine by chat and deploy.
+- شرح (AR): ابنِ تطبيقات ويب كاملة من وصف نصي داخل المتصفح: كود وواجهة وتشغيل فوري، ثم عدّل بالحوار وانشر.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://bolt.new
+
+### Lovable
+- What it does (EN): Turn your idea into a working web app from a simple description — UI, database and auth included, no coding experience needed.
+- شرح (AR): حوّل فكرتك إلى تطبيق ويب شغال بوصف بسيط: واجهات وقاعدة بيانات وتسجيل دخول، دون خبرة برمجية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://lovable.dev
+
+### Amazon Q Developer
+- What it does (EN): Amazon's developer assistant inside AWS and your IDE: build cloud apps, migrate legacy systems and explain complex code.
+- شرح (AR): مساعد أمازون للمطورين داخل AWS ومحرر الكود: بناء تطبيقات سحابية وترحيل أنظمة قديمة وشرح أكواد معقدة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://aws.amazon.com/q/developer/
+
+### Sourcegraph Cody
+- What it does (EN): A coding assistant that understands your entire codebase, answers questions about it and writes tests and fixes in your editor.
+- شرح (AR): مساعد برمجة يفهم قاعدة كود شركتك بالكامل ويجيب عن أسئلتها ويكتب اختبارات وإصلاحات داخل محررك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://sourcegraph.com/cody
+
+### Aider
+- What it does (EN): An open-source pair programmer in your terminal: edit project files with natural language, with full Git integration.
+- شرح (AR): مبرمج ثنائي مفتوح المصدر يعمل في الطرفية (Terminal): عدّل ملفات مشروعك بأوامر نصية مع تكامل Git كامل.
+- Pricing: Free / مجاني
+- Official website: https://aider.chat
+
+### Devin
+- What it does (EN): An autonomous AI software engineer: takes a full task, plans, codes, tests and delivers it as a pull request.
+- شرح (AR): مهندس برمجيات مستقل بالذكاء الاصطناعي: يستلم مهمة كاملة ويخطط ويكتب الكود ويختبره ويسلّمه كطلب دمج.
+- Pricing: Paid / مدفوع
+- Official website: https://devin.ai
+
+
+## Design & UI — تصميم وواجهات (12 tools)
+
+### Canva
+- What it does (EN): The easiest design platform for everyone: ready templates plus AI tools for images, text and video in one place.
+- شرح (AR): منصة التصميم الأسهل للجميع: قوالب جاهزة وأدوات ذكاء اصطناعي للصور والنصوص والفيديو في مكان واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.canva.com
+
+### Figma
+- What it does (EN): The standard for UI/UX design, with real-time collaboration and AI tools to speed up prototyping.
+- شرح (AR): معيار تصميم الواجهات وتجربة المستخدم، بتعاون لحظي وأدوات ذكاء اصطناعي لتسريع النماذج الأولية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.figma.com
+
+### Framer
+- What it does (EN): Build professional websites fast with AI help, from idea to published site with no code.
+- شرح (AR): ابنِ مواقع احترافية بسرعة بمساعدة الذكاء الاصطناعي، من الفكرة للنشر دون كود.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.framer.com
+
+### Uizard
+- What it does (EN): Turn a hand sketch or text prompt into an editable app or website design in minutes.
+- شرح (AR): حوّل رسمًا يدويًا أو وصفًا نصيًا إلى تصميم تطبيق أو موقع قابل للتعديل في دقائق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://uizard.io
+
+### Looka
+- What it does (EN): A logo and brand-identity maker: dozens of professional logo options with print- and social-ready files.
+- شرح (AR): صانع شعارات وهوية بصرية: عشرات المقترحات الاحترافية لشعار مشروعك مع ملفات جاهزة للطباعة والسوشيال.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://looka.com
+
+### Relume
+- What it does (EN): Plan and generate full website structures — sitemaps and wireframes — with AI, then export to Figma and Webflow.
+- شرح (AR): خطّط وابنِ هيكل مواقع كاملة (خريطة ووايرفريم) بالذكاء الاصطناعي ثم صدّرها إلى Figma وWebflow.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.relume.io
+
+### Stitch by Google
+- What it does (EN): Google's experimental tool generating app and website UIs from a prompt or image, with code and Figma export.
+- شرح (AR): أداة Google التجريبية لتوليد واجهات تطبيقات ومواقع من وصف نصي أو صورة، مع تصدير الكود وFigma.
+- Pricing: Free / مجاني
+- Official website: https://stitch.withgoogle.com
+
+### Visily
+- What it does (EN): Design app and website interfaces from text, screenshots or sketches — easy for non-designers and product teams.
+- شرح (AR): صمّم واجهات تطبيقات ومواقع من نص أو لقطة شاشة أو رسم يدوي، بسهولة لغير المصممين وفرق المنتجات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.visily.ai
+
+### Microsoft Designer
+- What it does (EN): Microsoft's AI designer: posts, invitations and graphics from a text prompt, with image generation and Microsoft account integration.
+- شرح (AR): مصمم مايكروسوفت الذكي: منشورات ودعوات وعروض من وصف نصي، مع توليد صور وتكامل مع حساب مايكروسوفت.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://designer.microsoft.com
+
+### Penpot
+- What it does (EN): A free, open-source UI design platform — a Figma alternative with real-time collaboration and open file formats.
+- شرح (AR): منصة تصميم واجهات مفتوحة المصدر ومجانية، بديل Figma بتعاون لحظي وملفات مفتوحة بلا قيود.
+- Pricing: Free / مجاني
+- Official website: https://penpot.app
+
+### Khroma
+- What it does (EN): Generate endless color palettes in your taste: it learns the colors you love and suggests ready combinations for projects.
+- شرح (AR): ولّد لوحات ألوان لا نهائية على ذوقك: يتعلم الألوان التي تحبها ويقترح تركيبات جاهزة لمشاريعك.
+- Pricing: Free / مجاني
+- Official website: https://www.khroma.co
+
+### Designs.ai
+- What it does (EN): An all-in-one design suite: logos, videos, posts and voiceovers with AI tools in a single subscription.
+- شرح (AR): حزمة تصميم متكاملة: شعارات وفيديوهات ومنشورات وتعليق صوتي بأدوات ذكاء اصطناعي في اشتراك واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://designs.ai
+
+
+## Productivity — إنتاجية وتنظيم (12 tools)
+
+### Notion
+- What it does (EN): Your all-in-one workspace: notes, projects and wikis, with an AI assistant that writes, summarizes and searches your pages.
+- شرح (AR): مساحة عملك الكاملة: ملاحظات ومشاريع وويكي، مع مساعد ذكاء اصطناعي يكتب ويلخّص ويبحث داخل صفحاتك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.notion.com
+
+### Gamma
+- What it does (EN): Presentations, documents and sites designed automatically from one idea — type the idea, get a finished deck.
+- شرح (AR): عروض تقديمية ومستندات ومواقع مصممة تلقائيًا من فكرة واحدة — اكتب الفكرة واحصل على عرض جاهز.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://gamma.app
+
+### Zapier
+- What it does (EN): Automation across thousands of apps without code, with AI agents connecting your tools and handling repetitive tasks.
+- شرح (AR): أتمتة بين آلاف التطبيقات دون برمجة، مع وكلاء ذكاء اصطناعي يربطون أدواتك وينفّذون المهام المتكررة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://zapier.com
+
+### Motion
+- What it does (EN): A smart calendar that auto-schedules your tasks and meetings by priority and deadline throughout the day.
+- شرح (AR): تقويم ذكي يرتّب مهامك واجتماعاتك تلقائيًا حسب الأولوية والمواعيد النهائية على مدار اليوم.
+- Pricing: Paid / مدفوع
+- Official website: https://www.usemotion.com
+
+### Fireflies.ai
+- What it does (EN): Joins your meetings for you: records, transcribes and summarizes calls, with smart search across past meetings.
+- شرح (AR): يحضر اجتماعاتك نيابة عنك: يسجّل ويفرّغ ويلخّص المكالمات مع بحث ذكي في كل اجتماعاتك السابقة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://fireflies.ai
+
+### Taskade
+- What it does (EN): Tasks, notes and mind maps for your team, with AI agents that build project plans automatically.
+- شرح (AR): مهام وملاحظات وخرائط ذهنية لفريقك مع وكلاء ذكاء اصطناعي يبنون خطط المشاريع تلقائيًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.taskade.com
+
+### Reclaim AI
+- What it does (EN): A smart calendar assistant that auto-books time for tasks, habits and meetings and organizes your day around priorities.
+- شرح (AR): مساعد تقويم ذكي يحجز وقتًا تلقائيًا لمهامك وعاداتك واجتماعاتك ويرتّب يومك حول أولوياتك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://reclaim.ai
+
+### Granola
+- What it does (EN): A smart meeting notepad: write rough notes and it turns them into a complete organized summary after each meeting — no bots joining.
+- شرح (AR): دفتر ملاحظات اجتماعات ذكي: اكتب ملاحظاتك الخشنة ويحوّلها لملخص منظم كامل بعد كل اجتماع، دون بوتات مزعجة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.granola.ai
+
+### tl;dv
+- What it does (EN): Records Zoom and Meet calls, transcribes and summarizes them in 30+ languages, and clips the key moments to share.
+- شرح (AR): يسجّل اجتماعات Zoom وMeet ويفرّغها ويلخّصها بأكثر من ٣٠ لغة، مع قصّ أهم اللحظات ومشاركتها.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://tldv.io
+
+### Mem
+- What it does (EN): Self-organizing notes: capture anything and AI finds it later, with an assistant that answers from your notes.
+- شرح (AR): ملاحظات ذاتية التنظيم: اكتب أي شيء وسيجده لك الذكاء الاصطناعي لاحقًا، مع مساعد يجيب من ملاحظاتك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://mem.ai
+
+### Sunsama
+- What it does (EN): A calm daily planner pulling tasks from all your tools into one realistic daily plan — end the day accomplished, not burned out.
+- شرح (AR): مخطط يومي هادئ يجمع مهامك من كل أدواتك في خطة يومية واقعية، لتنهي يومك بشعور إنجاز لا إرهاق.
+- Pricing: Paid / مدفوع
+- Official website: https://www.sunsama.com
+
+### Clockwise
+- What it does (EN): Automatically rearranges your team's calendars to create long focus blocks and reduce fragmented, meeting-heavy schedules.
+- شرح (AR): يرتّب تقويم فريقك تلقائيًا ليخلق فترات تركيز طويلة بلا اجتماعات، ويقلل تشتت الجداول المزدحمة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.getclockwise.com
+
+
+## Marketing & Sales — تسويق ومبيعات (12 tools)
+
+### Semrush
+- What it does (EN): An all-in-one digital marketing platform: SEO, competitor and keyword analysis with AI-powered content tools.
+- شرح (AR): منصة التسويق الرقمي الشاملة: تحليل SEO ومنافسين وكلمات مفتاحية ومحتوى مدعوم بالذكاء الاصطناعي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.semrush.com
+
+### HubSpot
+- What it does (EN): A CRM, marketing and sales platform with AI assistants for content, customer service and campaign management.
+- شرح (AR): منصة CRM وتسويق ومبيعات مع مساعدين بالذكاء الاصطناعي للمحتوى وخدمة العملاء وإدارة الحملات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.hubspot.com
+
+### AdCreative.ai
+- What it does (EN): Generate high-converting ad creatives for Facebook and Google in seconds, with predicted performance scores.
+- شرح (AR): توليد تصميمات إعلانات عالية التحويل لفيسبوك وجوجل في ثوانٍ، مع تقييم متوقع لأداء كل إعلان.
+- Pricing: Paid / مدفوع
+- Official website: https://www.adcreative.ai
+
+### Predis.ai
+- What it does (EN): Complete AI social media content: posts, videos, scheduling and competitor analysis from a single idea.
+- شرح (AR): محتوى سوشيال ميديا كامل بالذكاء الاصطناعي: منشورات وفيديوهات وجدولة وتحليل منافسين من فكرة واحدة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://predis.ai
+
+### Brand24
+- What it does (EN): Monitor what the web and social media say about your brand in real time, with AI sentiment analysis.
+- شرح (AR): راقب ما يُقال عن علامتك التجارية في الإنترنت والسوشيال لحظيًا، مع تحليل مشاعر بالذكاء الاصطناعي.
+- Pricing: Paid / مدفوع
+- Official website: https://brand24.com
+
+### Simplified
+- What it does (EN): An all-in-one marketing platform: design, writing, video and social scheduling with AI tools in one subscription.
+- شرح (AR): منصة تسويق متكاملة: تصميم وكتابة وفيديو وجدولة سوشيال ميديا بأدوات ذكاء اصطناعي في اشتراك واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://simplified.com
+
+### Creatify
+- What it does (EN): Turn any product URL into a complete video ad with a talking avatar — test dozens of ads fast for stores and marketers.
+- شرح (AR): حوّل رابط أي منتج إلى إعلان فيديو كامل بأفاتار يتكلم، لاختبار عشرات الإعلانات بسرعة للمتاجر والمسوّقين.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://creatify.ai
+
+### Madgicx
+- What it does (EN): An AI platform for Facebook and Instagram ads: targeting, budget optimization and reporting in one place.
+- شرح (AR): منصة إدارة إعلانات فيسبوك وإنستجرام بالذكاء الاصطناعي: استهداف وتحسين ميزانيات وتقارير من مكان واحد.
+- Pricing: Paid / مدفوع
+- Official website: https://madgicx.com
+
+### Pencil
+- What it does (EN): Generate many ad variations from creatives and copy, learning from your campaign results which version will win.
+- شرح (AR): ولّد نسخًا إعلانية متعددة من تصميمات ونصوص وتعلّم من نتائج حملاتك أي نسخة ستنجح أكثر.
+- Pricing: Paid / مدفوع
+- Official website: https://trypencil.com
+
+### Smartly.io
+- What it does (EN): Social ad automation for large brands: produce and optimize ad variations at scale across Facebook, TikTok and Snap.
+- شرح (AR): أتمتة إعلانات السوشيال للعلامات الكبيرة: إنتاج نسخ إعلانية ضخمة وتحسينها عبر فيسبوك وتيك توك وسناب.
+- Pricing: Paid / مدفوع
+- Official website: https://www.smartly.io
+
+### Persado
+- What it does (EN): Data-tested generated marketing language for enterprises: headlines and messages that measurably lift engagement and sales.
+- شرح (AR): لغة تسويقية مولّدة ومختبَرة بالبيانات للشركات الكبيرة: عناوين ورسائل ترفع التفاعل والمبيعات بشكل قابل للقياس.
+- Pricing: Paid / مدفوع
+- Official website: https://www.persado.com
+
+### Adbeat
+- What it does (EN): Ethical ad intelligence: uncover competitors' ads, budgets and channels to learn what works in your market.
+- شرح (AR): تجسّس تسويقي أخلاقي: اكتشف إعلانات منافسيك وميزانياتهم وقنواتهم لتتعلم ما ينجح في سوقك.
+- Pricing: Paid / مدفوع
+- Official website: https://www.adbeat.com
+
+
+## Research & Academia — بحث ودراسة أكاديمية (10 tools)
+
+### Elicit
+- What it does (EN): An academic research assistant searching millions of papers and extracting tables and findings for literature reviews.
+- شرح (AR): مساعد بحث أكاديمي يبحث في ملايين الأوراق العلمية ويستخرج منها الجداول والنتائج لمراجعات الأدبيات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://elicit.com
+
+### Consensus
+- What it does (EN): Ask a scientific question and get an answer built only on peer-reviewed papers, with a consensus meter.
+- شرح (AR): اسأل سؤالًا علميًا واحصل على إجابة مبنية على أوراق بحثية محكّمة فقط، مع مؤشر إجماع العلماء.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://consensus.app
+
+### SciSpace
+- What it does (EN): Explain any research paper in simple language, chat with PDFs, and search hundreds of millions of papers in one place.
+- شرح (AR): اشرح أي ورقة بحثية بلغة بسيطة، وتحدّث مع ملفات PDF، وابحث في مئات ملايين الأبحاث من مكان واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://scispace.com
+
+### Scite
+- What it does (EN): See whether later studies support or contradict a paper's findings, through smart citation analysis.
+- شرح (AR): اعرف إن كانت الدراسات اللاحقة تدعم نتيجة بحث ما أو تناقضها، عبر تحليل الاستشهادات العلمية بذكاء.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://scite.ai
+
+### Semantic Scholar
+- What it does (EN): A free academic search engine from the Allen Institute: smart summaries and citation graphs for 200M+ papers.
+- شرح (AR): محرك بحث أكاديمي مجاني من معهد Allen: ملخصات ذكية وخرائط استشهادات لأكثر من ٢٠٠ مليون ورقة علمية.
+- Pricing: Free / مجاني
+- Official website: https://www.semanticscholar.org
+
+### Research Rabbit
+- What it does (EN): Discover papers and authors like Spotify for research: collections that automatically expand with new relevant work.
+- شرح (AR): اكتشف أبحاثًا وباحثين مرتبطين باهتمامك كأنه سبوتيفاي للأبحاث: مجموعات تتوسع تلقائيًا بأوراق جديدة.
+- Pricing: Free / مجاني
+- Official website: https://www.researchrabbit.ai
+
+### Litmaps
+- What it does (EN): Interactive visual maps of scientific literature: trace how any topic evolved and who its key authors are.
+- شرح (AR): خرائط بصرية تفاعلية للأدبيات العلمية: تتبّع كيف تطوّر أي موضوع ومن هم الباحثون المؤثرون فيه.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.litmaps.com
+
+### Connected Papers
+- What it does (EN): From a single paper, build a visual graph of all related research to understand a new field fast.
+- شرح (AR): من ورقة واحدة ابنِ خريطة بصرية لكل الأبحاث المرتبطة بها لتفهم أي مجال جديد بسرعة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.connectedpapers.com
+
+### Humata
+- What it does (EN): Chat with your documents and PDFs: ask questions and get answers cited to their exact place in the file, fast.
+- شرح (AR): تحدّث مع مستنداتك وملفات PDF: اسأل واحصل على إجابات موثّقة بمواضعها داخل الملف، بسرعة كبيرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.humata.ai
+
+### Scholarcy
+- What it does (EN): Summarize long research papers into quick flashcards with key findings, tables and references — read faster and smarter.
+- شرح (AR): لخّص الأوراق البحثية الطويلة في بطاقات سريعة بأهم النتائج والجداول والمراجع، لقراءة أسرع وأذكى.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.scholarcy.com
+
+
+## Education & Learning — تعليم وتدريب (10 tools)
+
+### Khanmigo
+- What it does (EN): Khan Academy's AI tutor: guides students step by step without giving away answers, with strong tools for teachers and parents.
+- شرح (AR): مدرّس Khan Academy الذكي: يرشد الطلاب خطوة بخطوة دون إعطاء الحل مباشرة، وأدوات قوية للمعلمين وأولياء الأمور.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.khanmigo.ai
+
+### Duolingo
+- What it does (EN): The world's most popular language learning app: short fun lessons, with AI conversations and explanations in the Max plan.
+- شرح (AR): تعلّم اللغات الأشهر عالميًا بدروس قصيرة ممتعة، مع محادثات وشرح ذكاء اصطناعي في باقة Max.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.duolingo.com
+
+### Quizlet
+- What it does (EN): Smart flashcards and quizzes: turn your notes into study sets and auto-generated practice questions.
+- شرح (AR): بطاقات تعليمية واختبارات ذكية: حوّل ملاحظاتك لمجموعات مذاكرة وأسئلة تدريبية مولّدة تلقائيًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://quizlet.com
+
+### Photomath
+- What it does (EN): Snap any math problem and get a detailed step-by-step solution — from basic arithmetic to calculus and algebra.
+- شرح (AR): صوّر أي مسألة رياضيات واحصل على حل مفصّل خطوة بخطوة — من الحساب البسيط حتى التفاضل والجبر.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://photomath.com
+
+### Brilliant
+- What it does (EN): Learn math, science, coding and data science through short interactive lessons that build deep understanding by doing.
+- شرح (AR): تعلّم الرياضيات والعلوم والبرمجة وعلوم البيانات بدروس تفاعلية قصيرة تبني الفهم العميق بالتجربة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://brilliant.org
+
+### MagicSchool AI
+- What it does (EN): The leading teacher platform: 80+ tools for lesson planning, assessment, assignments and parent communication.
+- شرح (AR): منصة المعلمين الأولى: أكثر من ٨٠ أداة لتخطيط الدروس والتقييم والواجبات والتواصل مع أولياء الأمور.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.magicschool.ai
+
+### Diffit
+- What it does (EN): Turn any text, video or topic into leveled reading materials for every student, with ready questions and activities.
+- شرح (AR): حوّل أي نص أو فيديو أو موضوع إلى مواد قراءة بمستويات مختلفة تناسب كل طالب، مع أسئلة وأنشطة جاهزة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://web.diffit.me
+
+### SchoolAI
+- What it does (EN): Safe AI learning spaces for classrooms: virtual tutors and historical figures students chat with under teacher oversight.
+- شرح (AR): مساحات تعلّم ذكية آمنة للفصول: مدرّسون افتراضيون وشخصيات تاريخية يتحدث معها الطلاب تحت إشراف المعلم.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://schoolai.com
+
+### Curipod
+- What it does (EN): Interactive lessons generated in minutes: slides, polls, drawings and collaborative activities that boost class engagement.
+- شرح (AR): دروس تفاعلية مولّدة في دقائق: شرائح واستطلاعات ورسوم وأنشطة تشاركية ترفع تفاعل الطلاب في الفصل.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://curipod.com
+
+### Eduaide.Ai
+- What it does (EN): A smart teacher workspace: lesson plans, resources, assessments and personalized student feedback in one place.
+- شرح (AR): مساحة عمل المعلم الذكية: خطط دروس وموارد وتقييمات وتغذية راجعة شخصية للطلاب في مكان واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.eduaide.ai
+
+
+## Translation & Language — ترجمة ولغات (10 tools)
+
+### DeepL
+- What it does (EN): The world's most accurate translator with natural fluency: full-document translation and style alternatives in 30+ languages including Arabic.
+- شرح (AR): المترجم الأدق عالميًا بنصوص طبيعية السلاسة: ترجمة مستندات كاملة وبدائل أسلوبية، بـ٣٠+ لغة منها العربية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.deepl.com
+
+### Google Translate
+- What it does (EN): Google's free translator: text, websites, documents, camera and voice conversations in 200+ languages, for everyone.
+- شرح (AR): مترجم جوجل المجاني: نصوص ومواقع ومستندات وكاميرا ومحادثات صوتية بأكثر من ٢٠٠ لغة، متاح للجميع.
+- Pricing: Free / مجاني
+- Official website: https://translate.google.com
+
+### Microsoft Translator
+- What it does (EN): Microsoft's free translation for text, conversations and websites in 100+ languages, built into Office and Edge.
+- شرح (AR): ترجمة مايكروسوفت المجانية للنصوص والمحادثات والمواقع بأكثر من ١٠٠ لغة، مدمجة في منتجات Office وEdge.
+- Pricing: Free / مجاني
+- Official website: https://translator.microsoft.com
+
+### Naver Papago
+- What it does (EN): Naver's translator, especially strong in Asian languages: accurate text, image, website and conversation translation.
+- شرح (AR): مترجم Naver الكوري المميز خاصة في اللغات الآسيوية: ترجمة نصوص وصور ومواقع ومحادثات بدقة عالية.
+- Pricing: Free / مجاني
+- Official website: https://papago.naver.com
+
+### Reverso
+- What it does (EN): Contextual translation with real examples from films and documents: see how words are actually used, with checks and synonyms.
+- شرح (AR): ترجمة سياقية بأمثلة حقيقية من أفلام ووثائق: افهم كيف تُستخدم الكلمة فعلًا، مع تدقيق ومرادفات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.reverso.net
+
+### Smartcat
+- What it does (EN): A localization platform for companies: AI translation, collaboration with professional linguists and full language project management.
+- شرح (AR): منصة توطين (Localization) للشركات: ترجمة ذكية وتعاون مع مترجمين محترفين وإدارة مشاريع لغوية كاملة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.smartcat.com
+
+### Lokalise
+- What it does (EN): Localize your app, website and product into dozens of languages with automated workflows for developers and designers.
+- شرح (AR): وطّن تطبيقك وموقعك ومنتجك لعشرات اللغات بسير عمل آلي يتكامل مع أدوات المطورين والمصممين.
+- Pricing: Paid / مدفوع
+- Official website: https://lokalise.com
+
+### Crowdin
+- What it does (EN): A collaborative translation platform for software and content: translation memory, AI suggestions and a translator community.
+- شرح (AR): منصة ترجمة تعاونية للبرمجيات والمحتوى: ذاكرة ترجمة واقتراحات ذكية ومجتمع مترجمين لمشاريعك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://crowdin.com
+
+### Rask AI
+- What it does (EN): Dub and translate videos into 130+ languages in the speaker's own voice, with lip-sync — for global creators.
+- شرح (AR): دبلجة وترجمة فيديوهات لأكثر من ١٣٠ لغة بنفس صوت المتحدث، مع مزامنة شفاه — لصنّاع المحتوى العالمي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.rask.ai
+
+### Lara Translate
+- What it does (EN): Translated's modern translator trained on full context: meaning- and style-aware translations that explain their choices.
+- شرح (AR): مترجم Translated الحديث المدرب على سياق كامل: ترجمات واعية بالمعنى والأسلوب مع شرح لقرارات الترجمة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://lara.translate.com
+
+
+## Presentations — عروض تقديمية (10 tools)
+
+### Beautiful.ai
+- What it does (EN): Smart slides that design themselves as you type: fast professional decks for teams and companies, no designer needed.
+- شرح (AR): شرائح ذكية تظبط تصميمها بنفسها أثناء الكتابة: عروض احترافية سريعة للفرق والشركات دون مصمم.
+- Pricing: Paid / مدفوع
+- Official website: https://www.beautiful.ai
+
+### Pitch
+- What it does (EN): Elegant collaborative presentations for startups and sales, with strong templates and view analytics for shared decks.
+- شرح (AR): عروض تقديمية تعاونية أنيقة للشركات الناشئة والمبيعات، مع قوالب قوية وتحليلات مشاهدة للعروض المرسلة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://pitch.com
+
+### SlidesAI
+- What it does (EN): Turn any text into an organized, designed Google Slides or PowerPoint deck in seconds, in 100+ languages.
+- شرح (AR): حوّل أي نص إلى عرض Google Slides أو PowerPoint منظم ومصمم في ثوانٍ، وبأكثر من ١٠٠ لغة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.slidesai.io
+
+### Decktopus
+- What it does (EN): Create complete decks and business proposals with generated text and images, plus data-collection forms inside the deck.
+- شرح (AR): أنشئ عروضًا ومقترحات أعمال كاملة بصور ونصوص مولّدة، مع نماذج جمع بيانات داخل العرض نفسه.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.decktopus.com
+
+### Presentations.AI
+- What it does (EN): From one idea to a full on-brand presentation, exportable to PowerPoint and easy to edit.
+- شرح (AR): من فكرة واحدة إلى عرض كامل متوافق مع هوية علامتك، قابل للتصدير إلى PowerPoint وتحريره بسهولة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.presentations.ai
+
+### Plus AI
+- What it does (EN): A presentation assistant working inside Google Slides and PowerPoint: create and edit slides without leaving your tool.
+- شرح (AR): مساعد عروض يعمل داخل Google Slides وPowerPoint مباشرة: أنشئ وعدّل الشرائح دون مغادرة أداتك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.plusdocs.com
+
+### Slidebean
+- What it does (EN): Investor pitch decks for startups: write the content and let AI arrange the design and narrative.
+- شرح (AR): عروض مستثمرين (Pitch Decks) للشركات الناشئة: اكتب المحتوى ودع الذكاء يرتّب التصميم والسرد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://slidebean.com
+
+### Prezi
+- What it does (EN): Visually moving, non-linear presentations that grab attention, with AI generation from an idea or document.
+- شرح (AR): عروض بصرية متحركة غير خطية تلفت الانتباه، مع توليد عروض ذكي من فكرة أو مستند.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://prezi.com
+
+### AiPPT
+- What it does (EN): Generate complete PowerPoint decks from a topic or file, with thousands of ready templates for work and education.
+- شرح (AR): ولّد عروض PowerPoint كاملة من موضوع أو ملف، مع آلاف القوالب الجاهزة للعمل والتعليم.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.aippt.com
+
+### Tome
+- What it does (EN): Build presentations and visual narratives fast from a single idea, with flexible pages mixing text, images and data.
+- شرح (AR): ابنِ عروضًا وسردًا بصريًا سريعًا من فكرة واحدة، بصفحات مرنة تجمع نصوصًا وصورًا وبيانات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://tome.app
+
+
+## No-Code Builders — بناء مواقع وتطبيقات بدون كود (10 tools)
+
+### Webflow
+- What it does (EN): Build professional websites visually without code, with fast hosting, a powerful CMS and full design control.
+- شرح (AR): ابنِ مواقع احترافية بصريًا دون كود، مع استضافة سريعة ونظام إدارة محتوى قوي وتحكم تصميمي كامل.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://webflow.com
+
+### Bubble
+- What it does (EN): Build complete web apps with databases, logins and complex logic — all drag-and-drop, no code.
+- شرح (AR): ابنِ تطبيقات ويب كاملة بقواعد بيانات وتسجيل دخول ومنطق معقد — كل ذلك بالسحب والإفلات دون كود.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://bubble.io
+
+### Wix
+- What it does (EN): A popular site builder whose AI creates your site from your answers, with stores, bookings and marketing built in.
+- شرح (AR): منشئ مواقع شهير بمساعد ذكي يبني موقعك من إجاباتك، مع متاجر وحجوزات وأدوات تسويق مدمجة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.wix.com
+
+### Squarespace
+- What it does (EN): Elegant websites with refined templates and the Blueprint AI assistant — favored by portfolios, stores and restaurants.
+- شرح (AR): مواقع أنيقة بتصميمات راقية ومساعد Blueprint الذكي، مفضلة للمحافظ الفنية والمتاجر والمطاعم.
+- Pricing: Paid / مدفوع
+- Official website: https://www.squarespace.com
+
+### Glide
+- What it does (EN): Turn spreadsheets into internal business apps and client portals in minutes, with zero code.
+- شرح (AR): حوّل جداول بياناتك إلى تطبيقات أعمال داخلية وبوابات عملاء في دقائق، دون أي كود.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.glideapps.com
+
+### Softr
+- What it does (EN): Build portals and web apps from Airtable and Google Sheets data with ready blocks and user permissions.
+- شرح (AR): ابنِ بوابات وتطبيقات ويب من بيانات Airtable وGoogle Sheets بقوالب جاهزة وصلاحيات مستخدمين.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.softr.io
+
+### Adalo
+- What it does (EN): Design real mobile apps and publish them to app stores with drag-and-drop — no coding.
+- شرح (AR): صمّم تطبيقات جوال حقيقية وانشرها على متاجر التطبيقات بالسحب والإفلات، دون برمجة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.adalo.com
+
+### Durable
+- What it does (EN): Your business website in 30 seconds: an AI builder with domain, CRM and invoicing tools included.
+- شرح (AR): موقع أعمالك في ٣٠ ثانية: منشئ ذكي يجهز الموقع والنطاق وأدوات إدارة العملاء والفواتير.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://durable.co
+
+### 10Web
+- What it does (EN): Build or recreate any website on WordPress with AI, with fast hosting and automatic performance optimization.
+- شرح (AR): ابنِ أو انسخ أي موقع إلى WordPress بالذكاء الاصطناعي، مع استضافة سريعة وتحسين أداء تلقائي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://10web.io
+
+### FlutterFlow
+- What it does (EN): Visually build mobile and web apps on Flutter and export clean code, with AI help for UI and logic.
+- شرح (AR): ابنِ تطبيقات جوال وويب بصريًا بتقنية Flutter وصدّر الكود النظيف، مع مساعد ذكي للواجهات والمنطق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://flutterflow.io
+
+
+## Data & Spreadsheets — تحليل بيانات وجداول (10 tools)
+
+### Julius AI
+- What it does (EN): Analyze Excel and CSV files by chatting: ask questions and get charts, tables and statistical insights without formulas.
+- شرح (AR): حلّل ملفات Excel وCSV بالحوار: اسأل واحصل على رسوم وجداول ورؤى إحصائية دون صيغ معقدة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://julius.ai
+
+### Formula Bot
+- What it does (EN): Turn plain text into Excel and Google Sheets formulas instantly, with AI data analysis and generated reports.
+- شرح (AR): حوّل وصفك النصي إلى صيغ Excel وGoogle Sheets فورًا، مع تحليل بيانات وتقارير مولّدة تلقائيًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://formulabot.com
+
+### Rows
+- What it does (EN): Modern spreadsheets with an AI assistant and live integrations for marketing and finance data, beautifully shareable.
+- شرح (AR): جداول بيانات حديثة بمساعد ذكي واتصالات مباشرة بأدوات التسويق والمال، لمشاركة تحليلات حية جميلة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://rows.com
+
+### Akkio
+- What it does (EN): No-code business predictions: upload your data and build sales and churn forecasting models in minutes.
+- شرح (AR): تنبؤات أعمال دون كود: ارفع بياناتك وابنِ نماذج توقع مبيعات وتسرب عملاء في دقائق.
+- Pricing: Paid / مدفوع
+- Official website: https://www.akkio.com
+
+### Tableau
+- What it does (EN): Salesforce's leading data visualization platform: interactive dashboards and natural-language AI insights for data teams.
+- شرح (AR): منصة Salesforce الرائدة لتصور البيانات: لوحات تفاعلية ورؤى ذكية بلغة طبيعية لفرق البيانات.
+- Pricing: Paid / مدفوع
+- Official website: https://www.tableau.com
+
+### Microsoft Power BI
+- What it does (EN): Microsoft's interactive business reports and dashboards, with Copilot summarizing data and answering by chat.
+- شرح (AR): تقارير ولوحات أعمال تفاعلية من مايكروسوفت، مع مساعد Copilot يلخّص البيانات ويجيب عنها بالحوار.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://powerbi.microsoft.com
+
+### Bricks
+- What it does (EN): Turn Excel and CSV files into designed dashboards and reports automatically in seconds, ready to share.
+- شرح (AR): حوّل ملفات Excel وCSV إلى لوحات متابعة وتقارير مصممة تلقائيًا في ثوانٍ، جاهزة للمشاركة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.thebricks.com
+
+### Numerous.ai
+- What it does (EN): Use AI models inside spreadsheet cells: classify, extract and write across thousands of rows at once.
+- شرح (AR): استخدم قوة نماذج الذكاء الاصطناعي داخل خلايا جداولك: تصنيف واستخراج وكتابة لآلاف الصفوف دفعة واحدة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://numerous.ai
+
+### Obviously AI
+- What it does (EN): Ready machine-learning predictions with no code or data team: upload a table and get reliable forecasts.
+- شرح (AR): نماذج تعلم آلي وتنبؤات جاهزة دون كود أو فريق بيانات: ارفع جدولًا واحصل على توقعات موثوقة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.obviously.ai
+
+### Polymer
+- What it does (EN): Turn spreadsheets into a searchable database with smart dashboards — fast analysis without complex setup.
+- شرح (AR): حوّل جداولك إلى قاعدة بيانات قابلة للبحث بلوحات ذكية، لتحليل سريع دون إعدادات معقدة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.polymersearch.com
+
+
+## SEO — تحسين محركات البحث SEO (10 tools)
+
+### Ahrefs
+- What it does (EN): A giant for backlink, keyword and competitor analysis, with an AI content writer and full site audit tools.
+- شرح (AR): عملاق تحليل الروابط والكلمات المفتاحية والمنافسين، مع كاتب محتوى ذكي وأدوات تدقيق مواقع شاملة.
+- Pricing: Paid / مدفوع
+- Official website: https://ahrefs.com
+
+### Surfer
+- What it does (EN): Write SEO-aligned articles as you go: real-time guidance on keywords, headings and structure based on Google results.
+- شرح (AR): اكتب مقالات متوافقة مع SEO أثناء الكتابة: إرشادات لحظية للكلمات والعناوين والبنية بناءً على نتائج جوجل.
+- Pricing: Paid / مدفوع
+- Official website: https://surferseo.com
+
+### Frase
+- What it does (EN): Research and write SEO content fast: research briefs and AI writing based on the top results in your niche.
+- شرح (AR): ابحث واكتب محتوى SEO بسرعة: ملخصات بحث وكتابة ذكية مبنية على أعلى النتائج في مجالك.
+- Pricing: Paid / مدفوع
+- Official website: https://www.frase.io
+
+### Clearscope
+- What it does (EN): Optimize articles with precise keyword reports used by top publishers, to rank content with confidence.
+- شرح (AR): حسّن مقالاتك بتقارير كلمات دقيقة يستخدمها كبار الناشرين، لرفع ترتيب المحتوى بثقة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.clearscope.io
+
+### NeuronWriter
+- What it does (EN): An SEO content editor with semantic analysis, topic planning and AI writing — strong value for bloggers and agencies.
+- شرح (AR): محرر محتوى SEO بتحليل دلالي وتخطيط مواضيع وكتابة ذكية — قيمة قوية مقابل السعر للمدونين والوكالات.
+- Pricing: Paid / مدفوع
+- Official website: https://neuronwriter.com
+
+### RankIQ
+- What it does (EN): A low-competition keyword library for bloggers, with clear optimization reports to rank older posts higher.
+- شرح (AR): مكتبة كلمات مفتاحية منخفضة المنافسة للمدونين، مع تقارير تحسين واضحة لرفع ترتيب المقالات القديمة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.rankiq.com
+
+### Alli AI
+- What it does (EN): Automate technical and on-page SEO fixes across thousands of pages at once — for agencies and large sites.
+- شرح (AR): أتمتة تحسينات SEO التقنية والداخلية على آلاف الصفحات دفعة واحدة، للوكالات والمواقع الكبيرة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.alliai.com
+
+### SEO.ai
+- What it does (EN): A writer for long, high-quality SEO articles with keyword research and on-page optimization, for marketers and creators.
+- شرح (AR): كاتب مقالات SEO طويلة بجودة عالية مع بحث كلمات وتحسين داخلي، موجه للمسوقين وصناع المحتوى.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://seo.ai
+
+### MarketMuse
+- What it does (EN): Plan full content strategies by analyzing topic gaps on your site versus competitors, with clear priorities.
+- شرح (AR): خطط استراتيجية محتوى كاملة بتحليل فجوات المواضيع في موقعك مقارنة بالمنافسين، بأولويات واضحة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.marketmuse.com
+
+### WordLift
+- What it does (EN): Smart semantic SEO: structured data and knowledge graphs that help Google and AI understand and surface your content.
+- شرح (AR): SEO دلالي ذكي: بيانات منظمة ورسوم معرفية ترفع فهم جوجل والذكاء الاصطناعي لمحتواك وظهوره.
+- Pricing: Paid / مدفوع
+- Official website: https://wordlift.io
+
+
+## Social Media — إدارة سوشيال ميديا (10 tools)
+
+### Buffer
+- What it does (EN): Simple social scheduling, publishing and analytics, with an AI assistant that writes and adapts posts per platform.
+- شرح (AR): جدولة ونشر وتحليل سوشيال ميديا ببساطة، مع مساعد ذكي يكتب ويعيد صياغة منشوراتك لكل منصة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://buffer.com
+
+### Hootsuite
+- What it does (EN): Manage all your accounts from one dashboard, with OwlyWriter AI writing posts and suggesting best times to publish.
+- شرح (AR): إدارة كل حساباتك من لوحة واحدة، مع OwlyWriter لكتابة المنشورات واقتراح أفضل أوقات النشر.
+- Pricing: Paid / مدفوع
+- Official website: https://www.hootsuite.com
+
+### Later
+- What it does (EN): A visual planner for Instagram, TikTok and Pinterest, with AI captions, hashtag suggestions and shoppable links.
+- شرح (AR): مخطط بصري لإنستجرام وتيك توك وبنترست، مع كتابة تعليقات ذكية واقتراح هاشتاجات وروابط بيع.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://later.com
+
+### Metricool
+- What it does (EN): Scheduling, analytics and social ads in one affordable tool, with professional reports for clients and teams.
+- شرح (AR): جدولة وتحليل وإعلانات سوشيال في أداة واحدة بأسعار مناسبة، مع تقارير احترافية للعملاء والفرق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://metricool.com
+
+### Ocoya
+- What it does (EN): Create and schedule complete social content — generated designs, copy and hashtags — with auto-posting everywhere.
+- شرح (AR): أنشئ وجدول محتوى سوشيال كاملًا: تصميمات ونصوص وهاشتاجات مولّدة، مع نشر تلقائي لكل المنصات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.ocoya.com
+
+### Flick
+- What it does (EN): A smart Instagram assistant: content ideas, post writing, researched hashtags and analytics for creators.
+- شرح (AR): مساعد إنستجرام الذكي: أفكار محتوى وكتابة منشورات وهاشتاجات مدروسة وتحليل أداء لصناع المحتوى.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.flick.social
+
+### Vista Social
+- What it does (EN): Full social management with smart scheduling, a unified inbox and AI replies — great for agencies and small teams.
+- شرح (AR): إدارة سوشيال شاملة بجدولة ذكية وصندوق وارد موحد وردود ذكية، مناسبة للوكالات والفرق الصغيرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://vistasocial.com
+
+### Typefully
+- What it does (EN): Write and schedule X threads and LinkedIn posts with a clean writing experience and clear growth analytics.
+- شرح (AR): اكتب وجدول سلاسل X (تويتر) ومنشورات LinkedIn بتجربة كتابة نظيفة وتحليلات نمو واضحة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://typefully.com
+
+### Publer
+- What it does (EN): Bulk scheduling for all platforms with AI content and design generation, auto watermarks and reports.
+- شرح (AR): جدولة جماعية لكل المنصات مع توليد محتوى وتصميمات ذكية وعلامات مائية تلقائية وتقارير.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://publer.com
+
+### SocialBee
+- What it does (EN): Organize content into categories that recycle automatically, with AI writing, short links and team analytics.
+- شرح (AR): نظّم محتواك في فئات تُعاد جدولتها تلقائيًا، مع كتابة ذكية وروابط مختصرة وتحليلات للفرق.
+- Pricing: Paid / مدفوع
+- Official website: https://socialbee.com
+
+
+## E-commerce — تجارة إلكترونية ومتاجر (10 tools)
+
+### Shopify Sidekick
+- What it does (EN): Shopify Magic tools and the Sidekick assistant: product descriptions, emails and reports generated inside your store.
+- شرح (AR): أدوات Shopify Magic ومساعد Sidekick: أوصاف منتجات ورسائل وتقارير مولّدة داخل متجرك مباشرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.shopify.com/magic
+
+### Klaviyo
+- What it does (EN): Email and SMS marketing for online stores with smart segments and automations that grow sales from existing customers.
+- شرح (AR): تسويق بريدي ورسائل للمتاجر الإلكترونية بتقسيمات ذكية وأتمتة ترفع المبيعات من عملائك الحاليين.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.klaviyo.com
+
+### Octane AI
+- What it does (EN): Interactive product quizzes that recommend the right product to each shopper and collect data that lifts conversions.
+- شرح (AR): اختبارات تفاعلية (Quizzes) ترشّح المنتج المناسب لكل عميل وتجمع بيانات ترفع التحويل والمبيعات.
+- Pricing: Paid / مدفوع
+- Official website: https://www.octaneai.com
+
+### Yotpo
+- What it does (EN): Reviews, loyalty and referrals for stores: collect convincing reviews and turn customers into promoters.
+- شرح (AR): تقييمات وولاء وإحالات للمتاجر: اجمع مراجعات مقنعة وحوّل عملاءك لمسوّقين ببرامج ذكية.
+- Pricing: Paid / مدفوع
+- Official website: https://www.yotpo.com
+
+### Gorgias
+- What it does (EN): A helpdesk built for e-commerce: AI replies and automation connecting support to sales on Shopify and more.
+- شرح (AR): منصة دعم مصممة للمتاجر الإلكترونية: ردود ذكية وأتمتة تربط الدعم بالمبيعات على Shopify وغيرها.
+- Pricing: Paid / مدفوع
+- Official website: https://www.gorgias.com
+
+### Doofinder
+- What it does (EN): Smart on-site search that understands shopper intent and suggests products, lifting sales from existing traffic.
+- شرح (AR): بحث داخلي ذكي لمتجرك يفهم نية العميل ويقترح المنتجات، لرفع المبيعات من زوار متجرك الحاليين.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.doofinder.com
+
+### Nosto
+- What it does (EN): Personalize shopping for every visitor: product recommendations, offers and smart popups learning from behavior.
+- شرح (AR): تخصيص تجربة التسوق لكل زائر: توصيات منتجات وعروض ونوافذ ذكية تتعلم من سلوك عملائك.
+- Pricing: Paid / مدفوع
+- Official website: https://www.nosto.com
+
+### Algolia
+- What it does (EN): Lightning-fast search and product discovery with AI recommendations, used by the world's biggest stores and sites.
+- شرح (AR): بحث واكتشاف منتجات فائق السرعة بتوصيات ذكية، تستخدمه أكبر المتاجر والمواقع العالمية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.algolia.com
+
+### Clerk.io
+- What it does (EN): Search, recommendations and personalized email for stores: show each customer what they actually want, at the right time.
+- شرح (AR): بحث وتوصيات وبريد مخصص للمتاجر: أظهر لكل عميل ما يريد شراءه فعلًا في الوقت المناسب.
+- Pricing: Paid / مدفوع
+- Official website: https://www.clerk.io
+
+### Rebuy
+- What it does (EN): Smart upsells and cross-sells inside Shopify that automatically raise average order value.
+- شرح (AR): عروض بيع إضافي ومتقاطع ذكية (Upsells) داخل Shopify ترفع متوسط قيمة الطلب تلقائيًا.
+- Pricing: Paid / مدفوع
+- Official website: https://rebuyengine.com
+
+
+## Sales & CRM — مبيعات وإدارة عملاء CRM (10 tools)
+
+### Salesforce Einstein
+- What it does (EN): Salesforce AI inside the world's top CRM: sales forecasts, call summaries and generated outreach for sales teams.
+- شرح (AR): ذكاء Salesforce داخل أقوى CRM عالمي: توقعات مبيعات وتلخيص مكالمات ورسائل مولّدة لفرق المبيعات.
+- Pricing: Paid / مدفوع
+- Official website: https://www.salesforce.com/einstein/
+
+### Pipedrive
+- What it does (EN): A simple CRM loved by small sales teams, with an AI assistant flagging key deals and next steps.
+- شرح (AR): CRM بسيط محبوب لدى فرق المبيعات الصغيرة، مع مساعد ذكي ينبّهك لأهم الصفقات والخطوات التالية.
+- Pricing: Paid / مدفوع
+- Official website: https://www.pipedrive.com
+
+### Zoho CRM
+- What it does (EN): A full CRM with the Zia AI assistant: forecasts, analytics and automation at startup-friendly prices.
+- شرح (AR): نظام CRM متكامل بمساعد Zia الذكي: توقعات وتحليلات وأتمتة بأسعار مناسبة للشركات الناشئة والمتوسطة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.zoho.com/crm/
+
+### Freshsales
+- What it does (EN): Freshworks' CRM with the Freddy AI assistant: lead scoring, deal summaries and generated emails in your pipeline.
+- شرح (AR): CRM من Freshworks بمساعد Freddy: تقييم عملاء محتملين وتلخيص صفقات وبريد مولّد داخل الأنبوب البيعي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.freshworks.com/crm/sales/
+
+### Gong
+- What it does (EN): Revenue intelligence from sales calls: analyze customer conversations to learn why deals are won or lost.
+- شرح (AR): ذكاء إيرادات من مكالمات المبيعات: حلّل محادثات عملائك لتعرف لماذا تُربح الصفقات أو تُخسر.
+- Pricing: Paid / مدفوع
+- Official website: https://www.gong.io
+
+### Clay
+- What it does (EN): Enrich prospect data from 100+ sources with AI workflows, building hyper-targeted outreach lists.
+- شرح (AR): إثراء بيانات العملاء المحتملين من أكثر من ١٠٠ مصدر بسير عمل ذكي، لبناء قوائم استهداف دقيقة جدًا.
+- Pricing: Paid / مدفوع
+- Official website: https://www.clay.com
+
+### Apollo.io
+- What it does (EN): A huge prospect database with AI outreach sequences to build B2B pipeline fast.
+- شرح (AR): قاعدة بيانات عملاء محتملين ضخمة مع تسلسلات بريد ذكية للوصول وبناء خط مبيعات B2B بسرعة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.apollo.io
+
+### Outreach
+- What it does (EN): A sales execution platform for large teams: multi-channel sequences and AI analytics on rep performance.
+- شرح (AR): منصة تنفيذ مبيعات للفرق الكبيرة: تسلسلات تواصل متعددة القنوات وتحليلات ذكية لأداء المندوبين.
+- Pricing: Paid / مدفوع
+- Official website: https://www.outreach.io
+
+### Avoma
+- What it does (EN): Automatic sales meeting notes with conversation and objection analysis, synced to your CRM.
+- شرح (AR): ملاحظات اجتماعات مبيعات تلقائية مع تحليل محادثات ونقاط اعتراض العملاء، متصلة بـCRM الخاص بك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.avoma.com
+
+### Close
+- What it does (EN): A fast inside-sales CRM with built-in calling, email and SMS, built for high-activity sales teams.
+- شرح (AR): CRM مبيعات داخلية سريع باتصال وبريد ورسائل مدمجة، مصمم لفرق المبيعات عالية النشاط.
+- Pricing: Paid / مدفوع
+- Official website: https://close.com
+
+
+## Customer Support — دعم عملاء (10 tools)
+
+### Intercom Fin
+- What it does (EN): Intercom's AI support agent resolving customer questions from your help center accurately, escalating complex cases to humans.
+- شرح (AR): وكيل دعم Intercom الذكي الذي يحل أسئلة العملاء من مركز مساعدتك بدقة، ويحوّل المعقد لفريقك البشري.
+- Pricing: Paid / مدفوع
+- Official website: https://www.intercom.com/fin
+
+### Zendesk AI
+- What it does (EN): Global customer support with AI bots, smart replies and ticket automation, used by thousands of companies.
+- شرح (AR): دعم عملاء عالمي ببوتات وردود ذكية وأتمتة تذاكر، تستخدمه آلاف الشركات الكبيرة والصغيرة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.zendesk.com/ai/
+
+### Freshdesk
+- What it does (EN): An easy helpdesk with the Freddy assistant: ticket triage, suggested replies and a smart knowledge base for your team.
+- شرح (AR): مكتب مساعدة سهل بمساعد Freddy: تصنيف تذاكر وردود مقترحة وقاعدة معرفة ذكية لفريق دعمك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.freshworks.com/freshdesk/
+
+### Tidio
+- What it does (EN): Live website chat with the Lyro AI bot answering from your site content — very popular with stores and small businesses.
+- شرح (AR): دردشة موقع فورية ببوت Lyro الذكي الذي يجيب من محتوى موقعك — شائع جدًا لدى المتاجر والشركات الصغيرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.tidio.com
+
+### Crisp
+- What it does (EN): A unified inbox for website chat, email and WhatsApp, with bots and AI replies at flat team pricing.
+- شرح (AR): صندوق وارد موحد لدردشة الموقع والبريد وواتساب، مع بوتات وردود ذكية بأسعار بسعر موحد للفريق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://crisp.chat
+
+### Help Scout
+- What it does (EN): Friendly email-style support for small teams, with AI drafts, summaries and an elegant knowledge base.
+- شرح (AR): دعم عملاء بطابع بريدي ودود للفرق الصغيرة، مع مسودات وتلخيص ذكي وقاعدة معرفة أنيقة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.helpscout.com
+
+### Drift
+- What it does (EN): Smart website conversations that turn visitors into sales meetings: qualifying bots and instant scheduling.
+- شرح (AR): محادثات موقع ذكية تحوّل الزوار لاجتماعات مبيعات: بوتات مؤهلة وجدولة فورية لفريق المبيعات.
+- Pricing: Paid / مدفوع
+- Official website: https://www.drift.com
+
+### LiveChat
+- What it does (EN): Professional website chat with AI reply suggestions and conversation summaries, plus broad store integrations.
+- شرح (AR): دردشة موقع احترافية بمساعدات ذكية لاقتراح الردود وتلخيص المحادثات، مع تكامل متاجر واسع.
+- Pricing: Paid / مدفوع
+- Official website: https://www.livechat.com
+
+### Ada
+- What it does (EN): A customer service automation platform for large brands: AI agents that act and resolve issues across channels.
+- شرح (AR): منصة أتمتة خدمة عملاء للعلامات الكبيرة: وكلاء ذكاء يتصرفون ويحلون المشكلات عبر كل القنوات.
+- Pricing: Paid / مدفوع
+- Official website: https://www.ada.cx
+
+### Ultimate
+- What it does (EN): Multilingual support automation for global companies: bots that learn from your tickets and help center.
+- شرح (AR): أتمتة دعم متعددة اللغات للشركات الأوروبية والعالمية: بوتات تتعلم من تذاكرك ومركز مساعدتك.
+- Pricing: Paid / مدفوع
+- Official website: https://www.ultimate.ai
+
+
+## Finance & Accounting — مالية ومحاسبة (10 tools)
+
+### QuickBooks
+- What it does (EN): The most popular small-business accounting, with Intuit Assist: invoicing, expense categorization and automatic financial insights.
+- شرح (AR): محاسبة الشركات الصغيرة الأشهر، بمساعد Intuit Assist: فواتير وتصنيف مصروفات ورؤى مالية تلقائية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://quickbooks.intuit.com
+
+### Xero
+- What it does (EN): Elegant cloud accounting with the JAX AI assistant: bank reconciliation, invoicing and real-time reports for you and your accountant.
+- شرح (AR): محاسبة سحابية أنيقة بمساعد JAX الذكي: مطابقة بنكية وفواتير وتقارير لحظية لمحاسبك وفريقك.
+- Pricing: Paid / مدفوع
+- Official website: https://www.xero.com
+
+### Dext
+- What it does (EN): Snap any receipt or invoice and it extracts the data into your accounting automatically — goodbye manual entry.
+- شرح (AR): التقط أي إيصال أو فاتورة وسيستخرج بياناتها ويرحّلها لمحاسبتك تلقائيًا — وداعًا للإدخال اليدوي.
+- Pricing: Paid / مدفوع
+- Official website: https://dext.com
+
+### Vic.ai
+- What it does (EN): Accounts-payable automation for companies: smart invoice processing and approvals cutting manual work and errors.
+- شرح (AR): أتمتة حسابات الدفع (AP) للشركات: معالجة فواتير وموافقات ذكية تقلل العمل اليدوي والأخطاء.
+- Pricing: Paid / مدفوع
+- Official website: https://www.vic.ai
+
+### Ramp
+- What it does (EN): Free corporate cards and expense management with AI automation that spots waste and suggests savings.
+- شرح (AR): بطاقات شركات وإدارة مصروفات مجانية بأتمتة ذكية تكشف الهدر وتقترح توفيرًا في إنفاق شركتك.
+- Pricing: Free / مجاني
+- Official website: https://ramp.com
+
+### Brex
+- What it does (EN): A finance platform for startups: cards, accounts, expenses and travel with integrated AI automation.
+- شرح (AR): منصة مالية للشركات الناشئة: بطاقات وحسابات وإدارة مصروفات ومسافر بأتمتة ذكية متكاملة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.brex.com
+
+### Cleo
+- What it does (EN): A playful personal budgeting assistant: tracks your spending, nudges you and helps you save and stay in control.
+- شرح (AR): مساعد ميزانية شخصي بأسلوب مرح: يتابع إنفاقك ويذكّرك ويساعدك تدّخر وتتحكم في مصروفك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.webcleo.com
+
+### Plum
+- What it does (EN): Smart automatic saving and investing: analyzes income and spending and moves small amounts to savings effortlessly.
+- شرح (AR): ادخار واستثمار تلقائي ذكي: يحلّل دخلك ومصروفك ويحوّل مبالغ صغيرة للادخار دون أن تشعر.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://withplum.com
+
+### Fyle
+- What it does (EN): Real-time employee expense management: reports from a text or receipt photo, directly linked to company cards.
+- شرح (AR): إدارة مصروفات موظفين لحظية: تقارير من رسالة نصية أو صورة إيصال، وربط مباشر ببطاقات الشركة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.fylehq.com
+
+### Booke AI
+- What it does (EN): A smart bookkeeping assistant for accountants: auto-categorized transactions, error detection and easier client communication.
+- شرح (AR): مساعد مسك دفاتر ذكي للمحاسبين: تصنيف تلقائي للمعاملات واكتشاف أخطاء وتواصل أسهل مع العملاء.
+- Pricing: Paid / مدفوع
+- Official website: https://www.booke.ai
+
+
+## HR & Recruiting — توظيف وموارد بشرية (10 tools)
+
+### Eightfold AI
+- What it does (EN): A talent platform for large enterprises: deep skills matching for hiring, internal mobility and retention.
+- شرح (AR): منصة مواهب للشركات الكبيرة: مطابقة مهارات عميقة للتوظيف والتطوير الداخلي والاحتفاظ بالكفاءات.
+- Pricing: Paid / مدفوع
+- Official website: https://eightfold.ai
+
+### Manatal
+- What it does (EN): An applicant tracking system with AI recommendations ranking candidates and enriching profiles from public data.
+- شرح (AR): نظام تتبع متقدمين (ATS) بتوصيات ذكية لترتيب المرشحين وإثراء ملفاتهم من حساباتهم العامة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.manatal.com
+
+### Workable
+- What it does (EN): A full hiring platform with an AI job writer, search across millions of profiles and interview automation.
+- شرح (AR): منصة توظيف متكاملة بكاتب وظائف ذكي وبحث في ملايين الملفات وأتمتة مقابلات وفرز.
+- Pricing: Paid / مدفوع
+- Official website: https://www.workable.com
+
+### Paradox Olivia
+- What it does (EN): The Olivia hiring assistant: chats with candidates, screens them and schedules interviews automatically, 24/7.
+- شرح (AR): مساعدة التوظيف Olivia: تحدث المرشحين وتفرزهم وتجدول مقابلاتهم تلقائيًا على مدار الساعة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.paradox.ai
+
+### HireVue
+- What it does (EN): Video interviews and structured assessments for high-volume hiring, used by major global companies for faster, fairer screening.
+- شرح (AR): مقابلات فيديو وتقييمات منظمة للتوظيف واسع النطاق، تستخدمها شركات عالمية كبرى لفرز أسرع وأعدل.
+- Pricing: Paid / مدفوع
+- Official website: https://www.hirevue.com
+
+### Recruitee
+- What it does (EN): Elegant collaborative hiring for growing companies: beautiful job pages, screening automation and clear team reports.
+- شرح (AR): توظيف تعاوني أنيق للشركات النامية: صفحات وظائف جميلة وأتمتة فرز وتقارير فريق واضحة.
+- Pricing: Paid / مدفوع
+- Official website: https://recruitee.com
+
+### Breezy HR
+- What it does (EN): Visual drag-and-drop hiring: post jobs, screen candidates and schedule interviews from one place.
+- شرح (AR): إدارة توظيف بصرية بالسحب والإفلات: نشر وظائف وفرز مرشحين وجدولة مقابلات من مكان واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://breezy.hr
+
+### Greenhouse
+- What it does (EN): Structured hiring with standardized interviews and scorecards, reducing bias and improving hiring decisions.
+- شرح (AR): نظام توظيف منظم بمقابلات معيارية وبطاقات تقييم، لتقليل التحيز ورفع جودة قرارات التوظيف.
+- Pricing: Paid / مدفوع
+- Official website: https://www.greenhouse.com
+
+### Beamery
+- What it does (EN): A talent CRM for large employers: build candidate communities and personalized engagement before hiring.
+- شرح (AR): إدارة علاقات مواهب (Talent CRM) للشركات الكبرى: بناء مجتمعات مرشحين وتواصل مخصص قبل التوظيف.
+- Pricing: Paid / مدفوع
+- Official website: https://beamery.com
+
+### Textio
+- What it does (EN): Write inclusive, attractive job posts: real-time language guidance that reduces bias and increases qualified applicants.
+- شرح (AR): اكتب إعلانات وظائف شاملة وجاذبة: إرشادات لغوية لحظية تقلل التحيز وتزيد المتقدمين المؤهلين.
+- Pricing: Paid / مدفوع
+- Official website: https://textio.com
+
+
+## AI Agents & Automation — وكلاء ذكاء اصطناعي وأتمتة (10 tools)
+
+### Make
+- What it does (EN): Powerful visual automation connecting thousands of apps in visual scenarios, with ready AI steps inside flows.
+- شرح (AR): أتمتة بصرية قوية تربط آلاف التطبيقات بسيناريوهات مرئية، مع خطوات ذكاء اصطناعي جاهزة داخل التدفقات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.make.com
+
+### n8n
+- What it does (EN): Open-source automation loved by developers: build AI agents and smart workflows, self-hosted if you like.
+- شرح (AR): أتمتة مفتوحة المصدر محبوبة لدى المطورين: ابنِ وكلاء وسير عمل ذكية واستضفها بنفسك إن أردت.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://n8n.io
+
+### Bardeen
+- What it does (EN): An automation agent in your browser: scrape data, fill sheets and connect apps with simple text commands.
+- شرح (AR): وكيل أتمتة يعمل في متصفحك: اجمع بيانات واملأ جداول واربط تطبيقاتك بأوامر نصية بسيطة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.bardeen.ai
+
+### Lindy
+- What it does (EN): Ready AI employees: agents handling your email, meetings, sales and support like an integrated smart team.
+- شرح (AR): موظفون افتراضيون جاهزون: وكلاء يديرون بريدك واجتماعاتك ومبيعاتك ودعمك كفريق ذكي متكامل.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.lindy.ai
+
+### Relevance AI
+- What it does (EN): Build no-code AI agent teams to automate market research, sales and operations inside your company.
+- شرح (AR): ابنِ فرق وكلاء ذكاء اصطناعي دون كود لأتمتة أبحاث السوق والمبيعات والعمليات داخل شركتك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://relevanceai.com
+
+### CrewAI
+- What it does (EN): A framework for collaborative agent crews: assign roles and tasks to AI agents executing complex processes together.
+- شرح (AR): إطار فرق وكلاء متعاونة: وزّع الأدوار والمهام على وكلاء ذكاء ينفذون عمليات معقدة معًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.crewai.com
+
+### AgentGPT
+- What it does (EN): Try autonomous agents in the browser: set a goal and watch the agent plan and execute steps one by one.
+- شرح (AR): جرّب وكلاء مستقلين من المتصفح: حدّد هدفًا ودع الوكيل يخطط وينفذ الخطوات تباعًا أمامك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://agentgpt.reworkd.ai
+
+### AutoGPT
+- What it does (EN): The most famous open-source autonomous agent project: self-directed chained tasks toward user-set goals.
+- شرح (AR): مشروع الوكلاء المستقلين الأشهر مفتوح المصدر: مهام متسلسلة ذاتية التوجيه بأهداف يحددها المستخدم.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://agpt.co
+
+### Dust
+- What it does (EN): Secure AI agents for companies, connected to your team's knowledge and tools to automate daily knowledge work.
+- شرح (AR): وكلاء ذكاء اصطناعي آمنون للشركات متصلون بمعرفة فريقك وأدواته، لأتمتة عمل معرفي يومي.
+- Pricing: Paid / مدفوع
+- Official website: https://dust.tt
+
+### LangChain
+- What it does (EN): The leading developer framework for building LLM apps and agents, with observability and evaluation via LangSmith.
+- شرح (AR): إطار المطورين الأول لبناء تطبيقات ووكلاء النماذج اللغوية، مع أدوات مراقبة وتقييم عبر LangSmith.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.langchain.com
+
+
+## Photo Editing & Product Photos — تحرير صور ومنتجات (10 tools)
+
+### PhotoRoom
+- What it does (EN): Professional product photos from a phone shot: background removal, generated backgrounds and realistic shadows — essential for online sellers.
+- شرح (AR): صور منتجات احترافية من صورة هاتف: إزالة خلفية وخلفيات مولّدة وظلال واقعية — أساسي لبائعي الإنترنت.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.photoroom.com
+
+### Remove.bg
+- What it does (EN): The most famous background remover: one click, seconds, high quality with excellent hair and edge detail.
+- شرح (AR): أشهر أداة إزالة خلفية الصور في ثوانٍ بجودة عالية، بضغطة واحدة ودقة ممتازة حول الشعر والحواف.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.remove.bg
+
+### Cleanup.pictures
+- What it does (EN): Erase any object, person or text from photos by painting over it — perfect for cleaning real-estate and product shots.
+- شرح (AR): امسح أي عنصر أو شخص أو نص من صورك برسم بسيط فوقه — مثالي لتنظيف صور العقارات والمنتجات.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://cleanup.pictures
+
+### Topaz Photo AI
+- What it does (EN): Professional photo enhancement for photographers: sharpening, denoising and upscaling with striking detail for old or weak shots.
+- شرح (AR): تحسين صور احترافي للمصورين: حدة وتقليل ضوضاء وتكبير بدقة مذهلة للصور القديمة والضعيفة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.topazlabs.com/topaz-photo
+
+### Let's Enhance
+- What it does (EN): Upscale and enhance images up to 16x without losing detail — print- and e-commerce-ready.
+- شرح (AR): كبّر وحسّن جودة الصور حتى ١٦ ضعفًا دون فقدان التفاصيل، جاهز للطباعة والتجارة الإلكترونية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://letsenhance.io
+
+### Upscale.media
+- What it does (EN): Fast free online image upscaling with enhanced quality — handy for personal photos and small product images.
+- شرح (AR): تكبير صور مجاني سريع عبر الإنترنت بجودة محسّنة، مناسب للصور الشخصية وصور المنتجات الصغيرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.upscale.media
+
+### Pixelcut
+- What it does (EN): A product photo editor for sellers: smart backgrounds, upscaling and batch editing from your phone in minutes.
+- شرح (AR): محرر صور منتجات للبائعين: خلفيات ذكية وتكبير وتحرير جماعي من الهاتف في دقائق.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.pixelcut.ai
+
+### Adobe Express
+- What it does (EN): Quick design and editing from Adobe: posts, videos and images with ready templates and Firefly AI tools.
+- شرح (AR): تصميم وتحرير سريع من Adobe: منشورات وفيديوهات وصور بقوالب جاهزة وأدوات Firefly الذكية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.adobe.com/express/
+
+### Picsart
+- What it does (EN): A popular photo and video editor with filters, stickers and AI tools to generate and edit eye-catching social visuals.
+- شرح (AR): محرر صور وفيديو شعبي بفلاتر وملصقات وأدوات ذكاء اصطناعي لتوليد وتحرير صور لافتة للسوشيال.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://picsart.com
+
+### Fotor
+- What it does (EN): An easy online photo editor with auto-enhance, image generation and designs — great for beginners and store owners.
+- شرح (AR): محرر صور أونلاين سهل بتحسين تلقائي وتوليد صور وتصميمات، مناسب للمبتدئين وأصحاب المتاجر.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.fotor.com
+
+
+## Legal — أدوات قانونية (10 tools)
+
+### Harvey
+- What it does (EN): The AI platform for the world's top law firms: legal research, drafting and document review at professional depth.
+- شرح (AR): منصة الذكاء الاصطناعي لأكبر مكاتب المحاماة العالمية: بحث وصياغة ومراجعة مستندات قانونية باحترافية.
+- Pricing: Paid / مدفوع
+- Official website: https://www.harvey.ai
+
+### CoCounsel
+- What it does (EN): Thomson Reuters' legal assistant: research, document review and case summaries grounded in trusted Westlaw content.
+- شرح (AR): مساعد Thomson Reuters القانوني: بحث ومراجعة مستندات وتلخيص قضايا مبني على محتوى Westlaw الموثوق.
+- Pricing: Paid / مدفوع
+- Official website: https://legal.thomsonreuters.com/en/products/cocounsel
+
+### Spellbook
+- What it does (EN): Draft and review contracts inside Word: clause suggestions and risk detection learned from thousands of similar contracts.
+- شرح (AR): صياغة ومراجعة عقود داخل Word: اقتراحات بنود واكتشاف مخاطر بناءً على آلاف العقود المشابهة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.spellbook.legal
+
+### DoNotPay
+- What it does (EN): The robot lawyer for consumers: cancel subscriptions, appeal fines and file small claims with simple automated steps.
+- شرح (AR): المحامي الروبوت للأفراد: إلغاء اشتراكات واستئناف مخالفات ومطالبات صغيرة بخطوات آلية بسيطة.
+- Pricing: Paid / مدفوع
+- Official website: https://donotpay.com
+
+### LegalZoom
+- What it does (EN): Form companies, wills and trademarks online with smart help and attorneys when needed — America's best-known for individuals.
+- شرح (AR): تأسيس شركات ووصايا وعلامات تجارية أونلاين بمساعدة ذكية ومحامين عند الحاجة — الأشهر في أمريكا للأفراد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.legalzoom.com
+
+### Robin AI
+- What it does (EN): Faster contract review and negotiation for companies: instant search across past clauses and smart drafting suggestions.
+- شرح (AR): مراجعة وتفاوض عقود أسرع للشركات: بحث فوري في بنود عقودك السابقة واقتراحات صياغة ذكية.
+- Pricing: Paid / مدفوع
+- Official website: https://www.robinai.com
+
+### Ironclad
+- What it does (EN): Full contract lifecycle management for companies, with the Jurist AI assistant for drafting, review and contract search.
+- شرح (AR): إدارة دورة العقود كاملة للشركات مع مساعد Jurist الذكي للصياغة والمراجعة والبحث في العقود.
+- Pricing: Paid / مدفوع
+- Official website: https://ironcladapp.com
+
+### Lexis+ AI
+- What it does (EN): Generative legal research from LexisNexis: answers grounded in trusted legal sources and faster memo drafting.
+- شرح (AR): بحث قانوني توليدي من LexisNexis: إجابات موثّقة بمصادر قانونية موثوقة وصياغة مذكرات أسرع.
+- Pricing: Paid / مدفوع
+- Official website: https://www.lexisnexis.com/en-us/products/lexis-plus-ai.page
+
+### EvenUp
+- What it does (EN): AI-powered personal injury claims: medical record analysis and strong demand drafting for law firms.
+- شرح (AR): مطالبات إصابات شخصية مدعومة بالذكاء: تحليل سجلات طبية وصياغة مطالبات تعويض قوية لمكاتب المحاماة.
+- Pricing: Paid / مدفوع
+- Official website: https://www.evenuplaw.com
+
+### Luminance
+- What it does (EN): Review and risk-spotting across thousands of legal documents fast — used by global firms in deals and investigations.
+- شرح (AR): مراجعة واكتشاف مخاطر في آلاف المستندات القانونية بسرعة، تستخدمه مكاتب عالمية في الصفقات والتحقيقات.
+- Pricing: Paid / مدفوع
+- Official website: https://www.luminance.com
+
+
+## 3D & Gaming — ثلاثي الأبعاد وألعاب (10 tools)
+
+### Meshy
+- What it does (EN): Turn text or an image into a ready 3D model for games and printing, with textures and auto-rigging.
+- شرح (AR): حوّل نصًا أو صورة إلى نموذج ثلاثي الأبعاد جاهز للألعاب والطباعة، مع خامات وحركة تلقائية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.meshy.ai
+
+### Tripo
+- What it does (EN): Fast 3D model generation from an image or prompt, at quality suited to games, virtual scenes and prototypes.
+- شرح (AR): توليد نماذج ثلاثية سريع من صورة أو وصف، بجودة مناسبة للألعاب والمشاهد الافتراضية والنماذج الأولية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.tripo3d.ai
+
+### Spline
+- What it does (EN): Design interactive 3D web scenes easily in the browser, with AI generation of objects, materials and animation.
+- شرح (AR): صمّم مشاهد ثلاثية تفاعلية للويب بسهولة المتصفح، مع توليد ذكي للعناصر والخامات والحركة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://spline.design
+
+### Genie by Luma
+- What it does (EN): Luma's text-to-3D asset generator: fast models usable in games and virtual worlds.
+- شرح (AR): أداة Luma لتوليد أصول ثلاثية من النصوص: نماذج سريعة قابلة للاستخدام في الألعاب والعوالم الافتراضية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://lumalabs.ai/genie
+
+### Kaedim
+- What it does (EN): Turn 2D art into production-quality 3D game models, with professional artist review of the final result.
+- شرح (AR): حوّل رسومًا ثنائية إلى نماذج ثلاثية بجودة إنتاج ألعاب، مع مراجعة فنانين محترفين للنتيجة النهائية.
+- Pricing: Paid / مدفوع
+- Official website: https://www.kaedim3d.com
+
+### Scenario
+- What it does (EN): Train image models on your game's own style and generate consistent assets: characters, items and backgrounds in one style.
+- شرح (AR): درّب نماذج توليد صور بأسلوب لعبتك الخاص وولّد أصولًا متسقة: شخصيات وعناصر وخلفيات بأسلوب واحد.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.scenario.com
+
+### Inworld AI
+- What it does (EN): Smart game characters that talk and act with real-time intelligence — for game developers and immersive worlds.
+- شرح (AR): شخصيات ألعاب ذكية تتحدث وتتصرف بذكاء لحظي، لمطوري الألعاب والعوالم التفاعلية الغامرة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://inworld.ai
+
+### Charisma.ai
+- What it does (EN): Create interactive story characters that converse with audiences — for games, entertainment and interactive training.
+- شرح (AR): أنشئ شخصيات قصصية تفاعلية تتحدث مع الجمهور، للألعاب والترفيه والتدريب التفاعلي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://charisma.ai
+
+### CSM
+- What it does (EN): A 3D world and asset generation platform: from image or video to models and scenes ready for engines and games.
+- شرح (AR): منظومة توليد عوالم وأصول ثلاثية: من صورة أو فيديو إلى نماذج ومشاهد جاهزة للمحركات والألعاب.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://csm.ai
+
+### Skybox AI
+- What it does (EN): Generate 360° panoramic worlds and skies from a text prompt — stunning game backgrounds and VR scenes.
+- شرح (AR): ولّد عوالم وسماوات بانورامية ٣٦٠ درجة من وصف نصي، لخلفيات ألعاب ومشاهد واقع افتراضي مذهلة.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://skybox.blockadelabs.com
+
+
+## Health, Wellness & Fitness — صحة ورفاهية ولياقة (10 tools)
+
+### Wysa
+- What it does (EN): A gentle mental-wellness companion: supportive chats and anxiety and sleep exercises, with human coaches — daily support, not a doctor substitute.
+- شرح (AR): رفيق رفاهية نفسية لطيف: محادثات داعمة وتمارين إدارة قلق ونوم، مع إمكانية مدربين بشريين — دعم يومي لا يغني عن الطبيب.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.wysa.com
+
+### Youper
+- What it does (EN): An emotional health assistant with short therapy-style chats and mood tracking, based on CBT techniques.
+- شرح (AR): مساعد صحة عاطفية بمحادثات علاجية قصيرة وتتبع مزاج، مبني على أساليب العلاج المعرفي السلوكي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.youper.ai
+
+### Replika
+- What it does (EN): A virtual companion for conversation, daily support and self-growth, with a personality that develops as you talk.
+- شرح (AR): رفيق افتراضي للمحادثة والدعم اليومي وتطوير الذات، بشخصية تتطور مع حديثك عبر الوقت.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://replika.com
+
+### Ada Health
+- What it does (EN): A symptom-understanding guide asking smart questions for organized first information — for awareness only, never a substitute for a doctor's diagnosis.
+- شرح (AR): دليل فهم أعراض صحية بأسئلة ذكية يعطيك معلومات أولية منظمة — للمعرفة فقط ولا يغني أبدًا عن تشخيص الطبيب.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://ada.com
+
+### Fitbod
+- What it does (EN): Personalized gym workout plans that evolve with your progress and available equipment, with video guidance per exercise.
+- شرح (AR): خطط تمارين صالة مخصصة تتطور مع تقدمك والمعدات المتاحة لديك، مع شرح فيديو لكل تمرين.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://fitbod.me
+
+### Freeletics
+- What it does (EN): A smart fitness coach with bodyweight and running workouts tailored to your goal and level — no gym needed.
+- شرح (AR): مدرب لياقة ذكي بتمارين وزن جسم وجري مخصصة لهدفك ومستواك، دون الحاجة لصالة رياضية.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.freeletics.com
+
+### MyFitnessPal
+- What it does (EN): Calorie and nutrition tracking with the largest food database, barcode scanning and smart insights into your eating habits.
+- شرح (AR): تتبع سعرات وغذاء بأكبر قاعدة بيانات أطعمة، مع مسح باركود ورؤى ذكية لعادات أكلك.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.myfitnesspal.com
+
+### Noom
+- What it does (EN): A psychology-based weight and health program: short daily lessons and habit tracking for a sustainable lifestyle.
+- شرح (AR): برنامج وزن وصحة مبني على علم النفس: دروس يومية قصيرة ومتابعة عادات لبناء أسلوب حياة مستدام.
+- Pricing: Paid / مدفوع
+- Official website: https://www.noom.com
+
+### Headspace
+- What it does (EN): Meditation, sleep and focus with guided sessions and a smart wellness assistant — calm the mind and sleep better.
+- شرح (AR): تأمل ونوم وتركيز بجلسات موجهة ومساعد رفاهية ذكي، لتهدئة العقل وتحسين النوم اليومي.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.headspace.com
+
+### Calm
+- What it does (EN): Sleep stories, meditation and nature sounds for millions: deeper sleep, less stress and better daily focus.
+- شرح (AR): قصص نوم وتأمل وأصوات طبيعة لملايين المستخدمين: نوم أعمق وتوتر أقل وتركيز أفضل يوميًا.
+- Pricing: Freemium / مجاني جزئيًا (Freemium)
+- Official website: https://www.calm.com
+

@@ -1,0 +1,62 @@
+# AIHub — دليل أدوات الذكاء الاصطناعي | AI Tools Directory
+
+> AIHub (https://aihub-ar.github.io/) is a bilingual (Arabic/English) directory of the world's most popular AI tools. It lists 289 AI tools organized into 27 categories. Every tool entry states what the tool does, whether it is free, freemium or paid, and links to the tool's official website. The directory is independent and free to browse, with search and filters by category and pricing.
+
+## Key facts
+
+- Tools listed: 289
+- Categories: 27
+- Pricing labels: Free (16 tools), Freemium (196 tools), Paid (77 tools) — labels reflect each tool's common starting plan and may change; the official site is authoritative.
+- Languages: Arabic (default) and English, switchable on the page.
+- Each tool links directly to its official website.
+
+## Categories
+
+- AI Chat & Assistants (محادثة ومساعدات ذكية) — 13 tools: https://aihub-ar.github.io/#categories
+- Writing & Editing (كتابة وتحرير) — 12 tools: https://aihub-ar.github.io/#categories
+- Image Generation (توليد وتحرير الصور) — 12 tools: https://aihub-ar.github.io/#categories
+- Video & Editing (فيديو ومونتاج) — 12 tools: https://aihub-ar.github.io/#categories
+- Audio & Music (صوت وموسيقى) — 12 tools: https://aihub-ar.github.io/#categories
+- Coding & Development (برمجة وتطوير) — 12 tools: https://aihub-ar.github.io/#categories
+- Design & UI (تصميم وواجهات) — 12 tools: https://aihub-ar.github.io/#categories
+- Productivity (إنتاجية وتنظيم) — 12 tools: https://aihub-ar.github.io/#categories
+- Marketing & Sales (تسويق ومبيعات) — 12 tools: https://aihub-ar.github.io/#categories
+- Research & Academia (بحث ودراسة أكاديمية) — 10 tools: https://aihub-ar.github.io/#categories
+- Education & Learning (تعليم وتدريب) — 10 tools: https://aihub-ar.github.io/#categories
+- Translation & Language (ترجمة ولغات) — 10 tools: https://aihub-ar.github.io/#categories
+- Presentations (عروض تقديمية) — 10 tools: https://aihub-ar.github.io/#categories
+- No-Code Builders (بناء مواقع وتطبيقات بدون كود) — 10 tools: https://aihub-ar.github.io/#categories
+- Data & Spreadsheets (تحليل بيانات وجداول) — 10 tools: https://aihub-ar.github.io/#categories
+- SEO (تحسين محركات البحث SEO) — 10 tools: https://aihub-ar.github.io/#categories
+- Social Media (إدارة سوشيال ميديا) — 10 tools: https://aihub-ar.github.io/#categories
+- E-commerce (تجارة إلكترونية ومتاجر) — 10 tools: https://aihub-ar.github.io/#categories
+- Sales & CRM (مبيعات وإدارة عملاء CRM) — 10 tools: https://aihub-ar.github.io/#categories
+- Customer Support (دعم عملاء) — 10 tools: https://aihub-ar.github.io/#categories
+- Finance & Accounting (مالية ومحاسبة) — 10 tools: https://aihub-ar.github.io/#categories
+- HR & Recruiting (توظيف وموارد بشرية) — 10 tools: https://aihub-ar.github.io/#categories
+- AI Agents & Automation (وكلاء ذكاء اصطناعي وأتمتة) — 10 tools: https://aihub-ar.github.io/#categories
+- Photo Editing & Product Photos (تحرير صور ومنتجات) — 10 tools: https://aihub-ar.github.io/#categories
+- Legal (أدوات قانونية) — 10 tools: https://aihub-ar.github.io/#categories
+- 3D & Gaming (ثلاثي الأبعاد وألعاب) — 10 tools: https://aihub-ar.github.io/#categories
+- Health, Wellness & Fitness (صحة ورفاهية ولياقة) — 10 tools: https://aihub-ar.github.io/#categories
+
+## Global Top 10 (most used worldwide)
+
+1. ChatGPT — The world's most popular AI assistant by OpenAI: answers, writes, translates and analyzes images and files, with image generation and custom GPTs. Pricing: Freemium. Official site: https://chatgpt.com
+2. Google Gemini — Google's AI assistant connected to Search and Google apps; understands text, images and video and integrates with Gmail and Drive. Pricing: Freemium. Official site: https://gemini.google.com
+3. CapCut — TikTok's hugely popular video editor for phone and desktop: auto captions, smart cutout, templates and AI effects. Pricing: Freemium. Official site: https://www.capcut.com
+4. Claude — Anthropic's assistant, strong at long-form writing, analysis and coding; handles huge documents with natural, precise style. Pricing: Freemium. Official site: https://claude.ai
+5. Midjourney — The king of artistic image generation: stunning quality from text prompts, the top choice of designers and artists worldwide. Pricing: Paid. Official site: https://www.midjourney.com
+6. GitHub Copilot — The most popular coding assistant from GitHub and OpenAI: completes code, writes functions and explains errors in your editor. Pricing: Freemium. Official site: https://github.com/features/copilot
+7. Microsoft Copilot — Microsoft's assistant powered by OpenAI models, built into Windows, Office and Edge for search, writing and image generation. Pricing: Freemium. Official site: https://copilot.microsoft.com
+8. Perplexity — An answer engine that searches the web in real time and cites sources with every answer — ideal for verified research and study. Pricing: Freemium. Official site: https://www.perplexity.ai
+9. Grammarly — The most popular English writing assistant: fixes grammar, spelling and tone in real time across your browser, Word and apps. Pricing: Freemium. Official site: https://www.grammarly.com
+10. Suno — Create a complete song — lyrics, melody and vocals — from a simple prompt in seconds, in any style. Pricing: Freemium. Official site: https://suno.com
+
+## Full list
+
+The complete list of all 289 tools with Arabic and English descriptions, categories, pricing and official links is in llms-full.txt: https://aihub-ar.github.io/llms-full.txt
+
+## Main page
+
+- Directory home (Arabic/English): https://aihub-ar.github.io/
