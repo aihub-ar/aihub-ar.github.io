@@ -226,6 +226,27 @@
   .close-btn{margin-inline-start:auto;background:var(--surface-2);border:1px solid var(--line);color:var(--ink);
     width:40px;height:40px;border-radius:10px;cursor:pointer;font-size:1.1rem;line-height:1;flex-shrink:0}
   @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+  /* ---------- How-to line in modal ---------- */
+  .modal p.m-howto{background:var(--surface-2);border-radius:12px;padding:10px 14px;font-size:.92rem;line-height:1.7;margin:0 0 16px}
+
+  /* ---------- Chat assistant ---------- */
+  .chat-fab{position:fixed;bottom:20px;inset-inline-end:20px;z-index:90;width:56px;height:56px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:1.5rem;cursor:pointer;box-shadow:var(--shadow-lg)}
+  .chat-panel{position:fixed;bottom:88px;inset-inline-end:20px;z-index:90;width:min(360px,calc(100vw - 40px));max-height:min(480px,calc(100vh - 120px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);display:none;flex-direction:column;overflow:hidden}
+  .chat-panel.open{display:flex}
+  .chat-head{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:var(--accent);color:#fff;font-weight:700}
+  .chat-close{background:transparent;border:0;color:#fff;font-size:1.1rem;cursor:pointer}
+  .chat-msgs{padding:12px;overflow:auto;display:flex;flex-direction:column;gap:8px;min-height:120px}
+  .chat-msg{max-width:88%;padding:9px 12px;border-radius:14px;font-size:.92rem;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+  .chat-msg.bot{background:var(--surface-2);align-self:flex-start}
+  .chat-msg.user{background:var(--accent);color:#fff;align-self:flex-end}
+  .chat-msg a{color:var(--accent)}
+  .chat-msg.user a{color:#fff}
+  .chat-chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 10px}
+  .chat-chip{border:1px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:20px;padding:5px 11px;font-size:.82rem;cursor:pointer}
+  .chat-input-row{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+  .chat-input-row input{flex:1;border:1px solid var(--line);border-radius:20px;padding:9px 12px;font:inherit;background:var(--surface);color:var(--ink);min-width:0}
+  .chat-send{border:0;background:var(--accent);color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1rem;flex-shrink:0}
 </style>
 </head>
 <body>
@@ -361,6 +382,14 @@
 
 <div class="modal-back" id="modalBack" role="dialog" aria-modal="true">
   <div class="modal" id="modalBox"></div>
+</div>
+
+<button class="chat-fab" id="chatFab" type="button" aria-label="AIHub Assistant">💬</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="AIHub Assistant">
+  <div class="chat-head"><span id="chatTitle">مساعد AIHub</span><button class="chat-close" id="chatClose" type="button" aria-label="Close">✕</button></div>
+  <div class="chat-msgs" id="chatMsgs"></div>
+  <div class="chat-chips" id="chatChips"></div>
+  <div class="chat-input-row"><input id="chatInput" type="text" autocomplete="off" placeholder="اسأل عن أداة…"><button class="chat-send" id="chatSend" type="button" aria-label="Send">➤</button></div>
 </div>
 
 <script>
@@ -19373,7 +19402,7 @@ var STR = {
     foot_quick:"روابط سريعة",foot_visits:"عدد زيارات الموقع",
     foot_note:"جميع أسماء الأدوات وشعاراتها ملك لأصحابها. الأسعار المذكورة (مجاني / مجاني جزئيًا / مدفوع) تعكس خطة البدء الشائعة لكل أداة وقد تتغير — راجع موقع الأداة الرسمي للتفاصيل.",
     visit:"زيارة الموقع",featured:"مميزة",all_cats:"كل التصنيفات",see_cat:"عرض كل أدوات التصنيف",
-    tools_word:"أداة",results:"نتيجة",official:"الموقع الرسمي",rank:"المركز",load_more:"عرض المزيد من الأدوات",nav_faq:"أسئلة شائعة",faq_title:"أسئلة شائعة",faq_sub:"حقائق سريعة عن الدليل والأدوات",meta_desc:"دليل AIHub: ٦٢١٤ أداة ذكاء اصطناعي عالمية في ١٧١ تصنيفًا، مشروحة بالعربي والإنجليزي مع تصنيف السعر (مجاني / مجاني جزئيًا / مدفوع) ورابط الموقع الرسمي لكل أداة — منها ChatGPT وClaude وMidjourney وGemini.",faq_q1:"ما هو موقع AIHub؟",faq_a1:"AIHub دليل عربي وإنجليزي مستقل يجمع أشهر أدوات الذكاء الاصطناعي العالمية في مكان واحد. يضم الدليل ٦٢١٤ أداة مرتّبة في ١٧١ تصنيفًا، وكل أداة لها شرح مختصر يوضح ماذا تفعل، وهل هي مجانية أم مجانية جزئيًا أم مدفوعة، مع رابط موقعها الرسمي.",faq_q2:"كم عدد الأدوات والتصنيفات في الدليل؟",faq_a2:"يضم الدليل ٦٢١٤ أداة في ١٧١ تصنيفًا، منها المحادثة والمساعدات الذكية، والكتابة، وتوليد الصور، والفيديو، والصوت، والبرمجة، والتصميم، والتسويق، وتحسين محركات البحث، والتعليم، والترجمة، وغيرها.",faq_q3:"هل أدوات الذكاء الاصطناعي في الدليل مجانية؟",faq_a3:"تختلف الأدوات: ٩٧٤ أداة مجانية، و٢٩٤٢ أداة مجانية جزئيًا (لها خطة مجانية وخطط مدفوعة)، و٢٢٩٨ أداة مدفوعة. تصنيف السعر يعكس خطة البدء الشائعة لكل أداة وقد يتغير، لذا راجع موقع الأداة الرسمي للتأكد.",faq_q4:"كيف أختار أداة الذكاء الاصطناعي المناسبة؟",faq_a4:"حدّد مهمتك أولًا (كتابة، صور، فيديو، برمجة…)، ثم اختر التصنيف المناسب من الدليل، وقارن بين الأدوات بالشرح وتصنيف السعر، واستخدم البحث والفلاتر في أعلى الصفحة، ثم افتح الأداة من رابطها الرسمي لتجربتها.",faq_q5:"هل روابط الأدوات رسمية وآمنة؟",faq_a5:"نعم، كل أداة في الدليل مرتبطة بموقعها الرسمي مباشرة، ولا يبيع الموقع أي أداة ولا يجمع بيانات دفع؛ هو دليل استرشادي فقط، وأسماء الأدوات وشعاراتها ملك لأصحابها.",faq_q6:"هل الدليل متاح بالعربية والإنجليزية؟",faq_a6:"نعم، الدليل ثنائي اللغة: الواجهة والشروحات متاحة بالعربية والإنجليزية، ويمكن التبديل بينهما بزر اللغة في أعلى الصفحة."},
+    tools_word:"أداة",results:"نتيجة",official:"الموقع الرسمي",rank:"المركز",load_more:"عرض المزيد من الأدوات",nav_faq:"أسئلة شائعة",faq_title:"أسئلة شائعة",faq_sub:"حقائق سريعة عن الدليل والأدوات",meta_desc:"دليل AIHub: ٦٢١٤ أداة ذكاء اصطناعي عالمية في ١٧١ تصنيفًا، مشروحة بالعربي والإنجليزي مع تصنيف السعر (مجاني / مجاني جزئيًا / مدفوع) ورابط الموقع الرسمي لكل أداة — منها ChatGPT وClaude وMidjourney وGemini.",faq_q1:"ما هو موقع AIHub؟",faq_a1:"AIHub دليل عربي وإنجليزي مستقل يجمع أشهر أدوات الذكاء الاصطناعي العالمية في مكان واحد. يضم الدليل ٦٢١٤ أداة مرتّبة في ١٧١ تصنيفًا، وكل أداة لها شرح مختصر يوضح ماذا تفعل، وهل هي مجانية أم مجانية جزئيًا أم مدفوعة، مع رابط موقعها الرسمي.",faq_q2:"كم عدد الأدوات والتصنيفات في الدليل؟",faq_a2:"يضم الدليل ٦٢١٤ أداة في ١٧١ تصنيفًا، منها المحادثة والمساعدات الذكية، والكتابة، وتوليد الصور، والفيديو، والصوت، والبرمجة، والتصميم، والتسويق، وتحسين محركات البحث، والتعليم، والترجمة، وغيرها.",faq_q3:"هل أدوات الذكاء الاصطناعي في الدليل مجانية؟",faq_a3:"تختلف الأدوات: ٩٧٤ أداة مجانية، و٢٩٤٢ أداة مجانية جزئيًا (لها خطة مجانية وخطط مدفوعة)، و٢٢٩٨ أداة مدفوعة. تصنيف السعر يعكس خطة البدء الشائعة لكل أداة وقد يتغير، لذا راجع موقع الأداة الرسمي للتأكد.",faq_q4:"كيف أختار أداة الذكاء الاصطناعي المناسبة؟",faq_a4:"حدّد مهمتك أولًا (كتابة، صور، فيديو، برمجة…)، ثم اختر التصنيف المناسب من الدليل، وقارن بين الأدوات بالشرح وتصنيف السعر، واستخدم البحث والفلاتر في أعلى الصفحة، ثم افتح الأداة من رابطها الرسمي لتجربتها.",faq_q5:"هل روابط الأدوات رسمية وآمنة؟",faq_a5:"نعم، كل أداة في الدليل مرتبطة بموقعها الرسمي مباشرة، ولا يبيع الموقع أي أداة ولا يجمع بيانات دفع؛ هو دليل استرشادي فقط، وأسماء الأدوات وشعاراتها ملك لأصحابها.",faq_q6:"هل الدليل متاح بالعربية والإنجليزية؟",faq_a6:"نعم، الدليل ثنائي اللغة: الواجهة والشروحات متاحة بالعربية والإنجليزية، ويمكن التبديل بينهما بزر اللغة في أعلى الصفحة.",howto:"طريقة الاستخدام",chat_title:"مساعد AIHub",chat_hello:"أهلاً! 👋 اسألني عن أي أداة: اكتب اسمها أو الصق رابطها، أو قولي محتاج أداة لإيه.",chat_ph:"اسأل عن أداة…",chat_no_match:"مش لاقي أداة مطابقة — جرّب كلمة تانية، أو تصفح التصنيفات، أو استخدم البحث فوق.",chat_link_not_found:"الرابط ده مش موجود في الدليل — جرّب تبحث باسم الأداة.",chat_how:"اكتب اسم أي أداة أو الصق رابطها، وهقولك بتعمل إيه وإزاي تستخدمها خطوة بخطوة.",chip1:"أداة مجانية للكتابة؟",chip2:"أفضل أداة صور؟",chip3:"إزاي أستخدم أداة؟"},
   en:{brand:"AI Tools Directory",nav_all:"Full List",nav_cats:"Categories",nav_feat:"Featured",nav_top:"Top 10",
     pill:"6214 global tools in 171 categories · explained in Arabic & English",hero_title_a:"AI Tools",hero_title_b:"Directory",
     hero_sub:"The world's most popular AI tools, organized by category and explained clearly — search, compare, and open any tool from its official site.",
@@ -19388,7 +19417,7 @@ var STR = {
     foot_quick:"Quick links",foot_visits:"Site visits",
     foot_note:"All tool names and logos belong to their owners. Pricing labels (Free / Freemium / Paid) reflect each tool's common starting plan and may change — check the official site for details.",
     visit:"Visit site",featured:"Featured",all_cats:"All categories",see_cat:"See all tools in this category",
-    tools_word:"tools",results:"results",official:"Official website",rank:"Rank",load_more:"Show more tools",nav_faq:"FAQ",faq_title:"Frequently Asked Questions",faq_sub:"Quick facts about the directory and its tools",meta_desc:"AIHub directory: 6214 global AI tools in 171 categories, explained in English and Arabic with a pricing label (Free / Freemium / Paid) and the official website link for every tool — including ChatGPT, Claude, Midjourney and Gemini.",faq_q1:"What is AIHub?",faq_a1:"AIHub is an independent bilingual (Arabic/English) directory of the world's most popular AI tools. It lists 6214 tools in 171 categories; each entry briefly explains what the tool does, whether it is free, freemium or paid, and links to its official website.",faq_q2:"How many tools and categories are in the directory?",faq_a2:"The directory lists 6214 tools across 171 categories, including AI chat and assistants, writing, image generation, video, audio, coding, design, marketing, SEO, education, translation and more.",faq_q3:"Are the AI tools in the directory free?",faq_a3:"It varies: 974 tools are free, 2942 are freemium (a free plan plus paid plans) and 2298 are paid. Pricing labels reflect each tool's common starting plan and may change, so check the official site to confirm.",faq_q4:"How do I choose the right AI tool?",faq_a4:"Start from your task (writing, images, video, coding and so on), pick the matching category in the directory, compare tools by their description and pricing label, use the search and filters at the top of the page, then open the tool from its official link to try it.",faq_q5:"Are the tool links official and safe?",faq_a5:"Yes. Every tool in the directory links directly to its official website. The site sells nothing and collects no payment data; it is a guide only, and all tool names and logos belong to their owners.",faq_q6:"Is the directory available in Arabic and English?",faq_a6:"Yes, the directory is fully bilingual: the interface and descriptions are available in Arabic and English, switchable with the language button at the top of the page."}
+    tools_word:"tools",results:"results",official:"Official website",rank:"Rank",load_more:"Show more tools",nav_faq:"FAQ",faq_title:"Frequently Asked Questions",faq_sub:"Quick facts about the directory and its tools",meta_desc:"AIHub directory: 6214 global AI tools in 171 categories, explained in English and Arabic with a pricing label (Free / Freemium / Paid) and the official website link for every tool — including ChatGPT, Claude, Midjourney and Gemini.",faq_q1:"What is AIHub?",faq_a1:"AIHub is an independent bilingual (Arabic/English) directory of the world's most popular AI tools. It lists 6214 tools in 171 categories; each entry briefly explains what the tool does, whether it is free, freemium or paid, and links to its official website.",faq_q2:"How many tools and categories are in the directory?",faq_a2:"The directory lists 6214 tools across 171 categories, including AI chat and assistants, writing, image generation, video, audio, coding, design, marketing, SEO, education, translation and more.",faq_q3:"Are the AI tools in the directory free?",faq_a3:"It varies: 974 tools are free, 2942 are freemium (a free plan plus paid plans) and 2298 are paid. Pricing labels reflect each tool's common starting plan and may change, so check the official site to confirm.",faq_q4:"How do I choose the right AI tool?",faq_a4:"Start from your task (writing, images, video, coding and so on), pick the matching category in the directory, compare tools by their description and pricing label, use the search and filters at the top of the page, then open the tool from its official link to try it.",faq_q5:"Are the tool links official and safe?",faq_a5:"Yes. Every tool in the directory links directly to its official website. The site sells nothing and collects no payment data; it is a guide only, and all tool names and logos belong to their owners.",faq_q6:"Is the directory available in Arabic and English?",faq_a6:"Yes, the directory is fully bilingual: the interface and descriptions are available in Arabic and English, switchable with the language button at the top of the page.",howto:"How to use",chat_title:"AIHub Assistant",chat_hello:"Hi! 👋 Ask me about any tool: type its name or paste its link, or tell me what you need.",chat_ph:"Ask about a tool…",chat_no_match:"No matching tool found — try another word, browse the categories, or use the search above.",chat_link_not_found:"This link isn't in the directory — try searching by the tool's name.",chat_how:"Type any tool's name or paste its link, and I'll tell you what it does and how to use it step by step.",chip1:"Free writing tool?",chip2:"Best image tool?",chip3:"How do I use a tool?"}
 };
 var lang = "ar";
 var PAGE_SIZE = 48;
@@ -19525,6 +19554,7 @@ function openTool(name){
     +'<div><h3>'+esc(tool.name)+'</h3><div class="m-cat">'+esc(catName(tool.cat))+'</div></div>'
     +'<button class="close-btn" type="button" id="modalClose" aria-label="Close">✕</button></div>'
     +'<p class="m-desc">'+esc(lang==="ar"?tool.ar:tool.en)+'</p>'
+    +'<p class="m-howto"><b>'+t("howto")+':</b> '+esc(howto(tool))+'</p>'
     +'<div class="m-meta"><span class="price-badge price-'+tool.price+'">'+priceLabel(tool.price)+'</span>'
     +(tool.top? '<span class="price-badge" style="background:var(--freemium-bg);color:var(--freemium)">'+t("rank")+' '+tool.top+' · '+t("nav_top")+'</span>':"")
     +'<span class="m-url">'+esc(host)+'</span></div>'
@@ -19581,6 +19611,117 @@ document.getElementById("langBtn").addEventListener("click", function(){
   lang = (lang==="ar") ? "en" : "ar";
   applyLang();
 });
+
+/* ================= How-to generator (auto, from tool data) ================= */
+var HOWTO_RULES=[
+ ["توليد","اكتب وصفًا واضغط توليد وحمّل النتيجة","Type a description, hit generate and download the result"],
+ ["بناء روبوتات","اختر قالبًا وابنِ روبوت محادثة","Pick a template and build your chatbot"],
+ ["ترجمة","اكتب النص واختر اللغة واحصل على الترجمة","Type the text, pick a language and get the translation"],
+ ["لغات","اختر لغتك ومارس المحادثة يوميًا","Pick your language and practice speaking daily"],
+ ["محادثة","اكتب سؤالك وابدأ المحادثة فورًا","Type your question and start chatting right away"],
+ ["كتابة","اكتب موضوعك واحصل على نص جاهز","Type your topic and get a ready text"],
+ ["بودكاست","اكتب فكرتك وسجّل حلقتك وشاركها","Write your idea, record your episode and share it"],
+ ["تحرير","ارفع ملفك وعدّل واحفظ النتيجة","Upload your file, edit it and save the result"],
+ ["فيديو","اكتب فكرتك وحوّلها إلى فيديو","Type your idea and turn it into a video"],
+ ["تجارة","اعرض منتجك وأدر متجرك","List your product and manage your store"],
+ ["تسوق","تصفح وقارن الأسعار واختر ما يناسبك","Browse, compare prices and pick what suits you"],
+ ["بيع","تصفح وقارن الأسعار واختر ما يناسبك","Browse, compare prices and pick what suits you"],
+ ["متاجر","تصفح واختر ما يناسبك","Browse and pick what suits you"],
+ ["اجتماعات","ارفع التسجيل واحصل على الملخص والنص","Upload the recording and get the summary and transcript"],
+ ["صوت","اكتب النص وحوّله إلى صوت","Type the text and turn it into audio"],
+ ["برمجة","اكتب طلبك واحصل على الكود جاهزًا","Describe what you need and get the code"],
+ ["تصميم","اختر قالبًا وعدّله وحمّل تصميمك","Pick a template, edit it and download your design"],
+ ["تحليل","ارفع بياناتك واطلب التحليل","Upload your data and request the analysis"],
+ ["تحسين محركات","أدخل رابط موقعك واحصل على تقرير التحسين","Enter your site URL and get the SEO report"],
+ ["بحث","اكتب كلمتك وابحث وقارن النتائج","Type your keywords, search and compare results"],
+ ["كشف","ارفع النص أو الصورة وافحص أصالتها","Upload the text or image and check its authenticity"],
+ ["أوامر","انسخ الأمر وجرّبه في أداتك المفضلة","Copy the prompt and try it in your favorite tool"],
+ ["تسويق","اكتب منتجك واحصل على محتوى تسويقي","Type your product and get marketing content"],
+ ["تعليم","اختر درسك وابدأ التعلم خطوة بخطوة","Pick your lesson and start learning step by step"],
+ ["صور","ارفع صورتك وعدّلها وحمّلها","Upload your photo, edit it and download it"],
+ ["بناء","اختر ما يناسبك وابدأ مشروعك","Pick what suits you and start your project"],
+ ["إنتاجية","أضف مهامك ونظّم يومك","Add your tasks and organize your day"],
+ ["توصيل","اختر مطعمك أو متجرك واطلب التوصيل","Pick your restaurant or store and order delivery"],
+ ["سفر","اكتب وجهتك واحصل على خطة رحلة","Type your destination and get a trip plan"],
+ ["طعام","اكتب مكوناتك واحصل على وصفة","Type your ingredients and get a recipe"],
+ ["أخبار","اختر مصادرك وتابع آخر الأخبار","Pick your sources and follow the latest news"],
+ ["صحة","اكتب هدفك واحصل على خطة صحية","Type your goal and get a health plan"],
+ ["مالية","أدخل أرقامك واحصل على التحليل المالي","Enter your numbers and get the financial analysis"],
+ ["توظيف","ارفع سيرتك الذاتية وابحث عن وظيفة","Upload your CV and search for jobs"],
+ ["وظائف","ارفع سيرتك الذاتية وابحث عن وظيفة","Upload your CV and search for jobs"],
+ ["قانونية","اكتب سؤالك القانوني واحصل على الإجابة","Type your legal question and get the answer"],
+ ["ثلاثي","اختر نموذجًا وعدّله وحمّله","Pick a model, edit it and download it"],
+ ["أمن","افحص حسابك أو ملفك وتأكد من أمانه","Scan your account or file and check its safety"],
+ ["بريد","اكتب رسالتك واحصل على بريد جاهز","Type your message and get a ready email"],
+ ["دعم","اكتب مشكلتك واحصل على رد فوري","Type your issue and get an instant reply"],
+ ["مبيعات","أدخل بيانات عميلك وتابع صفقتك","Enter your client data and track your deal"],
+ ["عروض","اكتب موضوعك واحصل على عرض جاهز","Type your topic and get a ready presentation"],
+ ["سوشيال","اربط حسابك وجدول منشوراتك","Connect your account and schedule your posts"],
+ ["وكلاء","صف المهمة واترك الوكيل ينفذها","Describe the task and let the agent do it"],
+ ["حجز","اختر ما يناسبك واحجز موعدك","Pick what suits you and book your appointment"],
+ ["بث","اختر قناتك وابدأ البث المباشر","Pick your channel and go live"],
+ ["طباعة","ارفع ملفك واختر المواصفات واطبع","Upload your file, pick the specs and print"]
+];
+function howto(tool){
+  var c=catObj(tool.cat);
+  var name=c?c.ar:"";
+  var rule=null;
+  for(var i=0;i<HOWTO_RULES.length;i++){ if(name.indexOf(HOWTO_RULES[i][0])!==-1){rule=HOWTO_RULES[i];break;} }
+  var txt=rule?(lang==="ar"?rule[1]:rule[2]):(lang==="ar"?"افتح الأداة وابدأ الاستخدام مباشرة":"Open the tool and start using it right away");
+  var pr=lang==="ar"?{free:"مجانية",freemium:"مجانية جزئيًا",paid:"مدفوعة"}[tool.price]:{free:"Free",freemium:"Freemium",paid:"Paid"}[tool.price];
+  return pr+" — "+txt;
+}
+
+/* ================= Chat assistant ================= */
+var chatPanel=document.getElementById("chatPanel"),chatMsgs=document.getElementById("chatMsgs"),
+  chatInput=document.getElementById("chatInput"),chatChips=document.getElementById("chatChips"),
+  chatStarted=false,CHAT_IDX=null;
+function chatAdd(html,who){var d=document.createElement("div");d.className="chat-msg "+who;d.innerHTML=html;chatMsgs.appendChild(d);chatMsgs.scrollTop=chatMsgs.scrollHeight;}
+function chatToolCard(tool){return "<b>"+esc(tool.name)+"</b> · "+esc(priceLabel(tool.price))+"<br>"+esc(lang==="ar"?tool.ar:tool.en)+"<br><b>"+t("howto")+":</b> "+esc(howto(tool))+"<br><a href=\""+tool.url+"\" target=\"_blank\" rel=\"noopener\">"+t("visit")+" — "+t("official")+" ↗</a>";}
+function chatSuggest(tool){return "<b>"+esc(tool.name)+"</b> · "+esc(priceLabel(tool.price))+"<br><b>"+t("howto")+":</b> "+esc(howto(tool))+"<br><a href=\""+tool.url+"\" target=\"_blank\" rel=\"noopener\">"+t("visit")+" ↗</a>";}
+function norm(s){return (s||"").toLowerCase().replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/[^a-z0-9\u0600-\u06ff ]/g," ").replace(/\s+/g," ").trim();}
+function chatIndex(){if(CHAT_IDX)return CHAT_IDX;var idx=[];for(var i=0;i<TOOLS.length;i++){var tl=TOOLS[i];var c=catObj(tl.cat);idx.push({t:tl,name:norm(tl.name),cat:norm(c?c.ar+" "+c.en+" "+c.id:""),desc:norm(tl.ar+" "+tl.en)});}CHAT_IDX=idx;return idx;}
+function findToolByName(q){var nq=norm(q);var best=null,bs=0;for(var i=0;i<TOOLS.length;i++){var tl=TOOLS[i];var tn=norm(tl.name);if(tn===nq)return tl;if(tn&&(tl.top||tl.feat)){if(tn.indexOf(nq)===0&&nq.length>=3){if(tn.length>bs){bs=tn.length;best=tl;}}else if(tn.length>=4&&nq.indexOf(tn)!==-1){if(tn.length>bs){bs=tn.length;best=tl;}}}}return best;}
+function findToolByUrl(q){var m=q.match(/https?:\/\/[^\s"']+/);if(!m){if(q.indexOf(" ")===-1&&/\.[a-z]{2,}(\/|$)/.test(q))m=["https://"+q];else return null;}var host=m[0].replace(/^https?:\/\//,"").replace(/^www\./,"").split("/")[0].toLowerCase();for(var i=0;i<TOOLS.length;i++){var h=TOOLS[i].url.replace(/^https?:\/\//,"").replace(/^www\./,"").split("/")[0].toLowerCase();if(h===host)return TOOLS[i];}return null;}
+function priceFromQuery(nq){if(nq.indexOf("جزئي")!==-1||nq.indexOf("freemium")!==-1)return "freemium";if(nq.indexOf("مجاني")!==-1||nq.indexOf("free")!==-1)return "free";if(nq.indexOf("مدفوع")!==-1||nq.indexOf("paid")!==-1)return "paid";return null;}
+function catFromQuery(nq){var best=null,bestLen=0;for(var i=0;i<CATS.length;i++){var c=CATS[i];var words=norm(c.ar+" "+c.en).split(" ");for(var j=0;j<words.length;j++){var w=words[j];var w2=w.replace(/^(ال|لل)/,"");var hit=(w.length>2&&nq.indexOf(w)!==-1)?w.length:(w2.length>2&&nq.indexOf(w2)!==-1)?w2.length:0;if(hit>bestLen){bestLen=hit;best=c.id;}}}return best;}
+var CHAT_STOP=["اداة","ادوات","tool","tools","عايز","عاوز","محتاج","ابحث","عن","في","من","الى","الي","افضل","احسن","اي","أي","ما","هي","هو","اريد","بدي","ممكن","شو","ايه","عايزه","عاوزه","the","a","an","for","me","i","want","need","best","good","please","give","show","find","get","is","are","and","or","to","of","مجاني","مجانية","free","مدفوع","paid","جزئي","freemium"];
+function searchTools(q){var nq=norm(q);var words=nq.split(" ").filter(function(w){return w.length>=3&&CHAT_STOP.indexOf(w)===-1;});var pf=priceFromQuery(nq);var cat=catFromQuery(nq);var scored=[];var idx=chatIndex();for(var i=0;i<idx.length;i++){var tl=idx[i].t;if(pf&&tl.price!==pf)continue;if(cat&&tl.cat!==cat)continue;var sc=cat?3:0;for(var j=0;j<words.length;j++){var w=words[j];if(idx[i].name.indexOf(w)!==-1)sc+=3;else if(idx[i].cat.indexOf(w)!==-1)sc+=2;else if(idx[i].desc.indexOf(w)!==-1)sc+=1;}if(sc>=3)scored.push({t:tl,s:sc});}scored.sort(function(a,b){return b.s-a.s||((b.t.top||99)-(a.t.top||99))||((b.t.feat||0)-(a.t.feat||0));});return scored.slice(0,3).map(function(x){return x.t;});}
+function chatAnswer(q){
+  var trimmed=q.trim();
+  var looksUrl=/https?:\/\//.test(trimmed)||(trimmed.indexOf(" ")===-1&&/\.[a-z]{2,}(\/|$)/.test(trimmed));
+  if(looksUrl){var ut=findToolByUrl(trimmed);if(ut){chatAdd(chatToolCard(ut),"bot");}else{chatAdd(esc(t("chat_link_not_found")),"bot");}return;}
+  var named=findToolByName(trimmed);
+  if(named){chatAdd(chatToolCard(named),"bot");return;}
+  var nq=norm(trimmed);
+  if(nq.indexOf("ازاي")!==-1||nq.indexOf("كيف")!==-1||/\bhow\b/.test(nq)){chatAdd(esc(t("chat_how")),"bot");return;}
+  var list=searchTools(trimmed);
+  if(list.length){chatAdd(list.map(chatSuggest).join("<br><br>"),"bot");return;}
+  chatAdd(esc(t("chat_no_match")),"bot");
+}
+function renderChat(){
+  document.getElementById("chatTitle").textContent=t("chat_title");
+  chatInput.placeholder=t("chat_ph");
+  var chips=[t("chip1"),t("chip2"),t("chip3")];
+  chatChips.innerHTML=chips.map(function(c){return '<button type="button" class="chat-chip">'+esc(c)+'</button>';}).join("");
+}
+function chatSend(){
+  var q=chatInput.value.trim();if(!q)return;
+  chatAdd(esc(q),"user");chatInput.value="";
+  chatAnswer(q);
+}
+document.getElementById("chatFab").addEventListener("click",function(){
+  var open=chatPanel.classList.toggle("open");
+  if(open&&!chatStarted){chatStarted=true;chatAdd(esc(t("chat_hello")),"bot");}
+  if(open)chatInput.focus();
+});
+document.getElementById("chatClose").addEventListener("click",function(){chatPanel.classList.remove("open");});
+document.getElementById("chatSend").addEventListener("click",chatSend);
+chatInput.addEventListener("keydown",function(e){if(e.key==="Enter")chatSend();});
+chatChips.addEventListener("click",function(e){var b=e.target.closest(".chat-chip");if(!b)return;chatInput.value=b.textContent;chatSend();});
+renderChat();
+var _applyLang0=applyLang;
+applyLang=function(){_applyLang0();renderChat();};
 
 applyLang();
 </script>
