@@ -93,7 +93,13 @@
   .lang-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;
     border:0;border-radius:10px;padding:9px 18px;font-weight:700;font-size:.95rem;cursor:pointer;min-height:40px}
   .lang-btn:hover{background:var(--accent-dark)}
-  @media (max-width:760px){.nav{display:none}.brand-name small{display:none}}
+  @media (max-width:760px){
+    .topbar-in{flex-wrap:wrap;height:auto;padding:10px 0 0}
+    .brand-name small{display:none}
+    .nav{display:flex;order:3;flex-basis:100%;margin:0;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+    .nav::-webkit-scrollbar{display:none}
+    .nav a{white-space:nowrap;font-size:.85rem;padding:7px 10px}
+  }
 
   /* ---------- Hero ---------- */
   .hero{padding:52px 0 8px;text-align:center;
@@ -189,6 +195,9 @@
   .empty{display:none;text-align:center;padding:44px 20px;background:var(--surface);
     border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
   .empty b{color:var(--ink);display:block;font-size:1.1rem;margin-bottom:6px}
+  .empty-sug{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+  .empty-sug-label{width:100%;font-size:.9rem}
+  .empty-reset{border-color:var(--accent);color:var(--accent)}
 
 
   /* ---------- FAQ ---------- */
@@ -337,6 +346,7 @@
       <div class="empty" id="emptyState">
         <b data-i18n="empty_title">لا توجد نتائج مطابقة</b>
         <span data-i18n="empty_sub">جرّب كلمة بحث مختلفة أو غيّر التصنيف والسعر.</span>
+        <div class="empty-sug" id="emptySug"></div>
       </div>
     </section>
 
@@ -1958,7 +1968,7 @@ var STR = {
     cats_title:"التصنيفات",cats_sub:"أفضل الأدوات في كل تصنيف — اضغط أي تصنيف لعرض أدواته كاملة",
     top_title:"الأشهر عالميًا — توب ١٠",top_sub:"أكثر ١٠ أدوات استخدامًا حول العالم الآن",
     all_title:"القائمة الكاملة",all_sub:"كل الأدوات — استخدم البحث والفلاتر بالأعلى",
-    empty_title:"لا توجد نتائج مطابقة",empty_sub:"جرّب كلمة بحث مختلفة أو غيّر التصنيف والسعر.",
+    empty_title:"لا توجد نتائج مطابقة",empty_sub:"جرّب كلمة بحث مختلفة أو غيّر التصنيف والسعر.",empty_try:"أو جرّب:",empty_reset:"عرض كل الأدوات",
     foot_about_t:"عن الدليل",foot_about:"دليل عربي مستقل يجمع أشهر أدوات الذكاء الاصطناعي العالمية، مع شرح عربي مختصر لكل أداة ورابطها الرسمي، لمساعدتك تختار الأداة المناسبة لشغلك ودراستك ومشاريعك.",
     foot_quick:"روابط سريعة",foot_visits:"عدد زيارات الموقع",
     foot_note:"جميع أسماء الأدوات وشعاراتها ملك لأصحابها. الأسعار المذكورة (مجاني / مجاني جزئيًا / مدفوع) تعكس خطة البدء الشائعة لكل أداة وقد تتغير — راجع موقع الأداة الرسمي للتفاصيل.",
@@ -1973,7 +1983,7 @@ var STR = {
     cats_title:"Categories",cats_sub:"The best tools in each category — tap a category to see all its tools",
     top_title:"Global Top 10",top_sub:"The 10 most-used AI tools in the world right now",
     all_title:"Full List",all_sub:"All tools — use the search and filters above",
-    empty_title:"No matching results",empty_sub:"Try a different search term, category or price filter.",
+    empty_title:"No matching results",empty_sub:"Try a different search term, category or price filter.",empty_try:"Or try:",empty_reset:"Show all tools",
     foot_about_t:"About this directory",foot_about:"An independent directory of the world's most popular AI tools, each with a short clear explanation and its official link, to help you pick the right tool for your work, study and projects.",
     foot_quick:"Quick links",foot_visits:"Site visits",
     foot_note:"All tool names and logos belong to their owners. Pricing labels (Free / Freemium / Paid) reflect each tool's common starting plan and may change — check the official site for details.",
@@ -2041,18 +2051,30 @@ function matches(tool){
   if(state.cat!=="all" && tool.cat!==state.cat) return false;
   if(state.price!=="all" && tool.price!==state.price) return false;
   if(state.q){
-    var q = state.q.toLowerCase();
-    var hay = (tool.name+" "+tool.ar+" "+tool.en+" "+catName(tool.cat)).toLowerCase();
-    if(hay.indexOf(q)===-1) return false;
+    var nq = norm(state.q);
+    var pf = priceFromQuery(nq);
+    if(pf && tool.price!==pf) return false;
+    var words = nq.split(" ").filter(function(w){return w.length>=2 && CHAT_STOP.indexOf(w)===-1 && !/مجاني|مدفوع|جزئي|free|paid/.test(w);});
+    words = words.map(function(w){return w.replace(/^(ال|لل)/,"");}).filter(function(w){return w.length>=2;});
+    if(words.length){
+      var hay = norm(tool.name+" "+tool.ar+" "+tool.en+" "+catName(tool.cat));
+      for(var wi=0;wi<words.length;wi++){ if(hay.indexOf(words[wi])===-1) return false; }
+    }
   }
   return true;
 }
 function matchesNoCat(tool){
   if(state.price!=="all" && tool.price!==state.price) return false;
   if(state.q){
-    var q = state.q.toLowerCase();
-    var hay = (tool.name+" "+tool.ar+" "+tool.en+" "+catName(tool.cat)).toLowerCase();
-    if(hay.indexOf(q)===-1) return false;
+    var nq = norm(state.q);
+    var pf = priceFromQuery(nq);
+    if(pf && tool.price!==pf) return false;
+    var words = nq.split(" ").filter(function(w){return w.length>=2 && CHAT_STOP.indexOf(w)===-1 && !/مجاني|مدفوع|جزئي|free|paid/.test(w);});
+    words = words.map(function(w){return w.replace(/^(ال|لل)/,"");}).filter(function(w){return w.length>=2;});
+    if(words.length){
+      var hay = norm(tool.name+" "+tool.ar+" "+tool.en+" "+catName(tool.cat));
+      for(var wi=0;wi<words.length;wi++){ if(hay.indexOf(words[wi])===-1) return false; }
+    }
   }
   return true;
 }
@@ -2062,6 +2084,13 @@ function renderAll(){
   var shown = list.slice(0, state.limit);
   document.getElementById("allGrid").innerHTML = shown.map(function(x){return cardHTML(x)}).join("");
   document.getElementById("emptyState").style.display = list.length? "none":"block";
+  if(!list.length){
+    var sug = (lang==="ar"? ["كتابة","صور","فيديو","برمجة","موسيقى"] : ["writing","images","video","coding","music"]);
+    document.getElementById("emptySug").innerHTML =
+      '<div class="empty-sug-label">'+t("empty_try")+'</div>' +
+      sug.map(function(s){return '<button type="button" class="chip" data-sug="'+esc(s)+'">'+esc(s)+'</button>';}).join("") +
+      '<button type="button" class="chip empty-reset" id="emptyReset">'+t("empty_reset")+'</button>';
+  }
   document.getElementById("resultCount").textContent = list.length+" "+t("results");
   var btn = document.getElementById("loadMoreBtn");
   var remaining = list.length - shown.length;
@@ -2167,6 +2196,26 @@ document.getElementById("priceFilters").addEventListener("click", function(e){
   btn.classList.add("active");
   state.price = btn.getAttribute("data-price"); state.limit = PAGE_SIZE; renderDynamic();
   document.getElementById("all").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("emptyState").addEventListener("click", function(e){
+  var sug = e.target.closest("[data-sug]");
+  if(sug){
+    state.q = sug.getAttribute("data-sug");
+    state.cat = "all"; state.price = "all"; state.limit = PAGE_SIZE;
+    document.getElementById("searchInput").value = state.q;
+    var chips = document.querySelectorAll("#priceFilters .chip");
+    for(var i=0;i<chips.length;i++){ chips[i].classList.toggle("active", chips[i].getAttribute("data-price")==="all"); }
+    renderCatSelect(); renderDynamic();
+    document.getElementById("all").scrollIntoView({behavior:"smooth"});
+    return;
+  }
+  if(e.target.closest("#emptyReset")){
+    state.q = ""; state.cat = "all"; state.price = "all"; state.limit = PAGE_SIZE;
+    document.getElementById("searchInput").value = "";
+    var chips2 = document.querySelectorAll("#priceFilters .chip");
+    for(var j=0;j<chips2.length;j++){ chips2[j].classList.toggle("active", chips2[j].getAttribute("data-price")==="all"); }
+    renderCatSelect(); renderDynamic();
+  }
 });
 document.getElementById("langBtn").addEventListener("click", function(){
   lang = (lang==="ar") ? "en" : "ar";
