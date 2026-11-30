@@ -85,9 +85,13 @@
   @media (prefers-color-scheme: dark){.brand-mark{background:#ffd94d;color:#12263f}}
   .brand-name{font-weight:700;font-size:1.08rem;line-height:1.25}
   .brand-name small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.04em}
-  .nav{display:flex;gap:4px;margin-inline-start:12px}
+  .nav{display:flex;gap:4px;margin-inline-start:12px;min-width:0;overflow-x:auto;scrollbar-width:none;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .nav::-webkit-scrollbar{display:none}
   .nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;
-    padding:9px 13px;border-radius:9px}
+    padding:9px 13px;border-radius:9px;flex-shrink:0;scroll-snap-align:start}
+  html[dir="rtl"] .nav{mask-image:linear-gradient(to right,transparent 0,#000 28px);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 28px)}
+  html[dir="ltr"] .nav{mask-image:linear-gradient(to left,transparent 0,#000 28px);-webkit-mask-image:linear-gradient(to left,transparent 0,#000 28px)}
+  .nav.nav-end{mask-image:none;-webkit-mask-image:none}
   .nav a:hover{background:var(--surface-2)}
   .top-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px}
   .lang-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;
@@ -96,9 +100,12 @@
   @media (max-width:760px){
     .topbar-in{flex-wrap:wrap;height:auto;padding:10px 0 0}
     .brand-name small{display:none}
-    .nav{display:flex;order:3;flex-basis:100%;margin:0;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+    .nav{display:flex;order:3;flex-basis:100%;margin:0;overflow-x:auto;padding:2px 0 8px;padding-inline-end:18px;scrollbar-width:none;scroll-padding-inline-end:18px}
     .nav::-webkit-scrollbar{display:none}
     .nav a{white-space:nowrap;font-size:.85rem;padding:7px 10px}
+  }
+  @media (max-width:420px){
+    .nav a{font-size:.82rem;padding:6px 8px}
   }
 
   /* ---------- Hero ---------- */
@@ -2297,6 +2304,7 @@ function priceFromQuery(nq){if(nq.indexOf("جزئي")!==-1||nq.indexOf("freemium
 function catFromQuery(nq){var best=null,bestLen=0;for(var i=0;i<CATS.length;i++){var c=CATS[i];var words=norm(c.ar+" "+c.en).split(" ");for(var j=0;j<words.length;j++){var w=words[j];var w2=w.replace(/^(ال|لل)/,"");var hit=(w.length>2&&nq.indexOf(w)!==-1)?w.length:(w2.length>2&&nq.indexOf(w2)!==-1)?w2.length:0;if(hit>bestLen){bestLen=hit;best=c.id;}}}return best;}
 var CHAT_STOP=["اداة","ادوات","tool","tools","عايز","عاوز","محتاج","ابحث","عن","في","من","الى","الي","افضل","احسن","اي","أي","ما","هي","هو","اريد","بدي","ممكن","شو","ايه","عايزه","عاوزه","the","a","an","for","me","i","want","need","best","good","please","give","show","find","get","is","are","and","or","to","of","مجاني","مجانية","free","مدفوع","paid","جزئي","freemium"];
 function searchTools(q){var nq=norm(q);var words=nq.split(" ").filter(function(w){return w.length>=3&&CHAT_STOP.indexOf(w)===-1;});var pf=priceFromQuery(nq);var cat=catFromQuery(nq);var scored=[];var idx=chatIndex();for(var i=0;i<idx.length;i++){var tl=idx[i].t;if(pf&&tl.price!==pf)continue;if(cat&&tl.cat!==cat)continue;var sc=cat?3:0;for(var j=0;j<words.length;j++){var w=words[j];if(idx[i].name.indexOf(w)!==-1)sc+=3;else if(idx[i].cat.indexOf(w)!==-1)sc+=2;else if(idx[i].desc.indexOf(w)!==-1)sc+=1;}if(sc>=3)scored.push({t:tl,s:sc});}scored.sort(function(a,b){return b.s-a.s||((b.t.top||99)-(a.t.top||99))||((b.t.feat||0)-(a.t.feat||0));});return scored.slice(0,3).map(function(x){return x.t;});}
+function searchToolsBroad(q){var nq=norm(q);var pf=priceFromQuery(nq);var words=nq.split(" ").filter(function(w){return w.length>=2&&CHAT_STOP.indexOf(w)===-1&&!/مجاني|مدفوع|جزئي|free|paid/.test(w);});words=words.map(function(w){return w.replace(/^(ال|لل)/,"");}).filter(function(w){return w.length>=2;});if(!words.length&&!pf)return [];var idx=chatIndex();var scored=[];for(var i=0;i<idx.length;i++){var tl=idx[i].t;if(pf&&tl.price!==pf)continue;var hay=idx[i].name+" "+idx[i].desc+" "+idx[i].cat;var ok=true,sc=0;for(var j=0;j<words.length;j++){var w=words[j];if(hay.indexOf(w)===-1){ok=false;break;}if(idx[i].name.indexOf(w)!==-1)sc+=3;else if(idx[i].cat.indexOf(w)!==-1)sc+=2;else if(idx[i].desc.indexOf(w)!==-1)sc+=1;}if(ok&&(sc>=1||!words.length))scored.push({t:tl,s:sc});}scored.sort(function(a,b){return b.s-a.s||((b.t.top||99)-(a.t.top||99))||((b.t.feat||0)-(a.t.feat||0));});return scored.slice(0,3).map(function(x){return x.t;});}
 function chatAnswer(q){
   var trimmed=q.trim();
   var looksUrl=/https?:\/\//.test(trimmed)||(trimmed.indexOf(" ")===-1&&/\.[a-z]{2,}(\/|$)/.test(trimmed));
@@ -2306,6 +2314,7 @@ function chatAnswer(q){
   var nq=norm(trimmed);
   if(nq.indexOf("ازاي")!==-1||nq.indexOf("كيف")!==-1||/\bhow\b/.test(nq)){chatAdd(esc(t("chat_how")),"bot");return;}
   var list=searchTools(trimmed);
+  if(!list.length){list=searchToolsBroad(trimmed);}
   if(list.length){chatAdd(list.map(chatSuggest).join("<br><br>"),"bot");return;}
   chatAdd(esc(t("chat_no_match")),"bot");
 }
@@ -2334,6 +2343,17 @@ var _applyLang0=applyLang;
 applyLang=function(){_applyLang0();renderChat();};
 
 applyLang();
+
+/* nav scroll cue: fade the scrollable edge, remove it when fully scrolled to the end */
+(function(){var nv=document.querySelector(".nav");if(!nv)return;
+function upd(){var max=nv.scrollWidth-nv.clientWidth;if(max<=1){nv.classList.add("nav-end");return;}
+var sl=nv.scrollLeft,rtl=document.documentElement.dir==="rtl";
+var end=rtl?(sl<=-max+2||sl>=max-2):(sl>=max-2);
+nv.classList.toggle("nav-end",end);}
+nv.addEventListener("scroll",upd,{passive:true});
+window.addEventListener("resize",upd);
+var _al2=applyLang;applyLang=function(){_al2();upd();};
+upd();})();
 </script>
 </body>
 </html>
