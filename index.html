@@ -197,6 +197,10 @@
   .visit-btn{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff;
     text-decoration:none;font-weight:700;font-size:.9rem;border-radius:10px;padding:9px 20px;min-height:40px}
   .visit-btn:hover{background:var(--accent-dark)}
+  /* ---------- Recommended tools (affiliate) ---------- */
+  .rec-card{border:2px solid var(--gold);cursor:default}
+  .rec-card:hover{transform:none;box-shadow:var(--shadow)}
+  .aff-disc{margin:16px 0 0;color:var(--muted);font-size:.82rem;line-height:1.7;text-align:start}
 
   /* ---------- Category panels (Top lists) ---------- */
   .panels{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
@@ -369,6 +373,35 @@
         <p data-i18n="top_sub">أكثر ١٠ أدوات استخدامًا حول العالم الآن</p>
       </div>
       <div class="grid" id="topGrid"></div>
+    </section>
+
+    <!-- ================= Shopping deals (affiliate) ================= -->
+    <section id="shopping">
+      <div class="sec-head">
+        <h2 data-i18n="shop_title">تسوق بأفضل الأسعار</h2>
+        <p data-i18n="shop_sub">روابط تسوق للمتسوقين في مصر — اشترِ من أشهر المتاجر أونلاين، والدفع عند الاستلام متاح</p>
+      </div>
+      <div class="grid">
+        <!-- Jumia affiliate link live since 3 Dec 2026 (JForce account created, status Probation; link: jforce.jumia.com.eg/s/4ogY9eL). -->
+        <article class="card rec-card" data-name="Jumia">
+          <span class="feat-tag" data-i18n="shop_badge">تسوق أونلاين</span>
+          <div class="avatar" style="background:#f68b1e">J</div>
+          <h3>Jumia</h3>
+          <div class="cat-name" data-i18n="shop_cat_jumia">سوق إلكتروني</div>
+          <p class="desc" data-i18n="shop_desc_jumia">أكبر سوق إلكتروني في مصر: إلكترونيات وأزياء ومنزل واحتياجات يومية من آلاف البائعين — مع الدفع عند الاستلام وإرجاع سهل.</p>
+          <div class="card-foot"><span class="price-badge price-freemium" data-i18n="shop_badge">تسوق أونلاين</span><a class="visit-btn" href="https://jforce.jumia.com.eg/s/4ogY9eL" data-affiliate="jumia-kol" target="_blank" rel="noopener sponsored">↗ <span data-i18n="shop_cta_jumia">تسوق على جوميا</span></a></div>
+        </article>
+        <!-- Noon affiliate link live since 3 Dec 2026 (affiliate ID AFFd30cce4c6f66, Everyday Campaign). -->
+        <article class="card rec-card" data-name="Noon">
+          <span class="feat-tag" data-i18n="shop_badge">تسوق أونلاين</span>
+          <div class="avatar" style="background:#e8a100;color:#111">N</div>
+          <h3>Noon</h3>
+          <div class="cat-name" data-i18n="shop_cat_noon">سوق إلكتروني</div>
+          <p class="desc" data-i18n="shop_desc_noon">منصة تسوق إقليمية: أزياء وإلكترونيات ومنزل وبقالة — مع عروض وخصومات وتخفيضات فلاش متكررة.</p>
+          <div class="card-foot"><span class="price-badge price-freemium" data-i18n="shop_badge">تسوق أونلاين</span><a class="visit-btn" href="https://s.noon.com/QimplssPgIo" data-affiliate="noon-direct" target="_blank" rel="noopener sponsored">↗ <span data-i18n="shop_cta_noon">تسوق على نون</span></a></div>
+        </article>
+      </div>
+      <p class="aff-disc" data-i18n="shop_disc">إفصاح: هذه الروابط روابط أفلييت — إذا اشتريت من خلال أي منها قد يحصل AIHub على عمولة دون أي تكلفة إضافية عليك.</p>
     </section>
 
     <section id="alt">
@@ -2256,6 +2289,17 @@ var STR = {
     feat_title:"أدوات مميزة",feat_sub:"مختارات المحرر من أشهر الأدوات العالمية",
     cats_title:"التصنيفات",cats_sub:"أفضل الأدوات في كل تصنيف — اضغط أي تصنيف لعرض أدواته كاملة",
     top_title:"الأشهر عالميًا — توب ١٠",top_sub:"أكثر ١٠ أدوات استخدامًا حول العالم الآن",
+    rec_title:"أدوات موصى بها",rec_sub:"أدوات جرّبناها ونرشّحها — روابط أفلييت بشفافية كاملة",
+    rec_badge:"★ موصى بها",rec_cta:"جرّب Semrush",rec_cta2:"جرّب ElevenLabs",rec_cat2:"الصوت والتعليق الصوتي",rec_cta3:"جرّب Notion",rec_cat3:"الإنتاجية وتنظيم العمل",
+    rec_desc:"منصة التسويق الرقمي الشاملة: تحليل SEO والمنافسين والكلمات المفتاحية، مع مجموعة أدوات الذكاء الاصطناعي لقياس ظهور موقعك في محركات البحث وروبوتات المحادثة.",
+    rec_desc2:"منصة الصوت بالذكاء الاصطناعي: تحويل النص إلى كلام طبيعي، واستنساخ الأصوات، ودبلجة الفيديو لأكثر من 30 لغة — مناسبة للفيديوهات والبودكاست والمحتوى الصوتي.",
+    rec_desc3:"مساحة عمل شاملة للإنتاجية: ملاحظات ومستندات وويكي وإدارة مشاريع وقواعد بيانات في مكان واحد — مناسبة لتنظيم شغلك وفريقك وخططك.",
+    rec_disc:"إفصاح: هذه الروابط روابط أفلييت — إذا اشتركت من خلال أي منها قد يحصل AIHub على عمولة دون أي تكلفة إضافية عليك، ويساعدنا ذلك على استمرار الدليل مجانًا.",
+    shop_title:"تسوق بأفضل الأسعار",shop_sub:"روابط تسوق للمتسوقين في مصر — اشترِ من أشهر المتاجر أونلاين، والدفع عند الاستلام متاح",
+    shop_badge:"تسوق أونلاين",shop_cat_jumia:"سوق إلكتروني",shop_cta_jumia:"تسوق على جوميا",shop_cat_noon:"سوق إلكتروني",shop_cta_noon:"تسوق على نون",
+    shop_desc_jumia:"أكبر سوق إلكتروني في مصر: إلكترونيات وأزياء ومنزل واحتياجات يومية من آلاف البائعين — مع الدفع عند الاستلام وإرجاع سهل.",
+    shop_desc_noon:"منصة تسوق إقليمية: أزياء وإلكترونيات ومنزل وبقالة — مع عروض وخصومات وتخفيضات فلاش متكررة.",
+    shop_disc:"إفصاح: هذه الروابط روابط أفلييت — إذا اشتريت من خلال أي منها قد يحصل AIHub على عمولة دون أي تكلفة إضافية عليك.",
     all_title:"القائمة الكاملة",all_sub:"كل الأدوات — استخدم البحث والفلاتر بالأعلى",
     empty_title:"لا توجد نتائج مطابقة",empty_sub:"جرّب كلمة بحث مختلفة أو غيّر التصنيف والسعر.",empty_try:"أو جرّب:",empty_reset:"عرض كل الأدوات",
     foot_about_t:"عن الدليل",foot_about:"دليل عربي مستقل يجمع أشهر أدوات الذكاء الاصطناعي العالمية، مع شرح عربي مختصر لكل أداة ورابطها الرسمي، لمساعدتك تختار الأداة المناسبة لشغلك ودراستك ومشاريعك.",
@@ -2272,6 +2316,17 @@ var STR = {
     feat_title:"Featured Tools",feat_sub:"Editor's picks from the world's most popular tools",
     cats_title:"Categories",cats_sub:"The best tools in each category — tap a category to see all its tools",
     top_title:"Global Top 10",top_sub:"The 10 most-used AI tools in the world right now",
+    rec_title:"Recommended Tools",rec_sub:"Tools we tried and recommend — affiliate links, fully disclosed",
+    rec_badge:"★ Recommended",rec_cta:"Try Semrush",rec_cta2:"Try ElevenLabs",rec_cat2:"Voice & Audio",rec_cta3:"Try Notion",rec_cat3:"Productivity & Workspace",
+    rec_desc:"The all-in-one digital marketing platform: SEO, competitor and keyword analysis, plus an AI toolkit to measure your site's visibility in search engines and AI chatbots.",
+    rec_desc2:"The AI audio platform: lifelike text-to-speech, voice cloning, and video dubbing in 30+ languages — great for videos, podcasts, and audio content.",
+    rec_desc3:"An all-in-one workspace for productivity: notes, docs, wikis, project management, and databases in one place — great for organizing your work, team, and plans.",
+    rec_disc:"Disclosure: these are affiliate links — if you subscribe through any of them, AIHub may earn a commission at no extra cost to you, which helps keep this directory free.",
+    shop_title:"Shop top deals",shop_sub:"Shopping links for shoppers in Egypt — buy from top online stores, cash on delivery available",
+    shop_badge:"Online shopping",shop_cat_jumia:"Online marketplace",shop_cta_jumia:"Shop on Jumia",shop_cat_noon:"Online marketplace",shop_cta_noon:"Shop on Noon",
+    shop_desc_jumia:"Egypt's largest online marketplace: electronics, fashion, home and daily essentials from thousands of sellers — with cash on delivery and easy returns.",
+    shop_desc_noon:"A regional e-commerce platform: fashion, electronics, home and groceries — with frequent discounts and flash sales.",
+    shop_disc:"Disclosure: these are affiliate links — if you buy through any of them, AIHub may earn a commission at no extra cost to you.",
     all_title:"Full List",all_sub:"All tools — use the search and filters above",
     empty_title:"No matching results",empty_sub:"Try a different search term, category or price filter.",empty_try:"Or try:",empty_reset:"Show all tools",
     foot_about_t:"About this directory",foot_about:"An independent directory of the world's most popular AI tools, each with a short clear explanation and its official link, to help you pick the right tool for your work, study and projects.",
