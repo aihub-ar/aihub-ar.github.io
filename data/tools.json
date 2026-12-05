@@ -536,7 +536,7 @@
       "price": "freemium",
       "color": "#d97757",
       "feat": 1,
-      "top": 4,
+      "top": 3,
       "ar": "مساعد Anthropic المميز في الكتابة الطويلة والتحليل والبرمجة، يتعامل مع مستندات ضخمة ويكتب بأسلوب طبيعي دقيق.",
       "en": "Anthropic's assistant, strong at long-form writing, analysis and coding; handles huge documents with natural, precise style."
     },
@@ -557,7 +557,7 @@
       "cat": "chat",
       "price": "freemium",
       "color": "#5b5fc7",
-      "top": 7,
+      "top": 0,
       "ar": "مساعد مايكروسوفت المبني على نماذج OpenAI، مدمج في ويندوز وأوفيس ومتصفح Edge للبحث والكتابة وتوليد الصور.",
       "en": "Microsoft's assistant powered by OpenAI models, built into Windows, Office and Edge for search, writing and image generation."
     },
@@ -567,7 +567,7 @@
       "cat": "chat",
       "price": "freemium",
       "color": "#20808d",
-      "top": 8,
+      "top": 10,
       "ar": "محرك إجابات يبحث في الإنترنت لحظيًا ويعرض المصادر مع كل إجابة — مثالي للبحث الموثّق والدراسة.",
       "en": "An answer engine that searches the web in real time and cites sources with every answer — ideal for verified research and study."
     },
@@ -578,7 +578,8 @@
       "price": "free",
       "color": "#4d6bfe",
       "ar": "مساعد صيني مفتوح المصدر اشتهر بقدراته القوية في التفكير والبرمجة والرياضيات، ومتاح مجانًا على نطاق واسع.",
-      "en": "Open-source Chinese assistant known for strong reasoning, coding and math abilities, widely available for free."
+      "en": "Open-source Chinese assistant known for strong reasoning, coding and math abilities, widely available for free.",
+      "top": 6
     },
     {
       "name": "Grammarly",
@@ -586,7 +587,7 @@
       "cat": "writing",
       "price": "freemium",
       "color": "#15c39a",
-      "top": 9,
+      "top": 0,
       "ar": "المدقق الأشهر للإنجليزية: يصحّح القواعد والإملاء والأسلوب لحظيًا في المتصفح وWord وكل تطبيقاتك.",
       "en": "The most popular English writing assistant: fixes grammar, spelling and tone in real time across your browser, Word and apps."
     },
@@ -642,7 +643,7 @@
       "price": "paid",
       "color": "#2b3a55",
       "feat": 1,
-      "top": 5,
+      "top": 0,
       "ar": "ملك توليد الصور الفنية: صور مذهلة الجودة من وصف نصي، الخيار الأول للمصممين والفنانين حول العالم.",
       "en": "The king of artistic image generation: stunning quality from text prompts, the top choice of designers and artists worldwide."
     },
@@ -725,7 +726,7 @@
       "cat": "video",
       "price": "freemium",
       "color": "#000000",
-      "top": 3,
+      "top": 9,
       "ar": "محرر الفيديو الأشهر للهاتف والكمبيوتر من TikTok: ترجمة تلقائية وقصّ ذكي وقوالب جاهزة ومؤثرات بالذكاء الاصطناعي.",
       "en": "TikTok's hugely popular video editor for phone and desktop: auto captions, smart cutout, templates and AI effects."
     },
@@ -763,7 +764,7 @@
       "cat": "audio",
       "price": "freemium",
       "color": "#f26522",
-      "top": 10,
+      "top": 0,
       "ar": "اصنع أغنية كاملة — كلمات ولحن وغناء — من وصف بسيط في ثوانٍ، بأي أسلوب موسيقي تريده.",
       "en": "Create a complete song — lyrics, melody and vocals — from a simple prompt in seconds, in any style."
     },
@@ -809,7 +810,7 @@
       "cat": "code",
       "price": "freemium",
       "color": "#24292f",
-      "top": 6,
+      "top": 0,
       "ar": "مساعد البرمجة الأشهر من GitHub وOpenAI: يكمل الكود ويكتب الدوال ويشرح الأخطاء داخل محررك مباشرة.",
       "en": "The most popular coding assistant from GitHub and OpenAI: completes code, writes functions and explains errors in your editor."
     },
@@ -865,7 +866,7 @@
       "price": "freemium",
       "color": "#00c4cc",
       "feat": 1,
-      "top": 0,
+      "top": 4,
       "ar": "منصة التصميم الأسهل للجميع: قوالب جاهزة وأدوات ذكاء اصطناعي للصور والنصوص والفيديو في مكان واحد.",
       "en": "The easiest design platform for everyone: ready templates plus AI tools for images, text and video in one place."
     },
@@ -1038,7 +1039,8 @@
       "price": "freemium",
       "color": "#111111",
       "ar": "مساعد xAI التابع لإيلون ماسك: إجابات جريئة لحظية مرتبطة بمنصة X، مع تفكير عميق وتوليد صور وفيديو.",
-      "en": "xAI's assistant: bold, real-time answers connected to X, with deep reasoning plus image and video generation."
+      "en": "xAI's assistant: bold, real-time answers connected to X, with deep reasoning plus image and video generation.",
+      "top": 8
     },
     {
       "name": "Mistral Le Chat",
@@ -1659,7 +1661,8 @@
       "price": "free",
       "color": "#1c7dff",
       "ar": "مترجم جوجل المجاني: نصوص ومواقع ومستندات وكاميرا ومحادثات صوتية بأكثر من ٢٠٠ لغة، متاح للجميع.",
-      "en": "Google's free translator: text, websites, documents, camera and voice conversations in 200+ languages, for everyone."
+      "en": "Google's free translator: text, websites, documents, camera and voice conversations in 200+ languages, for everyone.",
+      "top": 5
     },
     {
       "name": "Microsoft Translator",
@@ -2910,7 +2913,8 @@
       "price": "freemium",
       "color": "#6c5ce7",
       "ar": "محادثات مع شخصيات افتراضية مشهورة وخيالية، وإنشاء شخصياتك الخاصة للدردشة والترفيه وتدريب اللغات.",
-      "en": "Chat with famous and fictional AI characters, or create your own — for entertainment, roleplay and language practice."
+      "en": "Chat with famous and fictional AI characters, or create your own — for entertainment, roleplay and language practice.",
+      "top": 7
     },
     {
       "name": "Qwen Chat",
