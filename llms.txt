@@ -1,62 +1,100 @@
 # AIHub — دليل أدوات الذكاء الاصطناعي | AI Tools Directory
 
-> AIHub (https://aihub-ar.github.io/) is a bilingual (Arabic/English) directory of the world's most popular AI tools. It lists 289 AI tools organized into 27 categories. Every tool entry states what the tool does, whether it is free, freemium or paid, and links to the tool's official website. The directory is independent and free to browse, with search and filters by category and pricing.
+> AIHub (https://aihub-ar.github.io/) is a bilingual (Arabic/English) directory of the world's most popular AI tools. It lists 1378 AI tools organized into 86 categories. Every tool entry states what the tool does, whether it is free, freemium or paid, and links to the tool's official website. The directory is independent and free to browse, with search and filters by category and pricing.
 
 ## Key facts
 
-- Tools listed: 289
-- Categories: 27
-- Pricing labels: Free (16 tools), Freemium (196 tools), Paid (77 tools) — labels reflect each tool's common starting plan and may change; the official site is authoritative.
+- Tools listed: 1378
+- Categories: 86
+- Pricing labels: Free (246 tools), Freemium (768 tools), Paid (364 tools) — labels reflect each tool's common starting plan and may change; the official site is authoritative.
 - Languages: Arabic (default) and English, switchable on the page.
 - Each tool links directly to its official website.
 
 ## Categories
 
-- AI Chat & Assistants (محادثة ومساعدات ذكية) — 13 tools: https://aihub-ar.github.io/#categories
-- Writing & Editing (كتابة وتحرير) — 12 tools: https://aihub-ar.github.io/#categories
-- Image Generation (توليد وتحرير الصور) — 12 tools: https://aihub-ar.github.io/#categories
-- Video & Editing (فيديو ومونتاج) — 12 tools: https://aihub-ar.github.io/#categories
-- Audio & Music (صوت وموسيقى) — 12 tools: https://aihub-ar.github.io/#categories
-- Coding & Development (برمجة وتطوير) — 12 tools: https://aihub-ar.github.io/#categories
-- Design & UI (تصميم وواجهات) — 12 tools: https://aihub-ar.github.io/#categories
-- Productivity (إنتاجية وتنظيم) — 12 tools: https://aihub-ar.github.io/#categories
-- Marketing & Sales (تسويق ومبيعات) — 12 tools: https://aihub-ar.github.io/#categories
-- Research & Academia (بحث ودراسة أكاديمية) — 10 tools: https://aihub-ar.github.io/#categories
-- Education & Learning (تعليم وتدريب) — 10 tools: https://aihub-ar.github.io/#categories
-- Translation & Language (ترجمة ولغات) — 10 tools: https://aihub-ar.github.io/#categories
-- Presentations (عروض تقديمية) — 10 tools: https://aihub-ar.github.io/#categories
-- No-Code Builders (بناء مواقع وتطبيقات بدون كود) — 10 tools: https://aihub-ar.github.io/#categories
-- Data & Spreadsheets (تحليل بيانات وجداول) — 10 tools: https://aihub-ar.github.io/#categories
-- SEO (تحسين محركات البحث SEO) — 10 tools: https://aihub-ar.github.io/#categories
-- Social Media (إدارة سوشيال ميديا) — 10 tools: https://aihub-ar.github.io/#categories
-- E-commerce (تجارة إلكترونية ومتاجر) — 10 tools: https://aihub-ar.github.io/#categories
-- Sales & CRM (مبيعات وإدارة عملاء CRM) — 10 tools: https://aihub-ar.github.io/#categories
-- Customer Support (دعم عملاء) — 10 tools: https://aihub-ar.github.io/#categories
-- Finance & Accounting (مالية ومحاسبة) — 10 tools: https://aihub-ar.github.io/#categories
-- HR & Recruiting (توظيف وموارد بشرية) — 10 tools: https://aihub-ar.github.io/#categories
-- AI Agents & Automation (وكلاء ذكاء اصطناعي وأتمتة) — 10 tools: https://aihub-ar.github.io/#categories
-- Photo Editing & Product Photos (تحرير صور ومنتجات) — 10 tools: https://aihub-ar.github.io/#categories
-- Legal (أدوات قانونية) — 10 tools: https://aihub-ar.github.io/#categories
-- 3D & Gaming (ثلاثي الأبعاد وألعاب) — 10 tools: https://aihub-ar.github.io/#categories
-- Health, Wellness & Fitness (صحة ورفاهية ولياقة) — 10 tools: https://aihub-ar.github.io/#categories
-
-## Global Top 10 (most used worldwide)
-
-1. ChatGPT — The world's most popular AI assistant by OpenAI: answers, writes, translates and analyzes images and files, with image generation and custom GPTs. Pricing: Freemium. Official site: https://chatgpt.com
-2. Google Gemini — Google's AI assistant connected to Search and Google apps; understands text, images and video and integrates with Gmail and Drive. Pricing: Freemium. Official site: https://gemini.google.com
-3. CapCut — TikTok's hugely popular video editor for phone and desktop: auto captions, smart cutout, templates and AI effects. Pricing: Freemium. Official site: https://www.capcut.com
-4. Claude — Anthropic's assistant, strong at long-form writing, analysis and coding; handles huge documents with natural, precise style. Pricing: Freemium. Official site: https://claude.ai
-5. Midjourney — The king of artistic image generation: stunning quality from text prompts, the top choice of designers and artists worldwide. Pricing: Paid. Official site: https://www.midjourney.com
-6. GitHub Copilot — The most popular coding assistant from GitHub and OpenAI: completes code, writes functions and explains errors in your editor. Pricing: Freemium. Official site: https://github.com/features/copilot
-7. Microsoft Copilot — Microsoft's assistant powered by OpenAI models, built into Windows, Office and Edge for search, writing and image generation. Pricing: Freemium. Official site: https://copilot.microsoft.com
-8. Perplexity — An answer engine that searches the web in real time and cites sources with every answer — ideal for verified research and study. Pricing: Freemium. Official site: https://www.perplexity.ai
-9. Grammarly — The most popular English writing assistant: fixes grammar, spelling and tone in real time across your browser, Word and apps. Pricing: Freemium. Official site: https://www.grammarly.com
-10. Suno — Create a complete song — lyrics, melody and vocals — from a simple prompt in seconds, in any style. Pricing: Freemium. Official site: https://suno.com
-
-## Full list
-
-The complete list of all 289 tools with Arabic and English descriptions, categories, pricing and official links is in llms-full.txt: https://aihub-ar.github.io/llms-full.txt
-
-## Main page
-
-- Directory home (Arabic/English): https://aihub-ar.github.io/
+- AI Chat & Assistants (محادثة ومساعدات ذكية) — 64 tools: https://aihub-ar.github.io/#categories
+- Writing & Editing (كتابة وتحرير) — 47 tools: https://aihub-ar.github.io/#categories
+- Image Generation (توليد وتحرير الصور) — 63 tools: https://aihub-ar.github.io/#categories
+- Video & Editing (فيديو ومونتاج) — 83 tools: https://aihub-ar.github.io/#categories
+- Audio & Music (صوت وموسيقى) — 68 tools: https://aihub-ar.github.io/#categories
+- Coding & Development (برمجة وتطوير) — 87 tools: https://aihub-ar.github.io/#categories
+- Design & UI (تصميم وواجهات) — 28 tools: https://aihub-ar.github.io/#categories
+- Productivity (إنتاجية وتنظيم) — 45 tools: https://aihub-ar.github.io/#categories
+- Marketing & Sales (تسويق ومبيعات) — 49 tools: https://aihub-ar.github.io/#categories
+- Research & Academia (بحث ودراسة أكاديمية) — 30 tools: https://aihub-ar.github.io/#categories
+- Education & Learning (تعليم وتدريب) — 35 tools: https://aihub-ar.github.io/#categories
+- Translation & Language (ترجمة ولغات) — 29 tools: https://aihub-ar.github.io/#categories
+- Presentations (عروض تقديمية) — 22 tools: https://aihub-ar.github.io/#categories
+- No-Code Builders (بناء مواقع وتطبيقات بدون كود) — 12 tools: https://aihub-ar.github.io/#categories
+- Data & Spreadsheets (تحليل بيانات وجداول) — 27 tools: https://aihub-ar.github.io/#categories
+- SEO (تحسين محركات البحث SEO) — 19 tools: https://aihub-ar.github.io/#categories
+- Social Media (إدارة سوشيال ميديا) — 19 tools: https://aihub-ar.github.io/#categories
+- E-commerce (تجارة إلكترونية ومتاجر) — 13 tools: https://aihub-ar.github.io/#categories
+- Sales & CRM (مبيعات وإدارة عملاء CRM) — 17 tools: https://aihub-ar.github.io/#categories
+- Customer Support (دعم عملاء) — 27 tools: https://aihub-ar.github.io/#categories
+- Finance & Accounting (مالية ومحاسبة) — 40 tools: https://aihub-ar.github.io/#categories
+- HR & Recruiting (توظيف وموارد بشرية) — 11 tools: https://aihub-ar.github.io/#categories
+- AI Agents & Automation (وكلاء ذكاء اصطناعي وأتمتة) — 88 tools: https://aihub-ar.github.io/#categories
+- Photo Editing & Product Photos (تحرير صور ومنتجات) — 30 tools: https://aihub-ar.github.io/#categories
+- Legal (أدوات قانونية) — 24 tools: https://aihub-ar.github.io/#categories
+- 3D & Gaming (ثلاثي الأبعاد وألعاب) — 22 tools: https://aihub-ar.github.io/#categories
+- Health, Wellness & Fitness (صحة ورفاهية ولياقة) — 14 tools: https://aihub-ar.github.io/#categories
+- Meetings & Transcription (اجتماعات ونسخ صوتي) — 22 tools: https://aihub-ar.github.io/#categories
+- Podcasting (بودكاست وصناعة محتوى صوتي) — 12 tools: https://aihub-ar.github.io/#categories
+- Security & Privacy (أمن وخصوصية) — 13 tools: https://aihub-ar.github.io/#categories
+- Travel & Trip Planning (سفر وتخطيط رحلات) — 12 tools: https://aihub-ar.github.io/#categories
+- AI Email & Inbox (بريد إلكتروني ذكي) — 8 tools: https://aihub-ar.github.io/#categories
+- Real Estate (عقارات) — 8 tools: https://aihub-ar.github.io/#categories
+- Interior Design (تصميم داخلي وديكور) — 12 tools: https://aihub-ar.github.io/#categories
+- AI Detection & Plagiarism (كشف المحتوى والانتحال) — 22 tools: https://aihub-ar.github.io/#categories
+- Prompts & Prompt Tools (أوامر الذكاء الاصطناعي) — 29 tools: https://aihub-ar.github.io/#categories
+- Jobs, CV & Career (وظائف وسيرة ذاتية ومسار مهني) — 20 tools: https://aihub-ar.github.io/#categories
+- Chatbot Builders (بناء روبوتات محادثة) — 26 tools: https://aihub-ar.github.io/#categories
+- Business Intelligence & Analytics (ذكاء أعمال وتحليلات) — 6 tools: https://aihub-ar.github.io/#categories
+- Food, Recipes & Meal Planning (طعام ووصفات وتخطيط وجبات) — 6 tools: https://aihub-ar.github.io/#categories
+- Kids, Parenting & Early Learning (أطفال وتعليم مبكر وأبوة) — 1 tools: https://aihub-ar.github.io/#categories
+- News & Media (أخبار وإعلام) — 9 tools: https://aihub-ar.github.io/#categories
+- Fashion & Style (أزياء وموضة وستايل) — 11 tools: https://aihub-ar.github.io/#categories
+- Pets & Animal Care (حيوانات أليفة ورعايتها) — 2 tools: https://aihub-ar.github.io/#categories
+- Agriculture & Smart Farming (زراعة ذكية ومزارع) — 6 tools: https://aihub-ar.github.io/#categories
+- Web3 & Crypto (ويب 3 وعملات رقمية) — 3 tools: https://aihub-ar.github.io/#categories
+- Sports & Performance (رياضة وتحليل أداء) — 6 tools: https://aihub-ar.github.io/#categories
+- Automotive & Mobility (سيارات وتنقّل ذكي) — 1 tools: https://aihub-ar.github.io/#categories
+- Manufacturing & Industry (تصنيع وصناعة ذكية) — 5 tools: https://aihub-ar.github.io/#categories
+- Architecture & Construction (هندسة معمارية وبناء) — 5 tools: https://aihub-ar.github.io/#categories
+- Live Streaming & Creators (بث مباشر وصنّاع محتوى) — 2 tools: https://aihub-ar.github.io/#categories
+- DevOps, Cloud & Monitoring (ديف أوبس وسحابة ومراقبة أنظمة) — 8 tools: https://aihub-ar.github.io/#categories
+- Logistics, Shipping & Supply Chain (لوجستيات وشحن وسلاسل إمداد) — 4 tools: https://aihub-ar.github.io/#categories
+- Beauty, Skincare & Makeup (جمال وعناية ومكياج) — 6 tools: https://aihub-ar.github.io/#categories
+- Books, Reading & Publishing (كتب وقراءة ونشر) — 1 tools: https://aihub-ar.github.io/#categories
+- Smart Home, Garden & DIY (منزل ذكي وحديقة وأعمال يدوية) — 8 tools: https://aihub-ar.github.io/#categories
+- Environment, Climate & Sustainability (بيئة ومناخ واستدامة) — 1 tools: https://aihub-ar.github.io/#categories
+- Freelancing & Gig Work (عمل حر ومستقلون) — 1 tools: https://aihub-ar.github.io/#categories
+- Maps, Navigation & GIS (خرائط وملاحة ونظم معلومات جغرافية) — 1 tools: https://aihub-ar.github.io/#categories
+- Mind Games, Chess & Puzzles (ألعاب ذهنية وشطرنج وألغاز) — 8 tools: https://aihub-ar.github.io/#categories
+- Arts, Culture & Museums (فنون وثقافة ومتاحف) — 1 tools: https://aihub-ar.github.io/#categories
+- Genealogy & Family History (أنساب وشجرة عائلة وتاريخ عائلي) — 2 tools: https://aihub-ar.github.io/#categories
+- Outdoors, Camping & Nature (طبيعة وتخييم وأنشطة خارجية) — 3 tools: https://aihub-ar.github.io/#categories
+- Tabletop Games & RPG (ألعاب طاولة وتقمّص أدوار) — 1 tools: https://aihub-ar.github.io/#categories
+- Movies, TV & Entertainment (سينما وأفلام ومسلسلات وترفيه) — 6 tools: https://aihub-ar.github.io/#categories
+- Video Games & Gaming Platforms (ألعاب فيديو ومنصات قيمنق) — 1 tools: https://aihub-ar.github.io/#categories
+- Religion, Spirituality & Mindfulness (دين وروحانيات وتأمل ويقظة) — 3 tools: https://aihub-ar.github.io/#categories
+- Insurance: Auto, Health, Travel & Life (تأمين سيارات وصحي وسفر وحياة) — 1 tools: https://aihub-ar.github.io/#categories
+- Senior & Elder Care (رعاية كبار السن ومساعدة منزلية) — 1 tools: https://aihub-ar.github.io/#categories
+- Accessibility & Assistive Technology (إمكانية الوصول وتقنيات مساعدة) — 15 tools: https://aihub-ar.github.io/#categories
+- Photography & Camera Community (تصوير فوتوغرافي ومجتمع مصورين) — 2 tools: https://aihub-ar.github.io/#categories
+- Language Learning & Speaking Practice (تعلم لغات أجنبية وممارسة محادثة) — 4 tools: https://aihub-ar.github.io/#categories
+- Weather, Forecasts & Radar (طقس وتنبؤات جوية ورادار) — 1 tools: https://aihub-ar.github.io/#categories
+- Web Hosting & Domains (استضافة المواقع والنطاقات) — 1 tools: https://aihub-ar.github.io/#categories
+- PDF, Documents & E-Signature (أدوات PDF والمستندات والتوقيع الإلكتروني) — 8 tools: https://aihub-ar.github.io/#categories
+- Money Transfer & Remittances (تحويل الأموال والحوالات الدولية) — 1 tools: https://aihub-ar.github.io/#categories
+- Robotics, Drones & Smart Machines (روبوتات ودرونز وأنظمة ذكية) — 5 tools: https://aihub-ar.github.io/#categories
+- Fitness, Workouts & Running (لياقة بدنية وتمارين منزلية وجري) — 2 tools: https://aihub-ar.github.io/#categories
+- Mental Health, Therapy & Recovery (صحة نفسية وعلاج ودعم وتعافٍ) — 4 tools: https://aihub-ar.github.io/#categories
+- Esports Stats, Tournaments & Coaching (رياضات إلكترونية وإحصائيات وبطولات قيمنق) — 1 tools: https://aihub-ar.github.io/#categories
+- Gardening, Houseplants & Seeds (بستنة ونباتات منزلية وبذور وحدائق) — 2 tools: https://aihub-ar.github.io/#categories
+- Mind Mapping & Diagram Tools (خرائط ذهنية ومخططات ورسوم بيانية) — 5 tools: https://aihub-ar.github.io/#categories
+- Doctor Booking, Telehealth & Clinics (حجز أطباء واستشارات طبية عن بُعد وعيادات) — 4 tools: https://aihub-ar.github.io/#categories
+- Golf Courses, Gear & Tee Times (جولف وملاعب ومعدات جولف) — 1 tools: https://aihub-ar.github.io/#categories
+- Drones, FPV & Aerial Imaging (طائرات درون وتصوير جوي وFPV) — 3 tools: https://aihub-ar.github.io/#categories
+- Hearing Aids, Hearing Care & Audiology (سماعات طبية ورعاية سمع وفحص سمع) — 2 tools: https://aihub-ar.github.io/#categories
