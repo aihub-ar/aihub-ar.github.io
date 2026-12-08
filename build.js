@@ -16,7 +16,7 @@ function escAttr(s) { return esc(s).replace(/"/g, '&quot;'); }
 
 const data = JSON.parse(fs.readFileSync(path.join(DIR, 'data/tools.json'), 'utf8'));
 const CATS = data.cats, TOOLS = data.tools;
-if (TOOLS.length !== 1397 || CATS.length !== 86) fail('tools.json must hold 1397/86, got ' + TOOLS.length + '/' + CATS.length);
+if (!Array.isArray(TOOLS) || !TOOLS.length || !Array.isArray(CATS) || !CATS.length) fail('tools.json is empty or invalid');
 
 const indexPath = path.join(DIR, 'index.html');
 let indexHtml = fs.readFileSync(indexPath, 'utf8');
@@ -62,6 +62,8 @@ function replaceArray(html, name, arr) {
 }
 indexHtml = replaceArray(indexHtml, 'CATS', CATS);
 indexHtml = replaceArray(indexHtml, 'TOOLS', TOOLS);
+const staticFootCats = CATS.map(c => '<a href="/category/' + c.id + '/">' + esc(c.ar) + '</a>').join('');
+indexHtml = indexHtml.replace(/<div id="footCats">[\s\S]*?<\/div>/, '<div id="footCats">' + staticFootCats + '</div>');
 fs.writeFileSync(indexPath, indexHtml);
 
 // verify regeneration: re-parse and deep-compare
@@ -77,7 +79,7 @@ const check = parseArrays(fs.readFileSync(indexPath, 'utf8'));
 if (JSON.stringify(check.CATS) !== JSON.stringify(CATS) || JSON.stringify(check.TOOLS) !== JSON.stringify(TOOLS)) {
   fail('regenerated arrays differ from tools.json');
 }
-console.log('[1/3] index.html arrays regenerated from tools.json (1397/86, identical content)');
+console.log('[1/3] index.html arrays regenerated from tools.json (' + TOOLS.length + '/' + CATS.length + ', identical content)');
 
 // ---------- helpers for category pages ----------
 const PRICE_AR = { free: 'مجاني', freemium: 'مجاني جزئيًا', paid: 'مدفوع' };
@@ -172,7 +174,7 @@ function headerHtml() {
 function footerHtml() {
   let f = FOOTER_HTML
     .replace(/href="#/g, 'href="/#')
-    .replace('<div id="footCats"></div>',
+    .replace(/<div id="footCats">[\s\S]*?<\/div>/,
       CATS.map(c => '<a href="/category/' + c.id + '/">' + esc(c.ar) + '</a>').join(''));
   return f;
 }
@@ -268,18 +270,19 @@ if (fs.existsSync(guidesRoot)) {
   });
 }
 let sm = '<?xml version="1.0" encoding="UTF-8"?>\n'
-  + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-  + '  <url>\n    <loc>' + SITE + '/</loc>\n    <lastmod>' + TODAY + '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n'
-  + '    <xhtml:link rel="alternate" hreflang="ar" href="' + SITE + '/"/>\n'
-  + '    <xhtml:link rel="alternate" hreflang="en" href="' + SITE + '/?lang=en"/>\n'
-  + '    <xhtml:link rel="alternate" hreflang="x-default" href="' + SITE + '/"/>\n  </url>\n';
+  + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+  + '  <url>\n    <loc>' + SITE + '/</loc>\n    <lastmod>' + TODAY + '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n';
 CATS.forEach(c => {
   sm += '  <url>\n    <loc>' + SITE + '/category/' + c.id + '/</loc>\n    <lastmod>' + TODAY + '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n';
 });
+const hasGuidesIndex = fs.existsSync(path.join(guidesRoot, 'index.html'));
+if (hasGuidesIndex) {
+  sm += '  <url>\n    <loc>' + SITE + '/guides/</loc>\n    <lastmod>' + TODAY + '</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n';
+}
 guideDirs.forEach(g => {
   sm += '  <url>\n    <loc>' + SITE + '/guides/' + g + '/</loc>\n    <lastmod>' + TODAY + '</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n';
 });
 sm += '</urlset>\n';
 fs.writeFileSync(path.join(DIR, 'sitemap.xml'), sm);
-console.log('[3/3] sitemap.xml generated: 1 home + ' + CATS.length + ' categories' + (guideDirs.length ? ' + ' + guideDirs.length + ' guides' : ' (no guides yet)') + ' = ' + (1 + CATS.length + guideDirs.length) + ' URLs');
+console.log('[3/3] sitemap.xml generated: 1 home + ' + CATS.length + ' categories' + (hasGuidesIndex ? ' + 1 guides index' : '') + (guideDirs.length ? ' + ' + guideDirs.length + ' guides' : ' (no guides yet)') + ' = ' + (1 + CATS.length + (hasGuidesIndex ? 1 : 0) + guideDirs.length) + ' URLs');
 console.log('BUILD OK');
