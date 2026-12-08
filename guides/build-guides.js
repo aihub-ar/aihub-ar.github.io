@@ -9,7 +9,7 @@ const path = require('path');
 const DIR = __dirname;
 const ROOT = path.join(DIR, '..');
 const SITE = 'https://aihub-ar.github.io';
-const TODAY = new Date().toISOString().slice(0, 10);
+const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Africa/Cairo' });
 
 function fail(msg) { console.error('GUIDES FAIL: ' + msg); process.exit(1); }
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
@@ -17,7 +17,7 @@ function escAttr(s) { return esc(s).replace(/"/g, '&quot;'); }
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools.json'), 'utf8'));
 const CATS = data.cats, TOOLS = data.tools;
-if (!Array.isArray(TOOLS) || !TOOLS.length || !Array.isArray(CATS) || !CATS.length) fail('tools.json is empty or invalid');
+if (TOOLS.length !== 1378 || CATS.length !== 86) fail('tools.json must hold 1378/86, got ' + TOOLS.length + '/' + CATS.length);
 const catById = {};
 CATS.forEach(c => { catById[c.id] = c; });
 const toolByName = {};
@@ -91,6 +91,11 @@ const EXTRA_CSS = '<style>\n'
   + '.rel-chips a{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:20px;padding:8px 14px;font-size:.88rem;text-decoration:none}\n'
   + '.rel-chips a:hover{border-color:var(--accent);color:var(--accent)}\n'
   + '.guide-note{font-size:.88rem;color:var(--muted);line-height:1.85;margin-top:28px}\n'
+  + '.quick-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin:22px 0}\n'
+  + '.quick-box h2{margin:0 0 6px;font-size:1.2rem}\n'
+  + '.quick-box p{margin:4px 0 10px;color:var(--muted);font-size:.92rem}\n'
+  + '.quick-box ul{margin:0;padding-inline-start:18px;line-height:2}\n'
+  + '.quick-box ul a{color:var(--accent);text-decoration:none;font-weight:700}\n'
   + '</style>';
 
 // ---------- guide content ----------
@@ -235,6 +240,15 @@ function guidePage(g) {
   if (desc.length > 160) desc = desc.slice(0, 157) + '…';
   const tools = g.tools.map(t => ({ def: t, tool: toolOrFail(t.name) }));
 
+  // quick summary: top 3 tools — free first, then freemium (guide order within each tier)
+  const tier = { free: 0, freemium: 1, paid: 2 };
+  const quick = tools.slice().sort((a, b) => tier[a.tool.price] - tier[b.tool.price]).slice(0, 3);
+  const quickHtml = '<div class="quick-box"><h2>⚡ الخلاصة السريعة</h2><p>أهم 3 أدوات في هذا الدليل — المجاني أولًا:</p><ul>'
+    + quick.map(({ def, tool }) =>
+      '<li><a href="' + escAttr(visitUrl(tool)) + '" target="_blank" rel="' + visitRel(tool) + '">' + esc(tool.name) + '</a> '
+      + '<span class="price-badge price-' + tool.price + '">' + esc(PRICE_AR[tool.price]) + '</span> — ' + esc(def.feature) + '</li>').join('')
+    + '</ul></div>';
+
   // comparison table
   let rows = tools.map(({ def, tool }) =>
     '<tr><td><a href="' + escAttr(visitUrl(tool)) + '" target="_blank" rel="' + visitRel(tool) + '">' + esc(tool.name) + '</a></td>'
@@ -290,6 +304,7 @@ function guidePage(g) {
 
   return '<!doctype html>\n<html lang="ar" dir="rtl">\n<head>\n'
     + '<meta charset="utf-8" />\n'
+    + '<meta name="google-site-verification" content="ChSeQYuu1EwWRnlX_suwjliDrPkWyNh5sdPlaASYopw" />\n'
     + '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />\n'
     + '<meta name="color-scheme" content="light dark" />\n'
     + '<link rel="icon" type="image/svg+xml" href="/favicon.svg" />\n'
@@ -321,6 +336,7 @@ function guidePage(g) {
     + '<p class="sub">' + esc(g.desc) + '</p>\n'
     + '</div>\n'
     + '<div class="guide-body">\n'
+    + quickHtml + '\n'
     + g.intro.map(p => '<p>' + esc(p) + '</p>').join('\n')
     + '\n<h2>جدول المقارنة السريع</h2>\n' + table
     + '\n<p>الأسعار المذكورة (مجاني / مجاني جزئيًا / مدفوع) تعكس تصنيف السعر في دليل AIHub وقد تتغير — راجع الموقع الرسمي لكل أداة للتفاصيل.</p>'
