@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 const DIR = __dirname;
 const SITE = 'https://aihub-ar.github.io';
-const TODAY = new Date().toISOString().slice(0, 10);
+const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Africa/Cairo' });
 
 function fail(msg) { console.error('BUILD FAIL: ' + msg); process.exit(1); }
 function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
@@ -16,7 +16,7 @@ function escAttr(s) { return esc(s).replace(/"/g, '&quot;'); }
 
 const data = JSON.parse(fs.readFileSync(path.join(DIR, 'data/tools.json'), 'utf8'));
 const CATS = data.cats, TOOLS = data.tools;
-if (!Array.isArray(TOOLS) || !TOOLS.length || !Array.isArray(CATS) || !CATS.length) fail('tools.json is empty or invalid');
+if (TOOLS.length !== 1378 || CATS.length !== 86) fail('tools.json must hold 1378/86, got ' + TOOLS.length + '/' + CATS.length);
 
 const indexPath = path.join(DIR, 'index.html');
 let indexHtml = fs.readFileSync(indexPath, 'utf8');
@@ -64,6 +64,7 @@ indexHtml = replaceArray(indexHtml, 'CATS', CATS);
 indexHtml = replaceArray(indexHtml, 'TOOLS', TOOLS);
 const staticFootCats = CATS.map(c => '<a href="/category/' + c.id + '/">' + esc(c.ar) + '</a>').join('');
 indexHtml = indexHtml.replace(/<div id="footCats">[\s\S]*?<\/div>/, '<div id="footCats">' + staticFootCats + '</div>');
+indexHtml = indexHtml.replace(/<link rel="alternate" hreflang="[^"]*" href="[^"]*" \/>\n?/g, ''); // Dec 8 fix: hreflang pointed at a ?lang=en copy of the same page — generator must keep it out
 fs.writeFileSync(indexPath, indexHtml);
 
 // verify regeneration: re-parse and deep-compare
@@ -79,11 +80,17 @@ const check = parseArrays(fs.readFileSync(indexPath, 'utf8'));
 if (JSON.stringify(check.CATS) !== JSON.stringify(CATS) || JSON.stringify(check.TOOLS) !== JSON.stringify(TOOLS)) {
   fail('regenerated arrays differ from tools.json');
 }
-console.log('[1/3] index.html arrays regenerated from tools.json (' + TOOLS.length + '/' + CATS.length + ', identical content)');
+console.log('[1/3] index.html arrays regenerated from tools.json (1378/86, identical content)');
 
 // ---------- helpers for category pages ----------
 const PRICE_AR = { free: 'مجاني', freemium: 'مجاني جزئيًا', paid: 'مدفوع' };
 const PRICE_EN = { free: 'Free', freemium: 'Freemium', paid: 'Paid' };
+// Category pages that link to a guide (only truly related categories)
+const GUIDE_LINKS = [
+  { slug: 'best-midjourney-alternatives', label: 'بدائل Midjourney لتوليد الصور', cats: ['image', 'design', 'photo'] },
+  { slug: 'best-arabic-ai-voice', label: 'تحويل النص إلى صوت عربي', cats: ['audio', 'podcasts'] },
+  { slug: 'best-ai-video-generators', label: 'صناعة الفيديو والمونتاج', cats: ['video'] }
+];
 function initial(name) {
   return name.replace(/[^A-Za-z0-9]/g, '').charAt(0).toUpperCase() || name.charAt(0);
 }
@@ -93,7 +100,7 @@ function cardStatic(tool, rank) {
   let tags = '';
   if (rank) tags += '<span class="rank-tag">' + esc(T_RANK) + ' ' + rank + '</span>';
   else if (tool.feat) tags += '<span class="feat-tag">★ ' + esc(T_FEATURED) + '</span>';
-  return '<article class="card" data-name="' + escAttr(tool.name) + '" tabindex="0" role="button" aria-label="' + escAttr(tool.name) + '">'
+  return '<article class="card" data-name="' + escAttr(tool.name) + '" data-price="' + tool.price + '" tabindex="0" role="button" aria-label="' + escAttr(tool.name) + '">'
     + tags
     + '<div class="avatar" style="background:' + tool.color + '">' + initial(tool.name) + '</div>'
     + '<h3>' + esc(tool.name) + ' ' + VERIFIED + '</h3>'
@@ -153,6 +160,11 @@ const EXTRA_CSS = '<style>\n'
   + '.rel-chips a{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:20px;padding:8px 14px;font-size:.88rem;text-decoration:none}\n'
   + '.rel-chips a:hover{border-color:var(--accent);color:var(--accent)}\n'
   + 'form.cat-search{max-width:520px;margin:20px auto 0}\n'
+  + '.price-filter{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}\n'
+  + '.price-filter button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:20px;padding:8px 14px;font-size:.88rem;cursor:pointer;font-family:inherit}\n'
+  + '.price-filter button:hover{border-color:var(--accent);color:var(--accent)}\n'
+  + '.price-filter button.active{background:var(--accent);color:#fff;border-color:var(--accent)}\n'
+  + '.price-empty{display:none;text-align:center;color:var(--muted);padding:26px 0}\n'
   + '</style>';
 
 function headerHtml() {
@@ -186,6 +198,9 @@ function categoryPage(cat, idx) {
   let desc = 'أفضل أدوات ' + cat.ar + ' (' + cat.en + '): ' + n + ' أداة ذكاء اصطناعي مشروحة بالعربي، منها ' + topNames(tools).join('، ') + ' — قارن الأسعار وجرّب مجانًا على AIHub.';
   if (desc.length > 160) desc = desc.slice(0, 157) + '…';
   currentCatName = cat.ar;
+  const pc = { free: 0, freemium: 0, paid: 0 };
+  tools.forEach(t => pc[t.price]++);
+  const guidesForCat = GUIDE_LINKS.filter(g => g.cats.indexOf(cat.id) !== -1);
   const cards = tools.map(t => cardStatic(t, t.top || 0)).join('\n      ');
   const rel = relatedCats(cat, idx);
   const ld = {
@@ -207,6 +222,7 @@ function categoryPage(cat, idx) {
   };
   return '<!doctype html>\n<html lang="ar" dir="rtl">\n<head>\n'
     + '<meta charset="utf-8" />\n'
+    + '<meta name="google-site-verification" content="ChSeQYuu1EwWRnlX_suwjliDrPkWyNh5sdPlaASYopw" />\n'
     + '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />\n'
     + '<meta name="color-scheme" content="light dark" />\n'
     + '<link rel="icon" type="image/svg+xml" href="/favicon.svg" />\n'
@@ -243,12 +259,21 @@ function categoryPage(cat, idx) {
     + '<button class="chip" type="submit">بحث</button></form>\n'
     + '<section id="all" style="margin-top:26px"><div class="sec-head"><h2>كل أدوات ' + esc(cat.ar) + '</h2>'
     + '<p>' + n + ' ' + esc(T_TOOLS_WORD) + ' — اضغط على أي أداة لزيارة موقعها الرسمي</p></div>\n'
+    + '<div class="price-filter" role="group" aria-label="فلترة حسب السعر">'
+    + '<button type="button" data-filter="all" class="active">الكل (' + n + ')</button>'
+    + '<button type="button" data-filter="free">مجاني (' + pc.free + ')</button>'
+    + '<button type="button" data-filter="freemium">مجاني جزئيًا (' + pc.freemium + ')</button>'
+    + '<button type="button" data-filter="paid">مدفوع (' + pc.paid + ')</button></div>\n'
+    + '<p class="price-empty">لا توجد أدوات بهذا السعر في هذا التصنيف.</p>\n'
     + '<div class="grid">\n      ' + cards + '\n    </div></section>\n'
     + '<section class="related"><h2>تصنيفات ذات صلة</h2><div class="rel-chips">'
     + rel.map(c => '<a href="/category/' + c.id + '/">' + esc(c.ar) + '</a>').join('')
     + '<a href="/#categories">عرض كل التصنيفات ←</a></div></section>\n'
+    + (guidesForCat.length ? '<section class="related"><h2>أدلة ذات صلة</h2><div class="rel-chips">'
+    + guidesForCat.map(g => '<a href="/guides/' + g.slug + '/">' + esc(g.label) + '</a>').join('')
+    + '</div></section>\n' : '')
     + '</div></main>\n'
-    + footerHtml() + '\n</body>\n</html>\n';
+    + footerHtml() + '\n<script>(function(){var f=document.querySelector(".price-filter");if(!f)return;var cards=document.querySelectorAll(".grid .card");var empty=document.querySelector(".price-empty");f.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;f.querySelectorAll("button").forEach(function(x){x.classList.toggle("active",x===b)});var v=b.getAttribute("data-filter");var shown=0;cards.forEach(function(c){var ok=v==="all"||c.getAttribute("data-price")===v;c.style.display=ok?"":"none";if(ok)shown++;});if(empty)empty.style.display=shown?"none":"block";});})();</script>\n</body>\n</html>\n';
 }
 
 // ---------- 2. generate category pages ----------
