@@ -17,7 +17,7 @@ function escAttr(s) { return esc(s).replace(/"/g, '&quot;'); }
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/tools.json'), 'utf8'));
 const CATS = data.cats, TOOLS = data.tools;
-if (TOOLS.length !== 1397 || CATS.length !== 86) fail('tools.json must hold 1397/86, got ' + TOOLS.length + '/' + CATS.length);
+if (!Array.isArray(TOOLS) || !TOOLS.length || !Array.isArray(CATS) || !CATS.length) fail('tools.json is empty or invalid');
 const catById = {};
 CATS.forEach(c => { catById[c.id] = c; });
 const toolByName = {};
@@ -53,7 +53,7 @@ function headerHtml() {
 function footerHtml() {
   return FOOTER_HTML
     .replace(/href="#/g, 'href="/#')
-    .replace('<div id="footCats"></div>',
+    .replace(/<div id="footCats">[\s\S]*?<\/div>/,
       CATS.map(c => '<a href="/category/' + c.id + '/">' + esc(c.ar) + '</a>').join(''));
 }
 
@@ -267,7 +267,7 @@ function guidePage(g) {
     '@graph': [
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: SITE + '/' },
-        { '@type': 'ListItem', position: 2, name: 'الأدلة', item: SITE + '/#guides' },
+        { '@type': 'ListItem', position: 2, name: 'الأدلة', item: SITE + '/guides/' },
         { '@type': 'ListItem', position: 3, name: g.title }
       ]},
       { '@type': 'Article', '@id': url, url: url, headline: g.title, description: desc, inLanguage: 'ar',
@@ -314,7 +314,7 @@ function guidePage(g) {
     + STYLE + '\n' + EXTRA_CSS + '\n</head>\n<body>\n'
     + headerHtml() + '\n'
     + '<main id="top"><div class="wrap">\n'
-    + '<p class="crumbs"><a href="/">الرئيسية</a> / <a href="/#guides">الأدلة</a> / ' + esc(g.title) + '</p>\n'
+    + '<p class="crumbs"><a href="/">الرئيسية</a> / <a href="/guides/">الأدلة</a> / ' + esc(g.title) + '</p>\n'
     + '<div class="guide-hero">\n'
     + '<span class="hero-pill">دليل AIHub · 2026</span>\n'
     + '<h1>' + esc(g.title) + '</h1>\n'
@@ -334,6 +334,70 @@ function guidePage(g) {
     + '</div>\n</div></main>\n'
     + footerHtml() + '\n</body>\n</html>\n';
 }
+
+function guidesIndexPage() {
+  const url = SITE + '/guides/';
+  const title = 'أدلة ومقارنات أدوات الذكاء الاصطناعي بالعربي | AIHub';
+  const desc = 'أدلة عملية ومقارنات شاملة لأفضل أدوات الذكاء الاصطناعي بالعربي: بدائل Midjourney، تحويل النص لصوت عربي، وصناعة الفيديو والمونتاج.';
+  const cards = GUIDES.map(g =>
+    '<a class="guide-card" href="/guides/' + g.slug + '/">'
+    + '<h3>' + esc(g.title) + '</h3>'
+    + '<p>' + esc(g.desc) + '</p>'
+    + '<span class="guide-more">اقرأ الدليل ←</span>'
+    + '</a>').join('\n      ');
+  const ld = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: SITE + '/' },
+        { '@type': 'ListItem', position: 2, name: 'الأدلة' }
+      ]},
+      { '@type': 'CollectionPage', '@id': url, url: url, name: title, description: desc, inLanguage: 'ar',
+        isPartOf: { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'AIHub' } },
+      { '@type': 'ItemList', itemListElement: GUIDES.map((g, i) => ({
+        '@type': 'ListItem', position: i + 1, name: g.title, url: SITE + '/guides/' + g.slug + '/'
+      }))}
+    ]
+  };
+  return '<!doctype html>\n<html lang="ar" dir="rtl">\n<head>\n'
+    + '<meta charset="utf-8" />\n'
+    + '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />\n'
+    + '<meta name="color-scheme" content="light dark" />\n'
+    + '<link rel="icon" type="image/svg+xml" href="/favicon.svg" />\n'
+    + '<link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg" />\n'
+    + '<title>' + esc(title) + '</title>\n'
+    + '<meta name="description" content="' + escAttr(desc) + '" />\n'
+    + '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />\n'
+    + '<meta name="theme-color" content="#12263f" />\n'
+    + '<link rel="canonical" href="' + url + '" />\n'
+    + '<meta property="og:type" content="website" />\n'
+    + '<meta property="og:site_name" content="AIHub — AI Tools Directory" />\n'
+    + '<meta property="og:url" content="' + url + '" />\n'
+    + '<meta property="og:title" content="' + escAttr(title) + '" />\n'
+    + '<meta property="og:description" content="' + escAttr(desc) + '" />\n'
+    + '<meta property="og:image" content="' + SITE + '/assets/og-cover.jpg" />\n'
+    + '<meta property="og:locale" content="ar_EG" />\n'
+    + '<meta name="twitter:card" content="summary_large_image" />\n'
+    + '<meta name="twitter:title" content="' + escAttr(title) + '" />\n'
+    + '<meta name="twitter:description" content="' + escAttr(desc) + '" />\n'
+    + '<meta name="twitter:image" content="' + SITE + '/assets/og-cover.jpg" />\n'
+    + '<script type="application/ld+json">' + JSON.stringify(ld) + '</' + 'script>\n'
+    + STYLE + '\n' + EXTRA_CSS + '\n</head>\n<body>\n'
+    + headerHtml() + '\n'
+    + '<main id="top"><div class="wrap">\n'
+    + '<p class="crumbs"><a href="/">الرئيسية</a> / الأدلة</p>\n'
+    + '<div class="guide-hero">\n'
+    + '<span class="hero-pill">أدلة AIHub · ' + GUIDES.length + ' مقارنات شاملة</span>\n'
+    + '<h1>أدلة ومقارنات أدوات الذكاء الاصطناعي</h1>\n'
+    + '<p class="sub">' + esc(desc) + '</p>\n'
+    + '</div>\n'
+    + '<section style="margin:26px 0 40px"><div class="guides-grid">\n      ' + cards + '\n    </div></section>\n'
+    + '</div></main>\n'
+    + footerHtml() + '\n</body>\n</html>\n';
+}
+
+fs.writeFileSync(path.join(DIR, 'index.html'), guidesIndexPage());
+console.log('guides index generated: guides/index.html');
 
 GUIDES.forEach(g => {
   const dir = path.join(DIR, g.slug);
